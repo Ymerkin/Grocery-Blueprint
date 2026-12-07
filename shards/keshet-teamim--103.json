@@ -5,14 +5,14 @@
       "keshet-teamim::103": {
         "store_id": "103",
         "store_name": "קולינריק חורב",
-        "source_file": "PriceFull7290785400000-103-202612060630.gz",
-        "source_url": "https://url.publishedprices.co.il/file/d/PriceFull7290785400000-103-202612060630.gz",
-        "published_at": "2026-12-06T06:30:00+02:00",
+        "source_file": "PriceFull7290785400000-001-103-20261207-063020.gz",
+        "source_url": "https://url.publishedprices.co.il/file/d/PriceFull7290785400000-001-103-20261207-063020.gz",
+        "published_at": "2026-12-07T06:30:20+02:00",
         "published_at_assumed_tz": "Asia/Jerusalem",
-        "retrieved_at": "2026-12-06T12:47:18.593198+00:00",
-        "sha256": "90bb129e98471f9e3ebf0e8fbcae838c6b3af60a718e6006754ea9e9c1617b48",
-        "item_count": 2691,
-        "priced_count": 6,
+        "retrieved_at": "2026-12-07T14:23:59.298047+00:00",
+        "sha256": "7eb4dc979d437419e743b0e84be6ec60341c378ad1dfbb843a8422b2624ffa01",
+        "item_count": 4254,
+        "priced_count": 12,
         "chain": "keshet-teamim",
         "kind": "physical",
         "address": "חורב 15 | www.kulinarik.co.il/|",
@@ -22,6 +22,28 @@
     "drained_unpriced": []
   },
   "ingredients": {
+    "creamy natural peanut butter": {
+      "ingredient_name": "Creamy Natural Peanut Butter",
+      "keshet-teamim::103": {
+        "item_code": "7290000446547",
+        "gtin": "07290000446547",
+        "nameHe": "חמאת בוטנים טבעית בט",
+        "brand": ",",
+        "packPrice": 14.9,
+        "packQty": 350.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.04257,
+        "priceUpdateTime": "2026-02-02T09:45:35",
+        "metadataSource": "PriceFull7290785400000-001-103-20261207-063020.gz (published 2026-12-07T06:30:20+02:00, store 103): ItemCode=7290000446547, price=14.9, pack=350.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "shufersal"
+      }
+    },
     "fresh dill": {
       "ingredient_name": "Fresh Dill",
       "keshet-teamim::103": {
@@ -39,7 +61,29 @@
         "packOverride": null,
         "unitPriceNorm": 4.9,
         "priceUpdateTime": "2025-11-06T09:05:35",
-        "metadataSource": "PriceFull7290785400000-103-202612060630.gz (published 2026-12-06T06:30:00+02:00, store 103): ItemCode=7290016334593, price=4.9, pack=1.0 units",
+        "metadataSource": "PriceFull7290785400000-001-103-20261207-063020.gz (published 2026-12-07T06:30:20+02:00, store 103): ItemCode=7290016334593, price=4.9, pack=1.0 units",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "shufersal"
+      }
+    },
+    "fresh green asparagus": {
+      "ingredient_name": "Fresh Green Asparagus",
+      "keshet-teamim::103": {
+        "item_code": "7290016334975",
+        "gtin": "07290016334975",
+        "nameHe": "אספרגוס",
+        "brand": "מרינה פטריות הגליל",
+        "packPrice": 29.9,
+        "packQty": 250.0,
+        "packUnit": "g",
+        "packBasis": "pack adopted from GTIN-identical shufersal item 7290016334975 (local feed pack underivable)",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.1196,
+        "priceUpdateTime": "2025-11-06T09:05:56",
+        "metadataSource": "PriceFull7290785400000-001-103-20261207-063020.gz (published 2026-12-07T06:30:20+02:00, store 103): ItemCode=7290016334975, price=29.9, pack=250.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "shufersal"
       }
@@ -61,9 +105,31 @@
         "packOverride": null,
         "unitPriceNorm": 4.9,
         "priceUpdateTime": "2025-11-06T09:06:03",
-        "metadataSource": "PriceFull7290785400000-103-202612060630.gz (published 2026-12-06T06:30:00+02:00, store 103): ItemCode=7290016334579, price=4.9, pack=1.0 units",
+        "metadataSource": "PriceFull7290785400000-001-103-20261207-063020.gz (published 2026-12-07T06:30:20+02:00, store 103): ItemCode=7290016334579, price=4.9, pack=1.0 units",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "shufersal"
+      }
+    },
+    "rice vermicelli noodles": {
+      "ingredient_name": "Rice Vermicelli Noodles",
+      "keshet-teamim::103": {
+        "item_code": "308910525744",
+        "gtin": "00308910525744",
+        "nameHe": "אטריות אורז דקות 454",
+        "brand": "Oriental food co. lt",
+        "packPrice": 11.9,
+        "packQty": 454.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.02621,
+        "priceUpdateTime": "2023-12-31T12:48:29",
+        "metadataSource": "PriceFull7290785400000-001-103-20261207-063020.gz (published 2026-12-07T06:30:20+02:00, store 103): ItemCode=308910525744, price=11.9, pack=454.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "osher-ad"
       }
     },
     "soy sauce": {
@@ -83,9 +149,53 @@
         "packOverride": null,
         "unitPriceNorm": 0.0258,
         "priceUpdateTime": "2026-02-06T11:25:09",
-        "metadataSource": "PriceFull7290785400000-103-202612060630.gz (published 2026-12-06T06:30:00+02:00, store 103): ItemCode=7290012911095, price=12.9, pack=500.0 ml",
+        "metadataSource": "PriceFull7290785400000-001-103-20261207-063020.gz (published 2026-12-07T06:30:20+02:00, store 103): ItemCode=7290012911095, price=12.9, pack=500.0 ml",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "shufersal"
+      }
+    },
+    "sushi short grain rice": {
+      "ingredient_name": "Sushi Short Grain Rice",
+      "keshet-teamim::103": {
+        "item_code": "7290011996062",
+        "gtin": "07290011996062",
+        "nameHe": "אורז לסושי 1 קג",
+        "brand": ",",
+        "packPrice": 14.9,
+        "packQty": 1000.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity and product name agree",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.0149,
+        "priceUpdateTime": "2026-08-10T08:59:50",
+        "metadataSource": "PriceFull7290785400000-001-103-20261207-063020.gz (published 2026-12-07T06:30:20+02:00, store 103): ItemCode=7290011996062, price=14.9, pack=1000.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "shufersal"
+      }
+    },
+    "light coconut milk 5-7%": {
+      "ingredient_name": "Light Coconut Milk 5-7%",
+      "keshet-teamim::103": {
+        "item_code": "7290015603522",
+        "gtin": "07290015603522",
+        "nameHe": "נוזל אגוזי קוקוס 400",
+        "brand": "Celebes coconut corp",
+        "packPrice": 6.9,
+        "packQty": 400.0,
+        "packUnit": "ml",
+        "packBasis": "feed quantity",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": "Recipe says 'light coconut milk'. Canned 'נוזל אגוזי קוקוס 5-7%' 400 ml, barcode 7290015603522 (Mizrach u'Maarav, Thailand); fat 5-7% in the feed name; the regular 17-19% can is the wrong fat level for a light-milk recipe.",
+        "packOverride": null,
+        "unitPriceNorm": 0.01725,
+        "priceUpdateTime": "2023-12-31T12:49:01",
+        "metadataSource": "PriceFull7290785400000-001-103-20261207-063020.gz (published 2026-12-07T06:30:20+02:00, store 103): ItemCode=7290015603522, price=6.9, pack=400.0 ml",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "osher-ad"
       }
     },
     "butter (100g)": {
@@ -105,7 +215,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0845,
         "priceUpdateTime": "2025-04-08T18:06:45",
-        "metadataSource": "PriceFull7290785400000-103-202612060630.gz (published 2026-12-06T06:30:00+02:00, store 103): ItemCode=7290108503746, price=16.9, pack=200.0 g",
+        "metadataSource": "PriceFull7290785400000-001-103-20261207-063020.gz (published 2026-12-07T06:30:20+02:00, store 103): ItemCode=7290108503746, price=16.9, pack=200.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "rami-levy"
       }
@@ -127,7 +237,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.02475,
         "priceUpdateTime": "2023-12-31T12:49:01",
-        "metadataSource": "PriceFull7290785400000-103-202612060630.gz (published 2026-12-06T06:30:00+02:00, store 103): ItemCode=7290015603560, price=9.9, pack=400.0 ml",
+        "metadataSource": "PriceFull7290785400000-001-103-20261207-063020.gz (published 2026-12-07T06:30:20+02:00, store 103): ItemCode=7290015603560, price=9.9, pack=400.0 ml",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
       }
@@ -149,9 +259,31 @@
         "packOverride": null,
         "unitPriceNorm": 0.0598,
         "priceUpdateTime": "2025-08-29T09:29:29",
-        "metadataSource": "PriceFull7290785400000-103-202612060630.gz (published 2026-12-06T06:30:00+02:00, store 103): ItemCode=7290010032259, price=29.9, pack=500.0 g",
+        "metadataSource": "PriceFull7290785400000-001-103-20261207-063020.gz (published 2026-12-07T06:30:20+02:00, store 103): ItemCode=7290010032259, price=29.9, pack=500.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "rami-levy"
+      }
+    },
+    "toasted sesame oil": {
+      "ingredient_name": "toasted sesame oil",
+      "keshet-teamim::103": {
+        "item_code": "7290012911804",
+        "gtin": "07290012911804",
+        "nameHe": "שמן שומשום 150 מל",
+        "brand": "גואנגדונג גוד טייסט",
+        "packPrice": 15.9,
+        "packQty": 150.0,
+        "packUnit": "ml",
+        "packBasis": "feed quantity and product name agree",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.106,
+        "priceUpdateTime": "2026-03-01T11:04:57",
+        "metadataSource": "PriceFull7290785400000-001-103-20261207-063020.gz (published 2026-12-07T06:30:20+02:00, store 103): ItemCode=7290012911804, price=15.9, pack=150.0 ml",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "shufersal"
       }
     }
   },

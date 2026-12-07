@@ -5,14 +5,14 @@
       "keshet-teamim::013": {
         "store_id": "013",
         "store_name": "ראשון לציון",
-        "source_file": "PriceFull7290785400000-013-202612060010.gz",
-        "source_url": "https://url.publishedprices.co.il/file/d/PriceFull7290785400000-013-202612060010.gz",
-        "published_at": "2026-12-06T00:10:00+02:00",
+        "source_file": "PriceFull7290785400000-001-013-20261207-001019.gz",
+        "source_url": "https://url.publishedprices.co.il/file/d/PriceFull7290785400000-001-013-20261207-001019.gz",
+        "published_at": "2026-12-07T00:10:19+02:00",
         "published_at_assumed_tz": "Asia/Jerusalem",
-        "retrieved_at": "2026-12-06T12:47:01.645705+00:00",
-        "sha256": "6661fad88d99fbf0d04df0eeb15f52b2e8f0c439a329c8080653eec23411cc00",
-        "item_count": 14853,
-        "priced_count": 93,
+        "retrieved_at": "2026-12-07T14:23:43.921245+00:00",
+        "sha256": "62f5a5ded7eaffb3e3ef2b96755ce7cba7c4cf25026c3738435dfd9311ac29d9",
+        "item_count": 19458,
+        "priced_count": 102,
         "chain": "keshet-teamim",
         "kind": "physical",
         "address": "ברשבסקי 33|",
@@ -22,6 +22,28 @@
     "drained_unpriced": []
   },
   "ingredients": {
+    "beef pastrami slices": {
+      "ingredient_name": "Beef Pastrami Slices",
+      "keshet-teamim::013": {
+        "item_code": "7290109581682",
+        "gtin": "07290109581682",
+        "nameHe": "פסטרמה בקר מעושנת 30",
+        "brand": "נקניק נהריה כשר זוגל",
+        "packPrice": 31.9,
+        "packQty": 300.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.10633,
+        "priceUpdateTime": "2026-04-06T11:32:41",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290109581682, price=31.9, pack=300.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "osher-ad"
+      }
+    },
     "bulgarian / feta salty cheese": {
       "ingredient_name": "Bulgarian / Feta Salty Cheese",
       "keshet-teamim::013": {
@@ -39,7 +61,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.1076,
         "priceUpdateTime": "2024-07-10T14:16:11",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290002133889, price=26.9, pack=250.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290002133889, price=26.9, pack=250.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
       }
@@ -61,7 +83,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.03,
         "priceUpdateTime": "2022-07-21T15:56:44",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290110559014, price=6.9, pack=380.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290110559014, price=6.9, pack=380.0 g",
         "grossPackQty": 380.0,
         "grossPackUnit": "g",
         "drained": {
@@ -93,7 +115,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.03,
         "priceUpdateTime": "2020-06-02T11:11:53",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290112357113, price=6.9, pack=380.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290112357113, price=6.9, pack=380.0 g",
         "grossPackQty": 380.0,
         "grossPackUnit": "g",
         "drained": {
@@ -125,7 +147,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.01816,
         "priceUpdateTime": "2020-06-02T11:11:53",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290112357106, price=6.9, pack=380.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290112357106, price=6.9, pack=380.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
       }
@@ -147,7 +169,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.03,
         "priceUpdateTime": "2020-06-02T11:11:52",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290112348142, price=6.9, pack=380.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290112348142, price=6.9, pack=380.0 g",
         "grossPackQty": 380.0,
         "grossPackUnit": "g",
         "drained": {
@@ -179,7 +201,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.06056,
         "priceUpdateTime": "2024-11-19T09:11:07",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290006983206, price=10.9, pack=180.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290006983206, price=10.9, pack=180.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "yochananof"
       }
@@ -201,7 +223,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0128,
         "priceUpdateTime": "2024-11-19T09:11:50",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290000060880, price=6.4, pack=500.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290000060880, price=6.4, pack=500.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
       }
@@ -223,7 +245,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.02475,
         "priceUpdateTime": "2024-05-26T19:34:48",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290015603546, price=9.9, pack=400.0 ml",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290015603546, price=9.9, pack=400.0 ml",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
       }
@@ -245,7 +267,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0396,
         "priceUpdateTime": "2025-07-01T08:55:09",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290000522340, price=9.9, pack=250.0 ml",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290000522340, price=9.9, pack=250.0 ml",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
       }
@@ -267,7 +289,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.024,
         "priceUpdateTime": "2025-05-14T10:33:08",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290004127329, price=6.0, pack=250.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290004127329, price=6.0, pack=250.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
       }
@@ -289,7 +311,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0795,
         "priceUpdateTime": "2025-02-17T13:21:56",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290019635369, price=15.9, pack=200.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290019635369, price=15.9, pack=200.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "shufersal"
       }
@@ -311,7 +333,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.03314,
         "priceUpdateTime": "2022-05-23T11:15:56",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290113197169, price=16.9, pack=510.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290113197169, price=16.9, pack=510.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
       }
@@ -319,23 +341,23 @@
     "crushed canned tomatoes": {
       "ingredient_name": "Crushed Canned Tomatoes",
       "keshet-teamim::013": {
-        "item_code": "7290112357045",
-        "gtin": "07290112357045",
-        "nameHe": "עגבניות איטלקיות מרו",
-        "brand": ",",
-        "packPrice": 6.9,
-        "packQty": 390.0,
+        "item_code": "7290020244543",
+        "gtin": "07290020244543",
+        "nameHe": "עגבניות מרוסקות לה פ",
+        "brand": "יכין",
+        "packPrice": 16.9,
+        "packQty": 1200.0,
         "packUnit": "g",
         "packBasis": "feed quantity",
         "isWeighted": false,
         "selectionSource": "assistant",
         "selectionNote": null,
         "packOverride": null,
-        "unitPriceNorm": 0.01769,
-        "priceUpdateTime": "2020-06-02T11:11:54",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290112357045, price=6.9, pack=390.0 g",
+        "unitPriceNorm": 0.01408,
+        "priceUpdateTime": "2025-12-30T16:35:48",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290020244543, price=16.9, pack=1200.0 g",
         "matchMethod": "exact-gtin",
-        "matchedFromChain": "rami-levy"
+        "matchedFromChain": "osher-ad"
       }
     },
     "cut green beans": {
@@ -355,7 +377,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0329,
         "priceUpdateTime": "2026-04-30T16:09:34",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290016584233, price=32.9, pack=1000.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290016584233, price=32.9, pack=1000.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "yochananof"
       }
@@ -377,7 +399,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.01816,
         "priceUpdateTime": "2022-07-21T15:56:45",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290110571184, price=6.9, pack=380.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290110571184, price=6.9, pack=380.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
       }
@@ -399,7 +421,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0178,
         "priceUpdateTime": "2024-02-25T13:23:59",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290003643752, price=8.9, pack=500.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290003643752, price=8.9, pack=500.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "yochananof"
       }
@@ -421,7 +443,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0178,
         "priceUpdateTime": "2024-02-25T13:24:01",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290003643769, price=8.9, pack=500.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290003643769, price=8.9, pack=500.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "yochananof"
       }
@@ -443,7 +465,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.02475,
         "priceUpdateTime": "2022-06-21T17:08:21",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290018860984, price=9.9, pack=400.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290018860984, price=9.9, pack=400.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
       }
@@ -465,7 +487,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0178,
         "priceUpdateTime": "2024-11-19T08:38:25",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=8076809580144, price=8.9, pack=500.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=8076809580144, price=8.9, pack=500.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
       }
@@ -487,7 +509,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.015,
         "priceUpdateTime": "2025-11-22T18:09:51",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290006653765, price=7.5, pack=500.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290006653765, price=7.5, pack=500.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "rami-levy"
       }
@@ -509,7 +531,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.043,
         "priceUpdateTime": "2025-09-29T17:41:02",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290003726615, price=12.9, pack=300.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290003726615, price=12.9, pack=300.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
       }
@@ -517,23 +539,23 @@
     "flour tortilla wraps": {
       "ingredient_name": "Flour Tortilla Wraps",
       "keshet-teamim::013": {
-        "item_code": "7290107974066",
-        "gtin": "07290107974066",
-        "nameHe": "עלי טורטיה מאסטר שף",
-        "brand": "אלקטי קורביישיסי",
-        "packPrice": 9.9,
-        "packQty": 320.0,
+        "item_code": "7290006342645",
+        "gtin": "07290006342645",
+        "nameHe": "טורטיות 25 סמ 700 גר",
+        "brand": ",",
+        "packPrice": 14.9,
+        "packQty": 700.0,
         "packUnit": "g",
-        "packBasis": "feed quantity",
+        "packBasis": "feed quantity and product name agree",
         "isWeighted": false,
         "selectionSource": "assistant",
         "selectionNote": null,
         "packOverride": null,
-        "unitPriceNorm": 0.03094,
-        "priceUpdateTime": "2024-11-06T13:48:08",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290107974066, price=9.9, pack=320.0 g",
+        "unitPriceNorm": 0.02129,
+        "priceUpdateTime": "2021-10-14T09:09:54",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290006342645, price=14.9, pack=700.0 g",
         "matchMethod": "exact-gtin",
-        "matchedFromChain": "yochananof"
+        "matchedFromChain": "osher-ad"
       }
     },
     "fluffy jasmine rice": {
@@ -553,7 +575,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0129,
         "priceUpdateTime": "2025-07-01T10:38:37",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290100700396, price=12.9, pack=1000.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290100700396, price=12.9, pack=1000.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
       }
@@ -575,7 +597,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0119,
         "priceUpdateTime": "2021-09-10T09:56:11",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290113196414, price=11.9, pack=1000.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290113196414, price=11.9, pack=1000.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
       }
@@ -597,7 +619,29 @@
         "packOverride": null,
         "unitPriceNorm": 0.1975,
         "priceUpdateTime": "2026-05-01T08:35:25",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290017487557, price=7.9, pack=40.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290017487557, price=7.9, pack=40.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "rami-levy"
+      }
+    },
+    "fresh celery": {
+      "ingredient_name": "Fresh Celery",
+      "keshet-teamim::013": {
+        "item_code": "7290010051205",
+        "gtin": "07290010051205",
+        "nameHe": "סלרי עלים ארוז",
+        "brand": ",",
+        "packPrice": 5.9,
+        "packQty": 1.0,
+        "packUnit": "units",
+        "packBasis": "pack adopted from GTIN-identical rami-levy item 7290010051205 (local feed pack underivable)",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 5.9,
+        "priceUpdateTime": "2025-08-31T20:16:54",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290010051205, price=5.9, pack=1.0 units",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "rami-levy"
       }
@@ -619,7 +663,29 @@
         "packOverride": null,
         "unitPriceNorm": 4.9,
         "priceUpdateTime": "2017-05-19T13:50:44",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290016823028, price=4.9, pack=1.0 units",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290016823028, price=4.9, pack=1.0 units",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "yochananof"
+      }
+    },
+    "fresh dill": {
+      "ingredient_name": "Fresh Dill",
+      "keshet-teamim::013": {
+        "item_code": "7290012724824",
+        "gtin": "07290012724824",
+        "nameHe": "שמיר ארוז",
+        "brand": ",",
+        "packPrice": 4.9,
+        "packQty": 1.0,
+        "packUnit": "units",
+        "packBasis": "pack adopted from GTIN-identical yochananof item 7290012724824 (local feed pack underivable)",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 4.9,
+        "priceUpdateTime": "2019-04-30T12:41:39",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290012724824, price=4.9, pack=1.0 units",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "yochananof"
       }
@@ -641,7 +707,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.083,
         "priceUpdateTime": "2024-07-31T09:46:44",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290010650866, price=24.9, pack=300.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290010650866, price=24.9, pack=300.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "yochananof"
       }
@@ -649,23 +715,23 @@
     "fresh milk 3%": {
       "ingredient_name": "Fresh Milk 3%",
       "keshet-teamim::013": {
-        "item_code": "7290003029815",
-        "gtin": "07290003029815",
-        "nameHe": "חלב מועשר כד 2 ל",
-        "brand": "STRAUSS-ISRAEL",
-        "packPrice": 18.5,
+        "item_code": "7290010945306",
+        "gtin": "07290010945306",
+        "nameHe": "חלב 3% בקרטון 2 ל",
+        "brand": ",",
+        "packPrice": 14.7,
         "packQty": 2000.0,
         "packUnit": "ml",
-        "packBasis": "feed quantity",
+        "packBasis": "feed quantity (osher-style uom)",
         "isWeighted": false,
         "selectionSource": "assistant",
         "selectionNote": null,
         "packOverride": null,
-        "unitPriceNorm": 0.00925,
-        "priceUpdateTime": "2025-06-05T14:28:33",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290003029815, price=18.5, pack=2000.0 ml",
+        "unitPriceNorm": 0.00735,
+        "priceUpdateTime": "2026-05-03T09:07:45",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290010945306, price=14.7, pack=2000.0 ml",
         "matchMethod": "exact-gtin",
-        "matchedFromChain": "yochananof"
+        "matchedFromChain": "osher-ad"
       }
     },
     "fresh parsley": {
@@ -685,7 +751,7 @@
         "packOverride": null,
         "unitPriceNorm": 4.9,
         "priceUpdateTime": "2019-04-30T12:41:39",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290012724848, price=4.9, pack=1.0 units",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290012724848, price=4.9, pack=1.0 units",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "yochananof"
       }
@@ -693,23 +759,23 @@
     "fresh ricotta cheese": {
       "ingredient_name": "Fresh Ricotta Cheese",
       "keshet-teamim::013": {
-        "item_code": "7290000554822",
-        "gtin": "07290000554822",
-        "nameHe": "ריקוטה 5% 250 גר",
+        "item_code": "7290014890176",
+        "gtin": "07290014890176",
+        "nameHe": "גבינה ריקוטה בסגנון",
         "brand": ",",
-        "packPrice": 16.9,
+        "packPrice": 13.9,
         "packQty": 250.0,
         "packUnit": "g",
-        "packBasis": "feed quantity and product name agree",
+        "packBasis": "feed quantity",
         "isWeighted": false,
         "selectionSource": "assistant",
         "selectionNote": null,
         "packOverride": null,
-        "unitPriceNorm": 0.0676,
-        "priceUpdateTime": "2025-06-04T15:59:06",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290000554822, price=16.9, pack=250.0 g",
+        "unitPriceNorm": 0.0556,
+        "priceUpdateTime": "2025-05-18T16:08:40",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290014890176, price=13.9, pack=250.0 g",
         "matchMethod": "exact-gtin",
-        "matchedFromChain": "shufersal"
+        "matchedFromChain": "osher-ad"
       }
     },
     "frozen broccoli florets": {
@@ -729,7 +795,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.03129,
         "priceUpdateTime": "2024-09-22T08:48:18",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290018989555, price=21.9, pack=700.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290018989555, price=21.9, pack=700.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "yochananof"
       }
@@ -751,7 +817,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.02362,
         "priceUpdateTime": "2024-05-28T14:31:33",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290000104720, price=18.9, pack=800.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290000104720, price=18.9, pack=800.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "shufersal"
       }
@@ -773,7 +839,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.02817,
         "priceUpdateTime": "2025-08-14T10:27:28",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290000104201, price=16.9, pack=600.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290000104201, price=16.9, pack=600.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "shufersal"
       }
@@ -795,7 +861,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.1495,
         "priceUpdateTime": "2025-01-16T13:36:15",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290000045917, price=29.9, pack=200.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290000045917, price=29.9, pack=200.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "rami-levy"
       }
@@ -817,7 +883,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.129,
         "priceUpdateTime": "2024-06-20T15:33:43",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290019635000, price=12.9, pack=100.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290019635000, price=12.9, pack=100.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
       }
@@ -825,23 +891,23 @@
     "greek strained yogurt": {
       "ingredient_name": "Greek Strained Yogurt",
       "keshet-teamim::013": {
-        "item_code": "7290017065588",
-        "gtin": "07290017065588",
-        "nameHe": "יוגורט יווני 600 גר",
+        "item_code": "7290013771384",
+        "gtin": "07290013771384",
+        "nameHe": "יוגורט בסגנון יווני",
         "brand": ",",
-        "packPrice": 18.9,
-        "packQty": 600.0,
+        "packPrice": 13.9,
+        "packQty": 400.0,
         "packUnit": "g",
-        "packBasis": "feed quantity and product name agree",
+        "packBasis": "feed quantity",
         "isWeighted": false,
         "selectionSource": "assistant",
         "selectionNote": null,
         "packOverride": null,
-        "unitPriceNorm": 0.0315,
-        "priceUpdateTime": "2025-09-29T17:42:03",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290017065588, price=18.9, pack=600.0 g",
+        "unitPriceNorm": 0.03475,
+        "priceUpdateTime": "2023-07-05T12:12:06",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290013771384, price=13.9, pack=400.0 g",
         "matchMethod": "exact-gtin",
-        "matchedFromChain": "yochananof"
+        "matchedFromChain": "rami-levy"
       }
     },
     "halloumi grilling cheese": {
@@ -861,7 +927,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.1245,
         "priceUpdateTime": "2025-09-29T17:41:39",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290102393718, price=24.9, pack=200.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290102393718, price=24.9, pack=200.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
       }
@@ -869,23 +935,23 @@
     "labneh yogurt cheese": {
       "ingredient_name": "Labneh Yogurt Cheese",
       "keshet-teamim::013": {
-        "item_code": "7290005992735",
-        "gtin": "07290005992735",
-        "nameHe": "גבינת לאבנה טבעית 5%",
-        "brand": ",",
-        "packPrice": 14.9,
-        "packQty": 250.0,
+        "item_code": "7290106663091",
+        "gtin": "07290106663091",
+        "nameHe": "לאבנה 9% 500 גר",
+        "brand": "STRAUSS-ISRAEL",
+        "packPrice": 20.9,
+        "packQty": 500.0,
         "packUnit": "g",
-        "packBasis": "feed quantity",
+        "packBasis": "feed quantity and product name agree",
         "isWeighted": false,
         "selectionSource": "assistant",
         "selectionNote": null,
         "packOverride": null,
-        "unitPriceNorm": 0.0596,
-        "priceUpdateTime": "2025-06-04T15:59:09",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290005992735, price=14.9, pack=250.0 g",
+        "unitPriceNorm": 0.0418,
+        "priceUpdateTime": "2026-06-01T11:09:51",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290106663091, price=20.9, pack=500.0 g",
         "matchMethod": "exact-gtin",
-        "matchedFromChain": "yochananof"
+        "matchedFromChain": "osher-ad"
       }
     },
     "mayonnaise": {
@@ -905,7 +971,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0238,
         "priceUpdateTime": "2025-06-10T11:34:22",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290000111186, price=11.9, pack=500.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290000111186, price=11.9, pack=500.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
       }
@@ -927,7 +993,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0178,
         "priceUpdateTime": "2024-11-19T08:38:24",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=8076802085738, price=8.9, pack=500.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=8076802085738, price=8.9, pack=500.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
       }
@@ -949,7 +1015,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.01411,
         "priceUpdateTime": "2025-01-03T10:25:36",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290113192539, price=7.9, pack=560.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290113192539, price=7.9, pack=560.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
       }
@@ -971,9 +1037,31 @@
         "packOverride": null,
         "unitPriceNorm": 0.02839,
         "priceUpdateTime": "2025-01-03T10:25:37",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290113194090, price=15.9, pack=560.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290113194090, price=15.9, pack=560.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "shufersal"
+      }
+    },
+    "potato gnocchi": {
+      "ingredient_name": "Potato Gnocchi",
+      "keshet-teamim::013": {
+        "item_code": "7290000909387",
+        "gtin": "07290000909387",
+        "nameHe": "ניוקי אבאל תפוא 1 קג",
+        "brand": ",",
+        "packPrice": 12.9,
+        "packQty": 1000.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity and product name agree",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.0129,
+        "priceUpdateTime": "2026-04-27T09:32:03",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290000909387, price=12.9, pack=1000.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "osher-ad"
       }
     },
     "pure butter": {
@@ -993,7 +1081,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0545,
         "priceUpdateTime": "2026-06-05T21:43:59",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290102394814, price=10.9, pack=200.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290102394814, price=10.9, pack=200.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
       }
@@ -1015,7 +1103,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.01656,
         "priceUpdateTime": "2024-07-10T13:26:15",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290003143139, price=14.9, pack=900.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290003143139, price=14.9, pack=900.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "yochananof"
       }
@@ -1037,7 +1125,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.01686,
         "priceUpdateTime": "2022-07-25T14:41:22",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290002040064, price=5.9, pack=350.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290002040064, price=5.9, pack=350.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
       }
@@ -1059,7 +1147,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0249,
         "priceUpdateTime": "2025-10-30T12:48:16",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290000572819, price=24.9, pack=1000.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290000572819, price=24.9, pack=1000.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "yochananof"
       }
@@ -1081,7 +1169,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.11267,
         "priceUpdateTime": "2024-11-18T20:26:49",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290006241191, price=16.9, pack=150.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290006241191, price=16.9, pack=150.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "yochananof"
       }
@@ -1103,7 +1191,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0219,
         "priceUpdateTime": "2025-01-03T10:25:54",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290008343626, price=21.9, pack=1000.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290008343626, price=21.9, pack=1000.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "rami-levy"
       }
@@ -1125,7 +1213,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.02401,
         "priceUpdateTime": "2022-03-09T15:37:07",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=308910525744, price=10.9, pack=454.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=308910525744, price=10.9, pack=454.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
       }
@@ -1147,7 +1235,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.01725,
         "priceUpdateTime": "2024-08-13T10:31:15",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290014095960, price=6.9, pack=400.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290014095960, price=6.9, pack=400.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "rami-levy"
       }
@@ -1169,7 +1257,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0195,
         "priceUpdateTime": "2016-11-02T09:37:47",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290100700075, price=3.9, pack=200.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290100700075, price=3.9, pack=200.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "shufersal"
       }
@@ -1191,7 +1279,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.219,
         "priceUpdateTime": "2026-07-31T12:29:55",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290008340618, price=21.9, pack=100.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290008340618, price=21.9, pack=100.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
       }
@@ -1213,7 +1301,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.02348,
         "priceUpdateTime": "2026-05-03T09:07:44",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290000474502, price=5.87, pack=250.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290000474502, price=5.87, pack=250.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "rami-levy"
       }
@@ -1235,7 +1323,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.043,
         "priceUpdateTime": "2025-06-10T11:34:58",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290116534244, price=12.9, pack=300.0 ml",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290116534244, price=12.9, pack=300.0 ml",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
       }
@@ -1257,7 +1345,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0139,
         "priceUpdateTime": "2024-11-18T21:19:17",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290100701157, price=13.9, pack=1000.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290100701157, price=13.9, pack=1000.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "rami-levy"
       }
@@ -1279,7 +1367,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0138,
         "priceUpdateTime": "2024-11-19T09:11:54",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290000060408, price=6.9, pack=500.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290000060408, price=6.9, pack=500.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
       }
@@ -1301,7 +1389,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.02475,
         "priceUpdateTime": "2018-12-13T18:24:51",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290015395045, price=9.9, pack=400.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290015395045, price=9.9, pack=400.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "rami-levy"
       }
@@ -1323,7 +1411,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0109,
         "priceUpdateTime": "2025-07-01T10:38:37",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290000211312, price=10.9, pack=1000.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290000211312, price=10.9, pack=1000.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "rami-levy"
       }
@@ -1345,9 +1433,31 @@
         "packOverride": null,
         "unitPriceNorm": 0.02694,
         "priceUpdateTime": "2024-08-13T10:31:16",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290014471443, price=22.9, pack=850.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290014471443, price=22.9, pack=850.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
+      }
+    },
+    "fresh or frozen blueberries": {
+      "ingredient_name": "Fresh or Frozen Blueberries",
+      "keshet-teamim::013": {
+        "item_code": "7290000101927",
+        "gtin": "07290000101927",
+        "nameHe": "אוכמניות כחולות סנפר",
+        "brand": ",",
+        "packPrice": 14.9,
+        "packQty": 300.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.04967,
+        "priceUpdateTime": "2025-01-16T10:41:42",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290000101927, price=14.9, pack=300.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "yochananof"
       }
     },
     "fresh sweet challah": {
@@ -1367,7 +1477,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0298,
         "priceUpdateTime": "2025-01-18T09:52:46",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290000497358, price=14.9, pack=500.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290000497358, price=14.9, pack=500.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
       }
@@ -1389,7 +1499,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.06357,
         "priceUpdateTime": "2025-01-09T08:16:45",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290000068343, price=8.9, pack=140.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290000068343, price=8.9, pack=140.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
       }
@@ -1411,7 +1521,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.06257,
         "priceUpdateTime": "2025-11-07T01:18:33",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290013358462, price=21.9, pack=350.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290013358462, price=21.9, pack=350.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
       }
@@ -1433,7 +1543,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.09389,
         "priceUpdateTime": "2026-03-17T16:20:59",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290015858106, price=16.9, pack=180.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290015858106, price=16.9, pack=180.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
       }
@@ -1455,7 +1565,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.02862,
         "priceUpdateTime": "2024-11-28T13:29:52",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290000238173, price=22.9, pack=800.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290000238173, price=22.9, pack=800.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "shufersal"
       }
@@ -1477,7 +1587,51 @@
         "packOverride": null,
         "unitPriceNorm": 0.01982,
         "priceUpdateTime": "2025-08-11T14:34:31",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290000208114, price=10.9, pack=550.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290000208114, price=10.9, pack=550.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "osher-ad"
+      }
+    },
+    "leek or yellow onion": {
+      "ingredient_name": "Leek or Yellow Onion",
+      "keshet-teamim::013": {
+        "item_code": "7290014079328",
+        "gtin": "07290014079328",
+        "nameHe": "פרסה כרישה ארוז",
+        "brand": ",",
+        "packPrice": 8.9,
+        "packQty": 1.0,
+        "packUnit": "units",
+        "packBasis": "pack adopted from GTIN-identical yochananof item 7290014079328 (local feed pack underivable)",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 8.9,
+        "priceUpdateTime": "2026-05-01T08:36:25",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290014079328, price=8.9, pack=1.0 units",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "yochananof"
+      }
+    },
+    "mozzarella cheese": {
+      "ingredient_name": "Mozzarella Cheese",
+      "keshet-teamim::013": {
+        "item_code": "7290001258774",
+        "gtin": "07290001258774",
+        "nameHe": "כדורי מוצרלה בייבי ב",
+        "brand": ",",
+        "packPrice": 14.9,
+        "packQty": 150.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.09933,
+        "priceUpdateTime": "2025-05-18T16:08:40",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290001258774, price=14.9, pack=150.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
       }
@@ -1499,7 +1653,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.06975,
         "priceUpdateTime": "2025-01-16T13:36:20",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290014760448, price=27.9, pack=400.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290014760448, price=27.9, pack=400.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "shufersal"
       }
@@ -1521,7 +1675,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0756,
         "priceUpdateTime": "2025-07-01T08:55:08",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290013771216, price=18.9, pack=250.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290013771216, price=18.9, pack=250.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
       }
@@ -1543,7 +1697,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.05781,
         "priceUpdateTime": "2024-01-23T15:17:34",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290005287206, price=25.9, pack=640.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290005287206, price=25.9, pack=640.0 g",
         "grossPackQty": 640.0,
         "grossPackUnit": "g",
         "drained": {
@@ -1575,7 +1729,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.01725,
         "priceUpdateTime": "2021-12-26T17:03:24",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290015603522, price=6.9, pack=400.0 ml",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290015603522, price=6.9, pack=400.0 ml",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
       }
@@ -1597,7 +1751,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0079,
         "priceUpdateTime": "2025-01-09T08:16:48",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290000272726, price=7.9, pack=1000.0 ml",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290000272726, price=7.9, pack=1000.0 ml",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
       }
@@ -1619,7 +1773,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0159,
         "priceUpdateTime": "2026-06-08T14:44:59",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=8901537076679, price=15.9, pack=1000.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=8901537076679, price=15.9, pack=1000.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
       }
@@ -1641,7 +1795,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.02401,
         "priceUpdateTime": "2025-04-18T11:06:54",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290020035486, price=10.9, pack=454.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290020035486, price=10.9, pack=454.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "rami-levy"
       }
@@ -1663,7 +1817,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.1076,
         "priceUpdateTime": "2026-06-30T09:47:47",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290102397334, price=26.9, pack=250.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290102397334, price=26.9, pack=250.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "rami-levy"
       }
@@ -1685,7 +1839,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0545,
         "priceUpdateTime": "2026-06-05T21:43:59",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290102394814, price=10.9, pack=200.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290102394814, price=10.9, pack=200.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
       }
@@ -1707,7 +1861,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.01816,
         "priceUpdateTime": "2020-06-02T11:11:53",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290112357106, price=6.9, pack=380.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290112357106, price=6.9, pack=380.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
       }
@@ -1729,7 +1883,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.04938,
         "priceUpdateTime": "2015-06-02T16:40:10",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290005287510, price=7.9, pack=160.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290005287510, price=7.9, pack=160.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
       }
@@ -1751,7 +1905,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.04938,
         "priceUpdateTime": "2015-06-02T16:40:10",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290005287510, price=7.9, pack=160.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290005287510, price=7.9, pack=160.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
       }
@@ -1773,7 +1927,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0159,
         "priceUpdateTime": "2025-01-18T09:56:22",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290000144474, price=15.9, pack=1000.0 ml",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290000144474, price=15.9, pack=1000.0 ml",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
       }
@@ -1795,7 +1949,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.02475,
         "priceUpdateTime": "2015-12-24T10:39:31",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290015603560, price=9.9, pack=400.0 ml",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290015603560, price=9.9, pack=400.0 ml",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
       }
@@ -1817,7 +1971,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.01971,
         "priceUpdateTime": "2025-08-04T10:38:46",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290002040088, price=6.9, pack=350.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290002040088, price=6.9, pack=350.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
       }
@@ -1839,7 +1993,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.03475,
         "priceUpdateTime": "2026-06-08T14:45:00",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290117268643, price=13.9, pack=400.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290117268643, price=13.9, pack=400.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "rami-levy"
       }
@@ -1861,7 +2015,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.07756,
         "priceUpdateTime": "2024-04-22T15:51:04",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290000664019, price=34.9, pack=450.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290000664019, price=34.9, pack=450.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "rami-levy"
       }
@@ -1883,7 +2037,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.05059,
         "priceUpdateTime": "2026-01-26T09:23:07",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290003450602, price=12.9, pack=255.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290003450602, price=12.9, pack=255.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
       }
@@ -1905,9 +2059,31 @@
         "packOverride": null,
         "unitPriceNorm": 0.01816,
         "priceUpdateTime": "2022-07-21T15:56:45",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290110571184, price=6.9, pack=380.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290110571184, price=6.9, pack=380.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
+      }
+    },
+    "firm tofu tnuva": {
+      "ingredient_name": "firm tofu tnuva",
+      "keshet-teamim::013": {
+        "item_code": "7290110322021",
+        "gtin": "07290110322021",
+        "nameHe": "טופו תנובה עם בזיליק",
+        "brand": ",",
+        "packPrice": 13.9,
+        "packQty": 300.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.04633,
+        "priceUpdateTime": "2024-11-18T16:47:44",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290110322021, price=13.9, pack=300.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "shufersal"
       }
     },
     "greek yogurt 7%": {
@@ -1927,7 +2103,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0315,
         "priceUpdateTime": "2025-09-29T17:42:03",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290017065588, price=18.9, pack=600.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290017065588, price=18.9, pack=600.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
       }
@@ -1949,7 +2125,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.034,
         "priceUpdateTime": "2026-01-29T20:18:38",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290122781663, price=11.9, pack=350.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290122781663, price=11.9, pack=350.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
       }
@@ -1971,7 +2147,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0178,
         "priceUpdateTime": "2024-11-19T08:38:24",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=8076802085738, price=8.9, pack=500.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=8076802085738, price=8.9, pack=500.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
       }
@@ -1993,7 +2169,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0178,
         "priceUpdateTime": "2024-11-19T08:38:24",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=8076802085738, price=8.9, pack=500.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=8076802085738, price=8.9, pack=500.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
       }
@@ -2015,9 +2191,31 @@
         "packOverride": null,
         "unitPriceNorm": 0.0298,
         "priceUpdateTime": "2017-08-01T09:27:46",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290005095801, price=14.9, pack=500.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290005095801, price=14.9, pack=500.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "shufersal"
+      }
+    },
+    "pure flower honey": {
+      "ingredient_name": "pure flower honey",
+      "keshet-teamim::013": {
+        "item_code": "7290010032259",
+        "gtin": "07290010032259",
+        "nameHe": "דבש חמניות 500 גר",
+        "brand": ",",
+        "packPrice": 29.9,
+        "packQty": 500.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity and product name agree",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.0598,
+        "priceUpdateTime": "2025-08-30T12:33:39",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290010032259, price=29.9, pack=500.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "rami-levy"
       }
     },
     "toasted sesame oil": {
@@ -2037,7 +2235,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.106,
         "priceUpdateTime": "2026-03-02T08:18:54",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290012911804, price=15.9, pack=150.0 ml",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290012911804, price=15.9, pack=150.0 ml",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "shufersal"
       }
@@ -2059,7 +2257,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.035,
         "priceUpdateTime": "2024-04-11T20:21:22",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290018989333, price=3.5, pack=100.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290018989333, price=3.5, pack=100.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "shufersal"
       }
@@ -2081,7 +2279,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0049,
         "priceUpdateTime": "2023-05-01T11:26:29",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290000211503, price=4.9, pack=1000.0 g",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290000211503, price=4.9, pack=1000.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
       }
@@ -2089,23 +2287,23 @@
     "frozen green beans": {
       "ingredient_name": "frozen green beans",
       "keshet-teamim::013": {
-        "item_code": "7290000104683",
-        "gtin": "07290000104683",
-        "nameHe": "שעועית ירוקה שלמה 80",
+        "item_code": "7290020431011",
+        "gtin": "07290020431011",
+        "nameHe": "שעועית ירוקה שלמה מו",
         "brand": ",",
-        "packPrice": 21.9,
-        "packQty": 800.0,
+        "packPrice": 14.9,
+        "packQty": 700.0,
         "packUnit": "g",
         "packBasis": "feed quantity",
         "isWeighted": false,
         "selectionSource": "assistant",
         "selectionNote": null,
         "packOverride": null,
-        "unitPriceNorm": 0.02737,
-        "priceUpdateTime": "2024-05-28T14:31:33",
-        "metadataSource": "PriceFull7290785400000-013-202612060010.gz (published 2026-12-06T00:10:00+02:00, store 013): ItemCode=7290000104683, price=21.9, pack=800.0 g",
+        "unitPriceNorm": 0.02129,
+        "priceUpdateTime": "2026-06-08T13:36:59",
+        "metadataSource": "PriceFull7290785400000-001-013-20261207-001019.gz (published 2026-12-07T00:10:19+02:00, store 013): ItemCode=7290020431011, price=14.9, pack=700.0 g",
         "matchMethod": "exact-gtin",
-        "matchedFromChain": "shufersal"
+        "matchedFromChain": "rami-levy"
       }
     }
   },
