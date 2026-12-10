@@ -5,14 +5,14 @@
       "shefa-birkat-hashem::007": {
         "store_id": "007",
         "store_name": "שדרות האמוראים 45",
-        "source_file": "PriceFull7290058134977-000-007-20261209-050738.GZ",
-        "source_url": "https://shefabirkathashem.binaprojects.com/Download/PriceFull7290058134977-000-007-20261209-050738.GZ",
-        "published_at": "2026-12-09T05:07:38+02:00",
+        "source_file": "PriceFull7290058134977-000-007-20261210-050807.GZ",
+        "source_url": "https://shefabirkathashem.binaprojects.com/Download/PriceFull7290058134977-000-007-20261210-050807.GZ",
+        "published_at": "2026-12-10T05:08:07+02:00",
         "published_at_assumed_tz": "Asia/Jerusalem",
-        "retrieved_at": "2026-12-09T17:32:45.584818+00:00",
-        "sha256": "b4c23367f41b2f7860a7e25e27818a05cb71af72c7d94c6c50060ae9be88468d",
-        "item_count": 1537,
-        "priced_count": 31,
+        "retrieved_at": "2026-12-10T19:04:55.056633+00:00",
+        "sha256": "b6ee5ccebd569b6584d99cdddd487ee93a9236f7070843bfad42d610750dd219",
+        "item_count": 1470,
+        "priced_count": 32,
         "chain": "shefa-birkat-hashem",
         "kind": "physical",
         "address": "שדרות האמוראים 16",
@@ -22,6 +22,28 @@
     "drained_unpriced": []
   },
   "ingredients": {
+    "chickpea falafel mix": {
+      "ingredient_name": "Chickpea Falafel Mix",
+      "shefa-birkat-hashem::007": {
+        "item_code": "7290006983206",
+        "gtin": "07290006983206",
+        "nameHe": "פלאפל בקלי קלות 180 גרם",
+        "brand": "לא ידוע",
+        "packPrice": 11.1,
+        "packQty": 180.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity and product name agree",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.06167,
+        "priceUpdateTime": "2026-12-08T01:11:00",
+        "metadataSource": "PriceFull7290058134977-000-007-20261210-050807.GZ (published 2026-12-10T05:08:07+02:00, store 007): ItemCode=7290006983206, price=11.1, pack=180.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "yochananof"
+      }
+    },
     "classic spaghetti pasta": {
       "ingredient_name": "Classic Spaghetti Pasta",
       "shefa-birkat-hashem::007": {
@@ -39,53 +61,31 @@
         "packOverride": null,
         "unitPriceNorm": 0.0134,
         "priceUpdateTime": "2026-12-08T01:11:00",
-        "metadataSource": "PriceFull7290058134977-000-007-20261209-050738.GZ (published 2026-12-09T05:07:38+02:00, store 007): ItemCode=7290000060880, price=6.7, pack=500.0 g",
+        "metadataSource": "PriceFull7290058134977-000-007-20261210-050807.GZ (published 2026-12-10T05:08:07+02:00, store 007): ItemCode=7290000060880, price=6.7, pack=500.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
       }
     },
-    "cottage cheese 5%": {
-      "ingredient_name": "Cottage Cheese 5%",
+    "crushed canned tomatoes": {
+      "ingredient_name": "Crushed Canned Tomatoes",
       "shefa-birkat-hashem::007": {
-        "item_code": "7290011194246",
-        "gtin": "07290011194246",
-        "nameHe": "קוטג' 5% 250 גרם",
+        "item_code": "7290000208022",
+        "gtin": "07290000208022",
+        "nameHe": "עגבניות מרוסקות יכין 800 ג' A2.5",
         "brand": "לא ידוע",
-        "packPrice": 7.6,
-        "packQty": 250.0,
+        "packPrice": 11.1,
+        "packQty": 800.0,
         "packUnit": "g",
-        "packBasis": "feed quantity and product name agree",
+        "packBasis": "feed quantity",
         "isWeighted": false,
         "selectionSource": "assistant",
         "selectionNote": null,
         "packOverride": null,
-        "unitPriceNorm": 0.0304,
+        "unitPriceNorm": 0.01388,
         "priceUpdateTime": "2026-12-08T01:11:00",
-        "metadataSource": "PriceFull7290058134977-000-007-20261209-050738.GZ (published 2026-12-09T05:07:38+02:00, store 007): ItemCode=7290011194246, price=7.6, pack=250.0 g",
+        "metadataSource": "PriceFull7290058134977-000-007-20261210-050807.GZ (published 2026-12-10T05:08:07+02:00, store 007): ItemCode=7290000208022, price=11.1, pack=800.0 g",
         "matchMethod": "exact-gtin",
-        "matchedFromChain": "rami-levy"
-      }
-    },
-    "dry green lentils": {
-      "ingredient_name": "Dry Green Lentils",
-      "shefa-birkat-hashem::007": {
-        "item_code": "7290013677037",
-        "gtin": "07290013677037",
-        "nameHe": "עדשים ירוקות 500 גר' סלקטד",
-        "brand": "לא ידוע",
-        "packPrice": 10.0,
-        "packQty": 500.0,
-        "packUnit": "g",
-        "packBasis": "feed quantity and product name agree",
-        "isWeighted": false,
-        "selectionSource": "assistant",
-        "selectionNote": null,
-        "packOverride": null,
-        "unitPriceNorm": 0.02,
-        "priceUpdateTime": "2026-12-08T01:11:00",
-        "metadataSource": "PriceFull7290058134977-000-007-20261209-050738.GZ (published 2026-12-09T05:07:38+02:00, store 007): ItemCode=7290013677037, price=10.0, pack=500.0 g",
-        "matchMethod": "exact-gtin",
-        "matchedFromChain": "rami-levy"
+        "matchedFromChain": "yochananof"
       }
     },
     "fluffy jasmine rice": {
@@ -105,7 +105,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0129,
         "priceUpdateTime": "2026-12-08T01:11:00",
-        "metadataSource": "PriceFull7290058134977-000-007-20261209-050738.GZ (published 2026-12-09T05:07:38+02:00, store 007): ItemCode=7290100700396, price=12.9, pack=1000.0 g",
+        "metadataSource": "PriceFull7290058134977-000-007-20261210-050807.GZ (published 2026-12-10T05:08:07+02:00, store 007): ItemCode=7290100700396, price=12.9, pack=1000.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
       }
@@ -127,7 +127,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.00735,
         "priceUpdateTime": "2026-12-08T01:11:00",
-        "metadataSource": "PriceFull7290058134977-000-007-20261209-050738.GZ (published 2026-12-09T05:07:38+02:00, store 007): ItemCode=7290010945306, price=14.7, pack=2000.0 ml",
+        "metadataSource": "PriceFull7290058134977-000-007-20261210-050807.GZ (published 2026-12-10T05:08:07+02:00, store 007): ItemCode=7290010945306, price=14.7, pack=2000.0 ml",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
       }
@@ -149,7 +149,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0544,
         "priceUpdateTime": "2026-12-08T01:11:00",
-        "metadataSource": "PriceFull7290058134977-000-007-20261209-050738.GZ (published 2026-12-09T05:07:38+02:00, store 007): ItemCode=7290003751242, price=27.2, pack=500.0 g",
+        "metadataSource": "PriceFull7290058134977-000-007-20261210-050807.GZ (published 2026-12-10T05:08:07+02:00, store 007): ItemCode=7290003751242, price=27.2, pack=500.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "shufersal"
       }
@@ -171,7 +171,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.018,
         "priceUpdateTime": "2026-12-08T01:11:00",
-        "metadataSource": "PriceFull7290058134977-000-007-20261209-050738.GZ (published 2026-12-09T05:07:38+02:00, store 007): ItemCode=7290008636650, price=9.0, pack=500.0 g",
+        "metadataSource": "PriceFull7290058134977-000-007-20261210-050807.GZ (published 2026-12-10T05:08:07+02:00, store 007): ItemCode=7290008636650, price=9.0, pack=500.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "rami-levy"
       }
@@ -193,29 +193,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0258,
         "priceUpdateTime": "2026-12-08T01:11:00",
-        "metadataSource": "PriceFull7290058134977-000-007-20261209-050738.GZ (published 2026-12-09T05:07:38+02:00, store 007): ItemCode=7290000111186, price=12.9, pack=500.0 g",
-        "matchMethod": "exact-gtin",
-        "matchedFromChain": "osher-ad"
-      }
-    },
-    "paprika": {
-      "ingredient_name": "Paprika",
-      "shefa-birkat-hashem::007": {
-        "item_code": "7290002319429",
-        "gtin": "07290002319429",
-        "nameHe": "פפריקה מתוקה 80 גרם צנצנת",
-        "brand": "לא ידוע",
-        "packPrice": 6.0,
-        "packQty": 80.0,
-        "packUnit": "g",
-        "packBasis": "feed quantity and product name agree",
-        "isWeighted": false,
-        "selectionSource": "assistant",
-        "selectionNote": null,
-        "packOverride": null,
-        "unitPriceNorm": 0.075,
-        "priceUpdateTime": "2026-12-08T01:11:00",
-        "metadataSource": "PriceFull7290058134977-000-007-20261209-050738.GZ (published 2026-12-09T05:07:38+02:00, store 007): ItemCode=7290002319429, price=6.0, pack=80.0 g",
+        "metadataSource": "PriceFull7290058134977-000-007-20261210-050807.GZ (published 2026-12-10T05:08:07+02:00, store 007): ItemCode=7290000111186, price=12.9, pack=500.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
       }
@@ -237,7 +215,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0565,
         "priceUpdateTime": "2026-12-08T01:11:00",
-        "metadataSource": "PriceFull7290058134977-000-007-20261209-050738.GZ (published 2026-12-09T05:07:38+02:00, store 007): ItemCode=7290102394814, price=11.3, pack=200.0 g",
+        "metadataSource": "PriceFull7290058134977-000-007-20261210-050807.GZ (published 2026-12-10T05:08:07+02:00, store 007): ItemCode=7290102394814, price=11.3, pack=200.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
       }
@@ -259,7 +237,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0247,
         "priceUpdateTime": "2026-12-08T01:11:00",
-        "metadataSource": "PriceFull7290058134977-000-007-20261209-050738.GZ (published 2026-12-09T05:07:38+02:00, store 007): ItemCode=7290000572819, price=24.7, pack=1000.0 g",
+        "metadataSource": "PriceFull7290058134977-000-007-20261210-050807.GZ (published 2026-12-10T05:08:07+02:00, store 007): ItemCode=7290000572819, price=24.7, pack=1000.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "yochananof"
       }
@@ -281,7 +259,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.02543,
         "priceUpdateTime": "2026-12-08T01:11:00",
-        "metadataSource": "PriceFull7290058134977-000-007-20261209-050738.GZ (published 2026-12-09T05:07:38+02:00, store 007): ItemCode=7290100680711, price=8.9, pack=350.0 g",
+        "metadataSource": "PriceFull7290058134977-000-007-20261210-050807.GZ (published 2026-12-10T05:08:07+02:00, store 007): ItemCode=7290100680711, price=8.9, pack=350.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
       }
@@ -303,7 +281,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.02348,
         "priceUpdateTime": "2026-12-08T01:11:00",
-        "metadataSource": "PriceFull7290058134977-000-007-20261209-050738.GZ (published 2026-12-09T05:07:38+02:00, store 007): ItemCode=7290000474502, price=5.87, pack=250.0 g",
+        "metadataSource": "PriceFull7290058134977-000-007-20261210-050807.GZ (published 2026-12-10T05:08:07+02:00, store 007): ItemCode=7290000474502, price=5.87, pack=250.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "rami-levy"
       }
@@ -325,7 +303,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.045,
         "priceUpdateTime": "2026-12-08T01:11:00",
-        "metadataSource": "PriceFull7290058134977-000-007-20261209-050738.GZ (published 2026-12-09T05:07:38+02:00, store 007): ItemCode=7290116534244, price=13.5, pack=300.0 ml",
+        "metadataSource": "PriceFull7290058134977-000-007-20261210-050807.GZ (published 2026-12-10T05:08:07+02:00, store 007): ItemCode=7290116534244, price=13.5, pack=300.0 ml",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
       }
@@ -333,11 +311,11 @@
     "sweet paprika": {
       "ingredient_name": "Sweet Paprika",
       "shefa-birkat-hashem::007": {
-        "item_code": "7290002319429",
-        "gtin": "07290002319429",
-        "nameHe": "פפריקה מתוקה 80 גרם צנצנת",
+        "item_code": "7290011254117",
+        "gtin": "07290011254117",
+        "nameHe": "פפריקה מתוקה 80 גרם שקית",
         "brand": "לא ידוע",
-        "packPrice": 6.0,
+        "packPrice": 4.5,
         "packQty": 80.0,
         "packUnit": "g",
         "packBasis": "feed quantity and product name agree",
@@ -345,11 +323,11 @@
         "selectionSource": "assistant",
         "selectionNote": null,
         "packOverride": null,
-        "unitPriceNorm": 0.075,
+        "unitPriceNorm": 0.05625,
         "priceUpdateTime": "2026-12-08T01:11:00",
-        "metadataSource": "PriceFull7290058134977-000-007-20261209-050738.GZ (published 2026-12-09T05:07:38+02:00, store 007): ItemCode=7290002319429, price=6.0, pack=80.0 g",
+        "metadataSource": "PriceFull7290058134977-000-007-20261210-050807.GZ (published 2026-12-10T05:08:07+02:00, store 007): ItemCode=7290011254117, price=4.5, pack=80.0 g",
         "matchMethod": "exact-gtin",
-        "matchedFromChain": "osher-ad"
+        "matchedFromChain": "rami-levy"
       }
     },
     "toasted pasta pearls (ptitim)": {
@@ -369,7 +347,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0156,
         "priceUpdateTime": "2026-12-08T01:11:00",
-        "metadataSource": "PriceFull7290058134977-000-007-20261209-050738.GZ (published 2026-12-09T05:07:38+02:00, store 007): ItemCode=7290000060408, price=7.8, pack=500.0 g",
+        "metadataSource": "PriceFull7290058134977-000-007-20261210-050807.GZ (published 2026-12-10T05:08:07+02:00, store 007): ItemCode=7290000060408, price=7.8, pack=500.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
       }
@@ -391,7 +369,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.02587,
         "priceUpdateTime": "2026-12-08T01:11:00",
-        "metadataSource": "PriceFull7290058134977-000-007-20261209-050738.GZ (published 2026-12-09T05:07:38+02:00, store 007): ItemCode=7290016967074, price=19.4, pack=750.0 g",
+        "metadataSource": "PriceFull7290058134977-000-007-20261210-050807.GZ (published 2026-12-10T05:08:07+02:00, store 007): ItemCode=7290016967074, price=19.4, pack=750.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
       }
@@ -413,7 +391,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.04806,
         "priceUpdateTime": "2026-12-08T01:11:00",
-        "metadataSource": "PriceFull7290058134977-000-007-20261209-050738.GZ (published 2026-12-09T05:07:38+02:00, store 007): ItemCode=7290008989091, price=14.9, pack=310.0 g",
+        "metadataSource": "PriceFull7290058134977-000-007-20261210-050807.GZ (published 2026-12-10T05:08:07+02:00, store 007): ItemCode=7290008989091, price=14.9, pack=310.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "yochananof"
       }
@@ -435,7 +413,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.05275,
         "priceUpdateTime": "2026-12-08T01:11:00",
-        "metadataSource": "PriceFull7290058134977-000-007-20261209-050738.GZ (published 2026-12-09T05:07:38+02:00, store 007): ItemCode=7290002973218, price=21.1, pack=400.0 g",
+        "metadataSource": "PriceFull7290058134977-000-007-20261210-050807.GZ (published 2026-12-10T05:08:07+02:00, store 007): ItemCode=7290002973218, price=21.1, pack=400.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "rami-levy"
       }
@@ -457,7 +435,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.04253,
         "priceUpdateTime": "2026-12-08T01:11:00",
-        "metadataSource": "PriceFull7290058134977-000-007-20261209-050738.GZ (published 2026-12-09T05:07:38+02:00, store 007): ItemCode=7290019603498, price=31.9, pack=750.0 ml",
+        "metadataSource": "PriceFull7290058134977-000-007-20261210-050807.GZ (published 2026-12-10T05:08:07+02:00, store 007): ItemCode=7290019603498, price=31.9, pack=750.0 ml",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "rami-levy"
       }
@@ -479,7 +457,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.007,
         "priceUpdateTime": "2026-12-08T01:11:00",
-        "metadataSource": "PriceFull7290058134977-000-007-20261209-050738.GZ (published 2026-12-09T05:07:38+02:00, store 007): ItemCode=7290000209012, price=7.0, pack=1000.0 ml",
+        "metadataSource": "PriceFull7290058134977-000-007-20261210-050807.GZ (published 2026-12-10T05:08:07+02:00, store 007): ItemCode=7290000209012, price=7.0, pack=1000.0 ml",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "rami-levy"
       }
@@ -501,7 +479,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0171,
         "priceUpdateTime": "2026-12-08T01:11:00",
-        "metadataSource": "PriceFull7290058134977-000-007-20261209-050738.GZ (published 2026-12-09T05:07:38+02:00, store 007): ItemCode=7290017068954, price=17.1, pack=1000.0 g",
+        "metadataSource": "PriceFull7290058134977-000-007-20261210-050807.GZ (published 2026-12-10T05:08:07+02:00, store 007): ItemCode=7290017068954, price=17.1, pack=1000.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
       }
@@ -523,7 +501,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0171,
         "priceUpdateTime": "2026-12-08T01:11:00",
-        "metadataSource": "PriceFull7290058134977-000-007-20261209-050738.GZ (published 2026-12-09T05:07:38+02:00, store 007): ItemCode=7290017068954, price=17.1, pack=1000.0 g",
+        "metadataSource": "PriceFull7290058134977-000-007-20261210-050807.GZ (published 2026-12-10T05:08:07+02:00, store 007): ItemCode=7290017068954, price=17.1, pack=1000.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
       }
@@ -545,7 +523,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0565,
         "priceUpdateTime": "2026-12-08T01:11:00",
-        "metadataSource": "PriceFull7290058134977-000-007-20261209-050738.GZ (published 2026-12-09T05:07:38+02:00, store 007): ItemCode=7290102394814, price=11.3, pack=200.0 g",
+        "metadataSource": "PriceFull7290058134977-000-007-20261210-050807.GZ (published 2026-12-10T05:08:07+02:00, store 007): ItemCode=7290102394814, price=11.3, pack=200.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
       }
@@ -567,9 +545,53 @@
         "packOverride": null,
         "unitPriceNorm": 0.02429,
         "priceUpdateTime": "2026-12-08T01:11:00",
-        "metadataSource": "PriceFull7290058134977-000-007-20261209-050738.GZ (published 2026-12-09T05:07:38+02:00, store 007): ItemCode=7290006653819, price=8.5, pack=350.0 g",
+        "metadataSource": "PriceFull7290058134977-000-007-20261210-050807.GZ (published 2026-12-10T05:08:07+02:00, store 007): ItemCode=7290006653819, price=8.5, pack=350.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "rami-levy"
+      }
+    },
+    "farm eggs": {
+      "ingredient_name": "farm eggs",
+      "shefa-birkat-hashem::007": {
+        "item_code": "7290001201619",
+        "gtin": "07290001201619",
+        "nameHe": "M ביצים 18 יח'",
+        "brand": "לא ידוע",
+        "packPrice": 20.1,
+        "packQty": 18.0,
+        "packUnit": "units",
+        "packBasis": "count in product name",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 1.11667,
+        "priceUpdateTime": "2026-12-08T01:11:00",
+        "metadataSource": "PriceFull7290058134977-000-007-20261210-050807.GZ (published 2026-12-10T05:08:07+02:00, store 007): ItemCode=7290001201619, price=20.1, pack=18.0 units",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "shufersal"
+      }
+    },
+    "farm eggs (12 pk)": {
+      "ingredient_name": "farm eggs (12 pk)",
+      "shefa-birkat-hashem::007": {
+        "item_code": "7290001201619",
+        "gtin": "07290001201619",
+        "nameHe": "M ביצים 18 יח'",
+        "brand": "לא ידוע",
+        "packPrice": 20.1,
+        "packQty": 18.0,
+        "packUnit": "units",
+        "packBasis": "count in product name",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 1.11667,
+        "priceUpdateTime": "2026-12-08T01:11:00",
+        "metadataSource": "PriceFull7290058134977-000-007-20261210-050807.GZ (published 2026-12-10T05:08:07+02:00, store 007): ItemCode=7290001201619, price=20.1, pack=18.0 units",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "shufersal"
       }
     },
     "herb pepper sauce (skhug / harissa)": {
@@ -589,7 +611,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.06,
         "priceUpdateTime": "2026-12-08T01:11:00",
-        "metadataSource": "PriceFull7290058134977-000-007-20261209-050738.GZ (published 2026-12-09T05:07:38+02:00, store 007): ItemCode=7290013525802, price=9.0, pack=150.0 g",
+        "metadataSource": "PriceFull7290058134977-000-007-20261210-050807.GZ (published 2026-12-10T05:08:07+02:00, store 007): ItemCode=7290013525802, price=9.0, pack=150.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "rami-levy"
       }
@@ -611,7 +633,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0156,
         "priceUpdateTime": "2026-12-08T01:11:00",
-        "metadataSource": "PriceFull7290058134977-000-007-20261209-050738.GZ (published 2026-12-09T05:07:38+02:00, store 007): ItemCode=7290000060408, price=7.8, pack=500.0 g",
+        "metadataSource": "PriceFull7290058134977-000-007-20261210-050807.GZ (published 2026-12-10T05:08:07+02:00, store 007): ItemCode=7290000060408, price=7.8, pack=500.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "shufersal"
       }
@@ -633,7 +655,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.022,
         "priceUpdateTime": "2026-12-08T01:11:00",
-        "metadataSource": "PriceFull7290058134977-000-007-20261209-050738.GZ (published 2026-12-09T05:07:38+02:00, store 007): ItemCode=7290003411276, price=11.0, pack=500.0 g",
+        "metadataSource": "PriceFull7290058134977-000-007-20261210-050807.GZ (published 2026-12-10T05:08:07+02:00, store 007): ItemCode=7290003411276, price=11.0, pack=500.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "rami-levy"
       }
@@ -655,7 +677,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0167,
         "priceUpdateTime": "2026-12-08T01:11:00",
-        "metadataSource": "PriceFull7290058134977-000-007-20261209-050738.GZ (published 2026-12-09T05:07:38+02:00, store 007): ItemCode=7290018540329, price=14.7, pack=880.0 g",
+        "metadataSource": "PriceFull7290058134977-000-007-20261210-050807.GZ (published 2026-12-10T05:08:07+02:00, store 007): ItemCode=7290018540329, price=14.7, pack=880.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "shufersal"
       }
@@ -677,7 +699,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.015,
         "priceUpdateTime": "2026-12-08T01:11:00",
-        "metadataSource": "PriceFull7290058134977-000-007-20261209-050738.GZ (published 2026-12-09T05:07:38+02:00, store 007): ItemCode=7290010153534, price=6.0, pack=400.0 g",
+        "metadataSource": "PriceFull7290058134977-000-007-20261210-050807.GZ (published 2026-12-10T05:08:07+02:00, store 007): ItemCode=7290010153534, price=6.0, pack=400.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "shufersal"
       }
@@ -699,7 +721,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.009,
         "priceUpdateTime": "2026-12-08T01:11:00",
-        "metadataSource": "PriceFull7290058134977-000-007-20261209-050738.GZ (published 2026-12-09T05:07:38+02:00, store 007): ItemCode=7290013677822, price=9.0, pack=1000.0 g",
+        "metadataSource": "PriceFull7290058134977-000-007-20261210-050807.GZ (published 2026-12-10T05:08:07+02:00, store 007): ItemCode=7290013677822, price=9.0, pack=1000.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "rami-levy"
       }
