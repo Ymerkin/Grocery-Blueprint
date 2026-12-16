@@ -36,6 +36,17 @@ class StoreSync(unittest.TestCase):
         d,p=self.build([make_item()]);self.assertFalse(p);e=d['ingredients']['rice']['super-yuda::201'];self.assertEqual(e['matchMethod'],'exact-gtin');self.assertEqual(e['packQty'],1000);self.assertEqual(e['selectionSource'],'assistant');self.assertEqual(d['metadata']['chains']['super-yuda::201']['store_id'],'201')
     def test_schema3_source_can_seed(self):
         self.old['ingredients']['rice']['rami-levy::039']=self.old['ingredients']['rice'].pop('rami-levy');d,_=self.build([make_item()]);self.assertTrue(d['ingredients'])
+    def test_non_legacy_chain_branch_can_seed(self):
+        # tiv-taam has no legacy default store in fp.CHAINS; its validated branch entry must still seed.
+        self.maps['pins']['Rice']={'tiv-taam':self.pin};self.old['ingredients']['rice']={'ingredient_name':'Rice','tiv-taam::025':self.old['ingredients']['rice']['rami-levy']}
+        d,_=self.build([make_item()]);self.assertEqual(d['ingredients']['rice']['super-yuda::201']['matchMethod'],'exact-gtin')
+    def test_stale_reference_code_does_not_block_current_branch(self):
+        e=self.old['ingredients']['rice']['rami-levy'];self.old['ingredients']['rice']['rami-levy']=dict(e,item_code=barcode('729123456788'));self.old['ingredients']['rice']['rami-levy::039']=e
+        d,_=self.build([make_item()]);self.assertTrue(d['ingredients'])
+    def test_other_chain_branch_cannot_seed_for_pin(self):
+        # An entry under a different chain's branch key must never satisfy this chain's pin.
+        self.old['ingredients']['rice']={'ingredient_name':'Rice','tiv-taam::025':self.old['ingredients']['rice']['rami-levy']}
+        d,_=self.build([make_item()]);self.assertFalse(d['ingredients'])
     def test_same_name_different_barcode_no_match(self):d,_=self.build([make_item(code=barcode('729123456788'))]);self.assertFalse(d['ingredients'])
     def test_same_barcode_different_name_no_match(self):d,_=self.build([make_item(name='פסטה 1 ק"ג')]);self.assertFalse(d['ingredients'])
     def test_same_barcode_wrong_size_no_match(self):d,_=self.build([make_item(name='אורז בסמטי 2 ק"ג',qty='2')]);self.assertFalse(d['ingredients'])
