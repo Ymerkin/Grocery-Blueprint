@@ -9,10 +9,10 @@
         "source_url": "https://url.publishedprices.co.il/file/d/PriceFull7290873255550-000-024-20261216-004004.gz",
         "published_at": "2026-12-16T00:40:04+02:00",
         "published_at_assumed_tz": "Asia/Jerusalem",
-        "retrieved_at": "2026-12-16T00:01:16.223179+00:00",
+        "retrieved_at": "2026-12-16T15:03:42.216853+00:00",
         "sha256": "090111e2546406df48107e9023814f33ee74ac00aaeb4402649fc2ba6c59bba2",
         "item_count": 13764,
-        "priced_count": 101,
+        "priced_count": 103,
         "chain": "tiv-taam",
         "kind": "physical",
         "address": "סוקולוב 46 כיכר המושבה",
@@ -1956,6 +1956,28 @@
         "matchMethod": "chain-local-pin"
       }
     },
+    "ground beef": {
+      "ingredient_name": "ground beef",
+      "tiv-taam::024": {
+        "item_code": "7290010922406",
+        "gtin": "07290010922406",
+        "nameHe": "בשר טחון בלדי טהור 500 גר",
+        "brand": "לא ידוע",
+        "packPrice": 44.9,
+        "packQty": 500.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity and product name agree",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.0898,
+        "priceUpdateTime": "2025-11-05T11:01:00",
+        "metadataSource": "PriceFull7290873255550-000-024-20261216-004004.gz (published 2026-12-16T00:40:04+02:00, store 024): ItemCode=7290010922406, price=44.9, pack=500.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "fresh-market"
+      }
+    },
     "ground coriander": {
       "ingredient_name": "ground coriander",
       "tiv-taam::024": {
@@ -2101,6 +2123,28 @@
         "priceUpdateTime": "2025-01-14T11:53:00",
         "metadataSource": "PriceFull7290873255550-000-024-20261216-004004.gz (published 2026-12-16T00:40:04+02:00, store 024): ItemCode=7290005095801, price=15.9, pack=500.0 g",
         "matchMethod": "chain-local-pin"
+      }
+    },
+    "pitted syrian / manzanilla olives": {
+      "ingredient_name": "pitted syrian / manzanilla olives",
+      "tiv-taam::024": {
+        "item_code": "7290014890152",
+        "gtin": "07290014890152",
+        "nameHe": "שמנת זיתים 25% 225 גר",
+        "brand": "לא ידוע",
+        "packPrice": 12.9,
+        "packQty": 225.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity and product name agree",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.05733,
+        "priceUpdateTime": "2026-11-09T09:18:00",
+        "metadataSource": "PriceFull7290873255550-000-024-20261216-004004.gz (published 2026-12-16T00:40:04+02:00, store 024): ItemCode=7290014890152, price=12.9, pack=225.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "rami-levy"
       }
     },
     "pure date silan": {
@@ -2261,8 +2305,6 @@
   "warnings": [
     "tiv-taam::024 | chicken pargiyot: pinned code 7290003570164 not in PriceFull7290873255550-000-024-20261216-004004.gz",
     "tiv-taam::024 | cucumbers in brine (pickles): pinned code 7290117268643 not in PriceFull7290873255550-000-024-20261216-004004.gz",
-    "tiv-taam::024 | ground beef: pinned code 7290117610480 not in PriceFull7290873255550-000-024-20261216-004004.gz",
-    "tiv-taam::024 | pitted syrian / manzanilla olives: pinned code 5201043001206 not in PriceFull7290873255550-000-024-20261216-004004.gz",
     "tiv-taam::024 | za'atar with sesame: pinned code 7290015130981 not in PriceFull7290873255550-000-024-20261216-004004.gz",
     "tiv-taam::024 | frozen broccoli: pinned code 7290018989555 not in PriceFull7290873255550-000-024-20261216-004004.gz",
     "tiv-taam::024 | pearl barley: code 7290100700020 has no derivable pack size or valid price"
@@ -2273,8 +2315,6 @@
       "warnings": [
         "tiv-taam::024 | chicken pargiyot: pinned code 7290003570164 not in PriceFull7290873255550-000-024-20261216-004004.gz",
         "tiv-taam::024 | cucumbers in brine (pickles): pinned code 7290117268643 not in PriceFull7290873255550-000-024-20261216-004004.gz",
-        "tiv-taam::024 | ground beef: pinned code 7290117610480 not in PriceFull7290873255550-000-024-20261216-004004.gz",
-        "tiv-taam::024 | pitted syrian / manzanilla olives: pinned code 5201043001206 not in PriceFull7290873255550-000-024-20261216-004004.gz",
         "tiv-taam::024 | za'atar with sesame: pinned code 7290015130981 not in PriceFull7290873255550-000-024-20261216-004004.gz",
         "tiv-taam::024 | frozen broccoli: pinned code 7290018989555 not in PriceFull7290873255550-000-024-20261216-004004.gz",
         "tiv-taam::024 | pearl barley: code 7290100700020 has no derivable pack size or valid price"

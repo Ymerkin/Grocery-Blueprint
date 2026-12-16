@@ -9,10 +9,10 @@
         "source_url": "https://url.publishedprices.co.il/file/d/PriceFull7290873255550-000-023-20261216-004004.gz",
         "published_at": "2026-12-16T00:40:04+02:00",
         "published_at_assumed_tz": "Asia/Jerusalem",
-        "retrieved_at": "2026-12-16T00:01:12.557548+00:00",
+        "retrieved_at": "2026-12-16T15:03:31.495022+00:00",
         "sha256": "b8a6af3de12c811d294b03d209c592e2044d06fb0e8a91a9b71fa2f9b7a579c7",
         "item_count": 13610,
-        "priced_count": 105,
+        "priced_count": 107,
         "chain": "tiv-taam",
         "kind": "physical",
         "address": "דולב 14",
@@ -336,6 +336,28 @@
         "metadataSource": "PriceFull7290873255550-000-023-20261216-004004.gz (published 2026-12-16T00:40:04+02:00, store 023): ItemCode=7290000446547, price=15.9, pack=350.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "shufersal"
+      }
+    },
+    "crushed canned tomatoes": {
+      "ingredient_name": "Crushed Canned Tomatoes",
+      "tiv-taam::023": {
+        "item_code": "7290112357045",
+        "gtin": "07290112357045",
+        "nameHe": "עגבניות איטלקיות מרוסקות טעם הטבע 390 גר",
+        "brand": "לא ידוע",
+        "packPrice": 9.0,
+        "packQty": 390.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity and product name agree",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.02308,
+        "priceUpdateTime": "2024-12-09T09:51:00",
+        "metadataSource": "PriceFull7290873255550-000-023-20261216-004004.gz (published 2026-12-16T00:40:04+02:00, store 023): ItemCode=7290112357045, price=9.0, pack=390.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "rami-levy"
       }
     },
     "dry brown lentils": {
@@ -2273,6 +2295,28 @@
         "matchMethod": "chain-local-pin"
       }
     },
+    "tomato paste (28-30%)": {
+      "ingredient_name": "tomato paste (28-30%)",
+      "tiv-taam::023": {
+        "item_code": "7290018989333",
+        "gtin": "07290018989333",
+        "nameHe": "רסק עגבניות טבעי יכין 100 גר",
+        "brand": "לא ידוע",
+        "packPrice": 3.8,
+        "packQty": 100.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity and product name agree",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.038,
+        "priceUpdateTime": "2026-01-15T09:02:00",
+        "metadataSource": "PriceFull7290873255550-000-023-20261216-004004.gz (published 2026-12-16T00:40:04+02:00, store 023): ItemCode=7290018989333, price=3.8, pack=100.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "shufersal"
+      }
+    },
     "white / brown sugar": {
       "ingredient_name": "white / brown sugar",
       "tiv-taam::023": {
@@ -2347,7 +2391,6 @@
   "warnings": [
     "tiv-taam::023 | chicken pargiyot: pinned code 7290003570164 not in PriceFull7290873255550-000-023-20261216-004004.gz",
     "tiv-taam::023 | pitted syrian / manzanilla olives: pinned code 5201043001206 not in PriceFull7290873255550-000-023-20261216-004004.gz",
-    "tiv-taam::023 | tomato paste (28-30%): pinned code 7290117266144 not in PriceFull7290873255550-000-023-20261216-004004.gz",
     "tiv-taam::023 | frozen broccoli: pinned code 7290018989555 not in PriceFull7290873255550-000-023-20261216-004004.gz",
     "tiv-taam::023 | pearl barley: code 7290100700020 has no derivable pack size or valid price"
   ],
@@ -2357,7 +2400,6 @@
       "warnings": [
         "tiv-taam::023 | chicken pargiyot: pinned code 7290003570164 not in PriceFull7290873255550-000-023-20261216-004004.gz",
         "tiv-taam::023 | pitted syrian / manzanilla olives: pinned code 5201043001206 not in PriceFull7290873255550-000-023-20261216-004004.gz",
-        "tiv-taam::023 | tomato paste (28-30%): pinned code 7290117266144 not in PriceFull7290873255550-000-023-20261216-004004.gz",
         "tiv-taam::023 | frozen broccoli: pinned code 7290018989555 not in PriceFull7290873255550-000-023-20261216-004004.gz",
         "tiv-taam::023 | pearl barley: code 7290100700020 has no derivable pack size or valid price"
       ]

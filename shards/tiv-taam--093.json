@@ -9,10 +9,10 @@
         "source_url": "https://url.publishedprices.co.il/file/d/PriceFull7290873255550-000-093-20261216-004004.gz",
         "published_at": "2026-12-16T00:40:04+02:00",
         "published_at_assumed_tz": "Asia/Jerusalem",
-        "retrieved_at": "2026-12-16T00:01:54.964771+00:00",
+        "retrieved_at": "2026-12-16T15:04:20.836139+00:00",
         "sha256": "6d28f6e02ff8b206259dcb8d707d890375a462cae5885eda997f396fb4d957a0",
         "item_count": 7744,
-        "priced_count": 82,
+        "priced_count": 87,
         "chain": "tiv-taam",
         "kind": "physical",
         "address": "נעמי שמר 15",
@@ -1590,6 +1590,28 @@
         "matchMethod": "chain-local-pin"
       }
     },
+    "couscous": {
+      "ingredient_name": "couscous",
+      "tiv-taam::093": {
+        "item_code": "7290006653819",
+        "gtin": "07290006653819",
+        "nameHe": "פתיתי קוסקוס דק 350 גרם",
+        "brand": "לא ידוע",
+        "packPrice": 8.9,
+        "packQty": 350.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity and product name agree",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.02543,
+        "priceUpdateTime": "2026-11-10T07:54:00",
+        "metadataSource": "PriceFull7290873255550-000-093-20261216-004004.gz (published 2026-12-16T00:40:04+02:00, store 093): ItemCode=7290006653819, price=8.9, pack=350.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "rami-levy"
+      }
+    },
     "denis / tilapia fillets": {
       "ingredient_name": "denis / tilapia fillets",
       "tiv-taam::093": {
@@ -1609,6 +1631,28 @@
         "priceUpdateTime": "2025-10-23T10:36:00",
         "metadataSource": "PriceFull7290873255550-000-093-20261216-004004.gz (published 2026-12-16T00:40:04+02:00, store 093): ItemCode=7290000652542, price=34.9, pack=1000.0 g",
         "matchMethod": "chain-local-pin"
+      }
+    },
+    "dijon / yellow mustard": {
+      "ingredient_name": "dijon / yellow mustard",
+      "tiv-taam::093": {
+        "item_code": "7290011587826",
+        "gtin": "07290011587826",
+        "nameHe": "חרדל דיזון 370 גרם",
+        "brand": "לא ידוע",
+        "packPrice": 14.9,
+        "packQty": 370.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity and product name agree",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.04027,
+        "priceUpdateTime": "2025-10-23T21:09:00",
+        "metadataSource": "PriceFull7290873255550-000-093-20261216-004004.gz (published 2026-12-16T00:40:04+02:00, store 093): ItemCode=7290011587826, price=14.9, pack=370.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "fresh-market"
       }
     },
     "dry green / brown lentils": {
@@ -1651,6 +1695,72 @@
         "priceUpdateTime": "2025-10-23T20:24:00",
         "metadataSource": "PriceFull7290873255550-000-093-20261216-004004.gz (published 2026-12-16T00:40:04+02:00, store 093): ItemCode=7290110322014, price=14.5, pack=300.0 g",
         "matchMethod": "chain-local-pin"
+      }
+    },
+    "greek yogurt 7%": {
+      "ingredient_name": "greek yogurt 7%",
+      "tiv-taam::093": {
+        "item_code": "7290013771384",
+        "gtin": "07290013771384",
+        "nameHe": "יוגורט יווני 400 גר",
+        "brand": "לא ידוע",
+        "packPrice": 17.5,
+        "packQty": 400.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity and product name agree",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.04375,
+        "priceUpdateTime": "2025-10-23T17:54:00",
+        "metadataSource": "PriceFull7290873255550-000-093-20261216-004004.gz (published 2026-12-16T00:40:04+02:00, store 093): ItemCode=7290013771384, price=17.5, pack=400.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "fresh-market"
+      }
+    },
+    "ground beef": {
+      "ingredient_name": "ground beef",
+      "tiv-taam::093": {
+        "item_code": "7290010922406",
+        "gtin": "07290010922406",
+        "nameHe": "בשר טחון בלדי טהור 500 גר",
+        "brand": "לא ידוע",
+        "packPrice": 44.9,
+        "packQty": 500.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity and product name agree",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.0898,
+        "priceUpdateTime": "2025-11-06T09:01:00",
+        "metadataSource": "PriceFull7290873255550-000-093-20261216-004004.gz (published 2026-12-16T00:40:04+02:00, store 093): ItemCode=7290010922406, price=44.9, pack=500.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "fresh-market"
+      }
+    },
+    "natural peanut butter": {
+      "ingredient_name": "natural peanut butter",
+      "tiv-taam::093": {
+        "item_code": "7290019297536",
+        "gtin": "07290019297536",
+        "nameHe": "חמאת בוטנים עם שברי בוטנים 510 גרם",
+        "brand": "לא ידוע",
+        "packPrice": 15.9,
+        "packQty": 510.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity and product name agree",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.03118,
+        "priceUpdateTime": "2025-10-23T18:15:00",
+        "metadataSource": "PriceFull7290873255550-000-093-20261216-004004.gz (published 2026-12-16T00:40:04+02:00, store 093): ItemCode=7290019297536, price=15.9, pack=510.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "shufersal"
       }
     },
     "pasta pearls (ptitim)": {
@@ -1852,16 +1962,11 @@
   },
   "warnings": [
     "tiv-taam::093 | chicken pargiyot: pinned code 7290003570164 not in PriceFull7290873255550-000-093-20261216-004004.gz",
-    "tiv-taam::093 | couscous: pinned code 7290002040064 not in PriceFull7290873255550-000-093-20261216-004004.gz",
     "tiv-taam::093 | cucumbers in brine (pickles): pinned code 7290117268643 not in PriceFull7290873255550-000-093-20261216-004004.gz",
-    "tiv-taam::093 | dijon / yellow mustard: pinned code 7290015695824 not in PriceFull7290873255550-000-093-20261216-004004.gz",
     "tiv-taam::093 | farm eggs: pinned code 7290001201893 not in PriceFull7290873255550-000-093-20261216-004004.gz",
     "tiv-taam::093 | farm eggs (12 pk): pinned code 7290001201893 not in PriceFull7290873255550-000-093-20261216-004004.gz",
-    "tiv-taam::093 | greek yogurt 7%: pinned code 4770265214752 not in PriceFull7290873255550-000-093-20261216-004004.gz",
-    "tiv-taam::093 | ground beef: pinned code 7290117610480 not in PriceFull7290873255550-000-093-20261216-004004.gz",
     "tiv-taam::093 | ground coriander: pinned code 7290010002016 not in PriceFull7290873255550-000-093-20261216-004004.gz",
     "tiv-taam::093 | herb pepper sauce (skhug / harissa): pinned code 7290010154418 not in PriceFull7290873255550-000-093-20261216-004004.gz",
-    "tiv-taam::093 | natural peanut butter: pinned code 7290002881506 not in PriceFull7290873255550-000-093-20261216-004004.gz",
     "tiv-taam::093 | pickled mango sauce (amba): pinned code 7290005095801 not in PriceFull7290873255550-000-093-20261216-004004.gz",
     "tiv-taam::093 | pitted syrian / manzanilla olives: pinned code 5201043001206 not in PriceFull7290873255550-000-093-20261216-004004.gz",
     "tiv-taam::093 | pure date silan: pinned code 7290016146103 not in PriceFull7290873255550-000-093-20261216-004004.gz",
@@ -1874,16 +1979,11 @@
       "status": "ok",
       "warnings": [
         "tiv-taam::093 | chicken pargiyot: pinned code 7290003570164 not in PriceFull7290873255550-000-093-20261216-004004.gz",
-        "tiv-taam::093 | couscous: pinned code 7290002040064 not in PriceFull7290873255550-000-093-20261216-004004.gz",
         "tiv-taam::093 | cucumbers in brine (pickles): pinned code 7290117268643 not in PriceFull7290873255550-000-093-20261216-004004.gz",
-        "tiv-taam::093 | dijon / yellow mustard: pinned code 7290015695824 not in PriceFull7290873255550-000-093-20261216-004004.gz",
         "tiv-taam::093 | farm eggs: pinned code 7290001201893 not in PriceFull7290873255550-000-093-20261216-004004.gz",
         "tiv-taam::093 | farm eggs (12 pk): pinned code 7290001201893 not in PriceFull7290873255550-000-093-20261216-004004.gz",
-        "tiv-taam::093 | greek yogurt 7%: pinned code 4770265214752 not in PriceFull7290873255550-000-093-20261216-004004.gz",
-        "tiv-taam::093 | ground beef: pinned code 7290117610480 not in PriceFull7290873255550-000-093-20261216-004004.gz",
         "tiv-taam::093 | ground coriander: pinned code 7290010002016 not in PriceFull7290873255550-000-093-20261216-004004.gz",
         "tiv-taam::093 | herb pepper sauce (skhug / harissa): pinned code 7290010154418 not in PriceFull7290873255550-000-093-20261216-004004.gz",
-        "tiv-taam::093 | natural peanut butter: pinned code 7290002881506 not in PriceFull7290873255550-000-093-20261216-004004.gz",
         "tiv-taam::093 | pickled mango sauce (amba): pinned code 7290005095801 not in PriceFull7290873255550-000-093-20261216-004004.gz",
         "tiv-taam::093 | pitted syrian / manzanilla olives: pinned code 5201043001206 not in PriceFull7290873255550-000-093-20261216-004004.gz",
         "tiv-taam::093 | pure date silan: pinned code 7290016146103 not in PriceFull7290873255550-000-093-20261216-004004.gz",

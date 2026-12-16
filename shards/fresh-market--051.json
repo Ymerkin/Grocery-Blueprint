@@ -9,10 +9,10 @@
         "source_url": "https://url.publishedprices.co.il/file/d/PriceFull7290876100000-001-051-20261216-001019.gz",
         "published_at": "2026-12-16T00:10:19+02:00",
         "published_at_assumed_tz": "Asia/Jerusalem",
-        "retrieved_at": "2026-12-16T00:01:28.759841+00:00",
+        "retrieved_at": "2026-12-16T15:04:04.102369+00:00",
         "sha256": "e775ef6a31c0154195bf23bd5c4c59d21859347bbaa96b59091d23b14d5a0604",
         "item_count": 4986,
-        "priced_count": 84,
+        "priced_count": 92,
         "chain": "fresh-market",
         "kind": "physical",
         "address": "עין דור 6",
@@ -341,23 +341,23 @@
     "crushed canned tomatoes": {
       "ingredient_name": "Crushed Canned Tomatoes",
       "fresh-market::051": {
-        "item_code": "7290000208022",
-        "gtin": "07290000208022",
-        "nameHe": "עגבניות מרוסקות יכין",
-        "brand": "קריות זול",
-        "packPrice": 12.9,
-        "packQty": 800.0,
+        "item_code": "7290112357045",
+        "gtin": "07290112357045",
+        "nameHe": "עגבניות מרוסקות 390ג",
+        "brand": "לא ידוע",
+        "packPrice": 9.9,
+        "packQty": 390.0,
         "packUnit": "g",
         "packBasis": "feed quantity",
         "isWeighted": false,
         "selectionSource": "assistant",
         "selectionNote": null,
         "packOverride": null,
-        "unitPriceNorm": 0.01613,
-        "priceUpdateTime": "2025-08-12T11:12:02",
-        "metadataSource": "PriceFull7290876100000-001-051-20261216-001019.gz (published 2026-12-16T00:10:19+02:00, store 051): ItemCode=7290000208022, price=12.9, pack=800.0 g",
+        "unitPriceNorm": 0.02538,
+        "priceUpdateTime": "2025-08-12T11:23:49",
+        "metadataSource": "PriceFull7290876100000-001-051-20261216-001019.gz (published 2026-12-16T00:10:19+02:00, store 051): ItemCode=7290112357045, price=9.9, pack=390.0 g",
         "matchMethod": "exact-gtin",
-        "matchedFromChain": "yochananof"
+        "matchedFromChain": "rami-levy"
       }
     },
     "dry brown lentils": {
@@ -1382,6 +1382,28 @@
         "matchedFromChain": "shufersal"
       }
     },
+    "apple cider / white vinegar": {
+      "ingredient_name": "apple cider / white vinegar",
+      "fresh-market::051": {
+        "item_code": "7290000272726",
+        "gtin": "07290000272726",
+        "nameHe": "חומץ טבעי 5% עסיס 1",
+        "brand": "קריות זול",
+        "packPrice": 9.9,
+        "packQty": 1000.0,
+        "packUnit": "ml",
+        "packBasis": "feed quantity",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.0099,
+        "priceUpdateTime": "2024-12-26T09:30:51",
+        "metadataSource": "PriceFull7290876100000-001-051-20261216-001019.gz (published 2026-12-16T00:10:19+02:00, store 051): ItemCode=7290000272726, price=9.9, pack=1000.0 ml",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "osher-ad"
+      }
+    },
     "basmati or persian rice": {
       "ingredient_name": "basmati or persian rice",
       "fresh-market::051": {
@@ -1443,6 +1465,50 @@
         "priceUpdateTime": "2026-11-29T20:06:11",
         "metadataSource": "PriceFull7290876100000-001-051-20261216-001019.gz (published 2026-12-16T00:10:19+02:00, store 051): ItemCode=7290100700372, price=16.9, pack=1000.0 g",
         "matchMethod": "chain-local-pin"
+      }
+    },
+    "bulgarian / feta cheese": {
+      "ingredient_name": "bulgarian / feta cheese",
+      "fresh-market::051": {
+        "item_code": "7290102397334",
+        "gtin": "07290102397334",
+        "nameHe": "בולגרית קלאסית 5% מש",
+        "brand": "לא ידוע",
+        "packPrice": 31.5,
+        "packQty": 250.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.126,
+        "priceUpdateTime": "2026-06-02T14:24:08",
+        "metadataSource": "PriceFull7290876100000-001-051-20261216-001019.gz (published 2026-12-16T00:10:19+02:00, store 051): ItemCode=7290102397334, price=31.5, pack=250.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "rami-levy"
+      }
+    },
+    "canned beans": {
+      "ingredient_name": "canned beans",
+      "fresh-market::051": {
+        "item_code": "7290112357106",
+        "gtin": "07290112357106",
+        "nameHe": "שעועית אדומה 380גרם",
+        "brand": "לא ידוע",
+        "packPrice": 10.9,
+        "packQty": 380.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity and product name agree",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.02868,
+        "priceUpdateTime": "2026-02-22T17:10:34",
+        "metadataSource": "PriceFull7290876100000-001-051-20261216-001019.gz (published 2026-12-16T00:10:19+02:00, store 051): ItemCode=7290112357106, price=10.9, pack=380.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "osher-ad"
       }
     },
     "canned tuna in oil": {
@@ -1529,6 +1595,50 @@
         "matchMethod": "chain-local-pin"
       }
     },
+    "coconut milk / cream": {
+      "ingredient_name": "coconut milk / cream",
+      "fresh-market::051": {
+        "item_code": "8850161166204",
+        "gtin": "08850161166204",
+        "nameHe": "קרם קוקוס 500 מ\"ל",
+        "brand": "לא ידוע",
+        "packPrice": 12.9,
+        "packQty": 500.0,
+        "packUnit": "ml",
+        "packBasis": "pack adopted from GTIN-identical shufersal item 8850161166204 (local feed pack underivable)",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.0258,
+        "priceUpdateTime": "2026-04-08T11:22:33",
+        "metadataSource": "PriceFull7290876100000-001-051-20261216-001019.gz (published 2026-12-16T00:10:19+02:00, store 051): ItemCode=8850161166204, price=12.9, pack=500.0 ml",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "shufersal"
+      }
+    },
+    "couscous": {
+      "ingredient_name": "couscous",
+      "fresh-market::051": {
+        "item_code": "7290006653819",
+        "gtin": "07290006653819",
+        "nameHe": "קוסקוס דק אסם 350 גר",
+        "brand": "קריות זול",
+        "packPrice": 10.0,
+        "packQty": 350.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity and product name agree",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.02857,
+        "priceUpdateTime": "2026-04-08T11:22:56",
+        "metadataSource": "PriceFull7290876100000-001-051-20261216-001019.gz (published 2026-12-16T00:10:19+02:00, store 051): ItemCode=7290006653819, price=10.0, pack=350.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "rami-levy"
+      }
+    },
     "cucumbers in brine (pickles)": {
       "ingredient_name": "cucumbers in brine (pickles)",
       "fresh-market::051": {
@@ -1569,6 +1679,28 @@
         "priceUpdateTime": "2025-08-12T11:12:02",
         "metadataSource": "PriceFull7290876100000-001-051-20261216-001019.gz (published 2026-12-16T00:10:19+02:00, store 051): ItemCode=7290011587826, price=15.9, pack=370.0 g",
         "matchMethod": "chain-local-pin"
+      }
+    },
+    "dry green / brown lentils": {
+      "ingredient_name": "dry green / brown lentils",
+      "fresh-market::051": {
+        "item_code": "7290110571184",
+        "gtin": "07290110571184",
+        "nameHe": "עדשים חומות 380 גרם",
+        "brand": "לא ידוע",
+        "packPrice": 10.9,
+        "packQty": 380.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity and product name agree",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.02868,
+        "priceUpdateTime": "2026-02-22T17:10:34",
+        "metadataSource": "PriceFull7290876100000-001-051-20261216-001019.gz (published 2026-12-16T00:10:19+02:00, store 051): ItemCode=7290110571184, price=10.9, pack=380.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "osher-ad"
       }
     },
     "firm tofu tnuva": {
@@ -1632,6 +1764,28 @@
         "priceUpdateTime": "2026-04-04T21:53:25",
         "metadataSource": "PriceFull7290876100000-001-051-20261216-001019.gz (published 2026-12-16T00:10:19+02:00, store 051): ItemCode=7290015324564, price=13.9, pack=70.0 g",
         "matchMethod": "chain-local-pin"
+      }
+    },
+    "herb pepper sauce (skhug / harissa)": {
+      "ingredient_name": "herb pepper sauce (skhug / harissa)",
+      "fresh-market::051": {
+        "item_code": "7290017121000",
+        "gtin": "07290017121000",
+        "nameHe": "סחוג ירוק 140ג עללחם",
+        "brand": "קריות זול",
+        "packPrice": 15.9,
+        "packQty": 140.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.11357,
+        "priceUpdateTime": "2026-04-08T11:22:07",
+        "metadataSource": "PriceFull7290876100000-001-051-20261216-001019.gz (published 2026-12-16T00:10:19+02:00, store 051): ItemCode=7290017121000, price=15.9, pack=140.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "osher-ad"
       }
     },
     "natural peanut butter": {
@@ -1758,6 +1912,28 @@
         "priceUpdateTime": "2026-07-29T12:50:13",
         "metadataSource": "PriceFull7290876100000-001-051-20261216-001019.gz (published 2026-12-16T00:10:19+02:00, store 051): ItemCode=7290117269329, price=17.9, pack=1000.0 g",
         "matchMethod": "chain-local-pin"
+      }
+    },
+    "sweet corn kernel can": {
+      "ingredient_name": "sweet corn kernel can",
+      "fresh-market::051": {
+        "item_code": "7290112490032",
+        "gtin": "07290112490032",
+        "nameHe": "נמס בכוס קנור תירס",
+        "brand": "לא ידוע",
+        "packPrice": 10.9,
+        "packQty": 22.5,
+        "packUnit": "g",
+        "packBasis": "pack adopted from GTIN-identical rami-levy item 7290112490032 (local feed pack underivable)",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.48444,
+        "priceUpdateTime": "2026-04-08T11:22:05",
+        "metadataSource": "PriceFull7290876100000-001-051-20261216-001019.gz (published 2026-12-16T00:10:19+02:00, store 051): ItemCode=7290112490032, price=10.9, pack=22.5 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "rami-levy"
       }
     },
     "tomato paste (28-30%)": {
@@ -1895,46 +2071,30 @@
     }
   },
   "warnings": [
-    "fresh-market::051 | apple cider / white vinegar: pinned code 7290000209012 not in PriceFull7290876100000-001-051-20261216-001019.gz",
     "fresh-market::051 | buckwheat soba noodles: pinned code 7290020035486 not in PriceFull7290876100000-001-051-20261216-001019.gz",
-    "fresh-market::051 | bulgarian / feta cheese: pinned code 7290116934297 not in PriceFull7290876100000-001-051-20261216-001019.gz",
     "fresh-market::051 | butter (100g): pinned code 616932184314 not in PriceFull7290876100000-001-051-20261216-001019.gz",
-    "fresh-market::051 | canned beans: pinned code 7290011254018 not in PriceFull7290876100000-001-051-20261216-001019.gz",
-    "fresh-market::051 | coconut milk / cream: pinned code 8851613101378 not in PriceFull7290876100000-001-051-20261216-001019.gz",
-    "fresh-market::051 | couscous: pinned code 7290002040088 not in PriceFull7290876100000-001-051-20261216-001019.gz",
     "fresh-market::051 | denis / tilapia fillets: pinned code 7290013579577 not in PriceFull7290876100000-001-051-20261216-001019.gz",
-    "fresh-market::051 | dry green / brown lentils: pinned code 7290002319191 not in PriceFull7290876100000-001-051-20261216-001019.gz",
     "fresh-market::051 | farm eggs: pinned code 7290005271465 not in PriceFull7290876100000-001-051-20261216-001019.gz",
     "fresh-market::051 | farm eggs (12 pk): pinned code 7290005271465 not in PriceFull7290876100000-001-051-20261216-001019.gz",
     "fresh-market::051 | ground beef: pinned code 7290010922406 not in PriceFull7290876100000-001-051-20261216-001019.gz",
-    "fresh-market::051 | herb pepper sauce (skhug / harissa): pinned code 7290000208008 not in PriceFull7290876100000-001-051-20261216-001019.gz",
     "fresh-market::051 | pita bread: pinned code 7290018527207 not in PriceFull7290876100000-001-051-20261216-001019.gz",
     "fresh-market::051 | pitted syrian / manzanilla olives: pinned code 7290005113222 not in PriceFull7290876100000-001-051-20261216-001019.gz",
     "fresh-market::051 | pure date silan: pinned code 7290113190375 not in PriceFull7290876100000-001-051-20261216-001019.gz",
-    "fresh-market::051 | sweet corn kernel can: pinned code 7290010153534 not in PriceFull7290876100000-001-051-20261216-001019.gz",
     "fresh-market::051 | toasted sesame oil: pinned code 7290013725707 not in PriceFull7290876100000-001-051-20261216-001019.gz"
   ],
   "sync_status": {
     "fresh-market::051": {
       "status": "ok",
       "warnings": [
-        "fresh-market::051 | apple cider / white vinegar: pinned code 7290000209012 not in PriceFull7290876100000-001-051-20261216-001019.gz",
         "fresh-market::051 | buckwheat soba noodles: pinned code 7290020035486 not in PriceFull7290876100000-001-051-20261216-001019.gz",
-        "fresh-market::051 | bulgarian / feta cheese: pinned code 7290116934297 not in PriceFull7290876100000-001-051-20261216-001019.gz",
         "fresh-market::051 | butter (100g): pinned code 616932184314 not in PriceFull7290876100000-001-051-20261216-001019.gz",
-        "fresh-market::051 | canned beans: pinned code 7290011254018 not in PriceFull7290876100000-001-051-20261216-001019.gz",
-        "fresh-market::051 | coconut milk / cream: pinned code 8851613101378 not in PriceFull7290876100000-001-051-20261216-001019.gz",
-        "fresh-market::051 | couscous: pinned code 7290002040088 not in PriceFull7290876100000-001-051-20261216-001019.gz",
         "fresh-market::051 | denis / tilapia fillets: pinned code 7290013579577 not in PriceFull7290876100000-001-051-20261216-001019.gz",
-        "fresh-market::051 | dry green / brown lentils: pinned code 7290002319191 not in PriceFull7290876100000-001-051-20261216-001019.gz",
         "fresh-market::051 | farm eggs: pinned code 7290005271465 not in PriceFull7290876100000-001-051-20261216-001019.gz",
         "fresh-market::051 | farm eggs (12 pk): pinned code 7290005271465 not in PriceFull7290876100000-001-051-20261216-001019.gz",
         "fresh-market::051 | ground beef: pinned code 7290010922406 not in PriceFull7290876100000-001-051-20261216-001019.gz",
-        "fresh-market::051 | herb pepper sauce (skhug / harissa): pinned code 7290000208008 not in PriceFull7290876100000-001-051-20261216-001019.gz",
         "fresh-market::051 | pita bread: pinned code 7290018527207 not in PriceFull7290876100000-001-051-20261216-001019.gz",
         "fresh-market::051 | pitted syrian / manzanilla olives: pinned code 7290005113222 not in PriceFull7290876100000-001-051-20261216-001019.gz",
         "fresh-market::051 | pure date silan: pinned code 7290113190375 not in PriceFull7290876100000-001-051-20261216-001019.gz",
-        "fresh-market::051 | sweet corn kernel can: pinned code 7290010153534 not in PriceFull7290876100000-001-051-20261216-001019.gz",
         "fresh-market::051 | toasted sesame oil: pinned code 7290013725707 not in PriceFull7290876100000-001-051-20261216-001019.gz"
       ]
     }

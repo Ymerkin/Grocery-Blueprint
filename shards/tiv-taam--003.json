@@ -9,10 +9,10 @@
         "source_url": "https://url.publishedprices.co.il/file/d/PriceFull7290873255550-000-003-20261216-004004.gz",
         "published_at": "2026-12-16T00:40:04+02:00",
         "published_at_assumed_tz": "Asia/Jerusalem",
-        "retrieved_at": "2026-12-16T00:00:52.659256+00:00",
+        "retrieved_at": "2026-12-16T15:03:06.563594+00:00",
         "sha256": "f5b75c9bfa6bda3d63d3efba80788920640a767026b9f8d0caf4a3d71179aebb",
         "item_count": 19812,
-        "priced_count": 109,
+        "priced_count": 111,
         "chain": "tiv-taam",
         "kind": "physical",
         "address": "ז'בוטינסקי 45 מתחם סטאר סנטר",
@@ -1960,6 +1960,28 @@
         "matchMethod": "chain-local-pin"
       }
     },
+    "dijon / yellow mustard": {
+      "ingredient_name": "dijon / yellow mustard",
+      "tiv-taam::003": {
+        "item_code": "7290011587826",
+        "gtin": "07290011587826",
+        "nameHe": "חרדל דיזון 370 גרם",
+        "brand": "לא ידוע",
+        "packPrice": 14.9,
+        "packQty": 370.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity and product name agree",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.04027,
+        "priceUpdateTime": "2024-02-04T09:12:00",
+        "metadataSource": "PriceFull7290873255550-000-003-20261216-004004.gz (published 2026-12-16T00:40:04+02:00, store 003): ItemCode=7290011587826, price=14.9, pack=370.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "fresh-market"
+      }
+    },
     "dry green / brown lentils": {
       "ingredient_name": "dry green / brown lentils",
       "tiv-taam::003": {
@@ -2212,6 +2234,28 @@
         "matchMethod": "chain-local-pin"
       }
     },
+    "pickled mango sauce (amba)": {
+      "ingredient_name": "pickled mango sauce (amba)",
+      "tiv-taam::003": {
+        "item_code": "7290010154036",
+        "gtin": "07290010154036",
+        "nameHe": "עמבה 250 גר",
+        "brand": "לא ידוע",
+        "packPrice": 20.9,
+        "packQty": 250.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity and product name agree",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.0836,
+        "priceUpdateTime": "2024-12-01T12:42:00",
+        "metadataSource": "PriceFull7290873255550-000-003-20261216-004004.gz (published 2026-12-16T00:40:04+02:00, store 003): ItemCode=7290010154036, price=20.9, pack=250.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "yochananof"
+      }
+    },
     "pita bread": {
       "ingredient_name": "pita bread",
       "tiv-taam::003": {
@@ -2432,8 +2476,6 @@
     }
   },
   "warnings": [
-    "tiv-taam::003 | dijon / yellow mustard: pinned code 7290015695824 not in PriceFull7290873255550-000-003-20261216-004004.gz",
-    "tiv-taam::003 | pickled mango sauce (amba): pinned code 7290005095801 not in PriceFull7290873255550-000-003-20261216-004004.gz",
     "tiv-taam::003 | pitted syrian / manzanilla olives: pinned code 5201043001206 not in PriceFull7290873255550-000-003-20261216-004004.gz",
     "tiv-taam::003 | pearl barley: code 7290100700020 has no derivable pack size or valid price"
   ],
@@ -2441,8 +2483,6 @@
     "tiv-taam::003": {
       "status": "ok",
       "warnings": [
-        "tiv-taam::003 | dijon / yellow mustard: pinned code 7290015695824 not in PriceFull7290873255550-000-003-20261216-004004.gz",
-        "tiv-taam::003 | pickled mango sauce (amba): pinned code 7290005095801 not in PriceFull7290873255550-000-003-20261216-004004.gz",
         "tiv-taam::003 | pitted syrian / manzanilla olives: pinned code 5201043001206 not in PriceFull7290873255550-000-003-20261216-004004.gz",
         "tiv-taam::003 | pearl barley: code 7290100700020 has no derivable pack size or valid price"
       ]

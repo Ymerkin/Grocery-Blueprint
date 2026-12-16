@@ -9,10 +9,10 @@
         "source_url": "https://url.publishedprices.co.il/file/d/PriceFull7290873255550-000-052-20261216-004004.gz",
         "published_at": "2026-12-16T00:40:04+02:00",
         "published_at_assumed_tz": "Asia/Jerusalem",
-        "retrieved_at": "2026-12-16T00:01:13.263260+00:00",
+        "retrieved_at": "2026-12-16T15:03:47.257199+00:00",
         "sha256": "df4d8092f0f0b65705fcce405bfe0402bb2b081b8f6143db0593bbb5458b9dba",
         "item_count": 14355,
-        "priced_count": 99,
+        "priced_count": 102,
         "chain": "tiv-taam",
         "kind": "physical",
         "address": "בן גוריון 56 פינת בר כוכבא",
@@ -1934,6 +1934,28 @@
         "matchMethod": "chain-local-pin"
       }
     },
+    "ground beef": {
+      "ingredient_name": "ground beef",
+      "tiv-taam::052": {
+        "item_code": "7290010922406",
+        "gtin": "07290010922406",
+        "nameHe": "בשר טחון בלדי טהור 500 גר",
+        "brand": "לא ידוע",
+        "packPrice": 44.9,
+        "packQty": 500.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity and product name agree",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.0898,
+        "priceUpdateTime": "2025-12-06T18:29:00",
+        "metadataSource": "PriceFull7290873255550-000-052-20261216-004004.gz (published 2026-12-16T00:40:04+02:00, store 052): ItemCode=7290010922406, price=44.9, pack=500.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "fresh-market"
+      }
+    },
     "ground coriander": {
       "ingredient_name": "ground coriander",
       "tiv-taam::052": {
@@ -1953,6 +1975,28 @@
         "priceUpdateTime": "2026-01-19T09:02:00",
         "metadataSource": "PriceFull7290873255550-000-052-20261216-004004.gz (published 2026-12-16T00:40:04+02:00, store 052): ItemCode=7290010002016, price=14.9, pack=100.0 g",
         "matchMethod": "chain-local-pin"
+      }
+    },
+    "herb pepper sauce (skhug / harissa)": {
+      "ingredient_name": "herb pepper sauce (skhug / harissa)",
+      "tiv-taam::052": {
+        "item_code": "7290017121000",
+        "gtin": "07290017121000",
+        "nameHe": "סחוג ירוק 140 גרם עללחם",
+        "brand": "לא ידוע",
+        "packPrice": 13.5,
+        "packQty": 140.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity and product name agree",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.09643,
+        "priceUpdateTime": "2023-08-23T11:33:00",
+        "metadataSource": "PriceFull7290873255550-000-052-20261216-004004.gz (published 2026-12-16T00:40:04+02:00, store 052): ItemCode=7290017121000, price=13.5, pack=140.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "osher-ad"
       }
     },
     "natural peanut butter": {
@@ -2186,6 +2230,28 @@
         "matchMethod": "chain-local-pin"
       }
     },
+    "za'atar with sesame": {
+      "ingredient_name": "za'atar with sesame",
+      "tiv-taam::052": {
+        "item_code": "7290002277248",
+        "gtin": "07290002277248",
+        "nameHe": "גבינה מון בלאן זעתר 120 גר",
+        "brand": "לא ידוע",
+        "packPrice": 15.9,
+        "packQty": 120.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity and product name agree",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.1325,
+        "priceUpdateTime": "2026-01-25T16:21:00",
+        "metadataSource": "PriceFull7290873255550-000-052-20261216-004004.gz (published 2026-12-16T00:40:04+02:00, store 052): ItemCode=7290002277248, price=15.9, pack=120.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "rami-levy"
+      }
+    },
     "frozen green beans": {
       "ingredient_name": "frozen green beans",
       "tiv-taam::052": {
@@ -2218,10 +2284,7 @@
   "warnings": [
     "tiv-taam::052 | farm eggs: pinned code 7290001201893 not in PriceFull7290873255550-000-052-20261216-004004.gz",
     "tiv-taam::052 | farm eggs (12 pk): pinned code 7290001201893 not in PriceFull7290873255550-000-052-20261216-004004.gz",
-    "tiv-taam::052 | ground beef: pinned code 7290117610480 not in PriceFull7290873255550-000-052-20261216-004004.gz",
-    "tiv-taam::052 | herb pepper sauce (skhug / harissa): pinned code 7290010154418 not in PriceFull7290873255550-000-052-20261216-004004.gz",
     "tiv-taam::052 | pitted syrian / manzanilla olives: code 5201043001206 has no derivable pack size or valid price",
-    "tiv-taam::052 | za'atar with sesame: pinned code 7290015130981 not in PriceFull7290873255550-000-052-20261216-004004.gz",
     "tiv-taam::052 | frozen broccoli: pinned code 7290018989555 not in PriceFull7290873255550-000-052-20261216-004004.gz",
     "tiv-taam::052 | pearl barley: code 7290100700020 has no derivable pack size or valid price"
   ],
@@ -2231,10 +2294,7 @@
       "warnings": [
         "tiv-taam::052 | farm eggs: pinned code 7290001201893 not in PriceFull7290873255550-000-052-20261216-004004.gz",
         "tiv-taam::052 | farm eggs (12 pk): pinned code 7290001201893 not in PriceFull7290873255550-000-052-20261216-004004.gz",
-        "tiv-taam::052 | ground beef: pinned code 7290117610480 not in PriceFull7290873255550-000-052-20261216-004004.gz",
-        "tiv-taam::052 | herb pepper sauce (skhug / harissa): pinned code 7290010154418 not in PriceFull7290873255550-000-052-20261216-004004.gz",
         "tiv-taam::052 | pitted syrian / manzanilla olives: code 5201043001206 has no derivable pack size or valid price",
-        "tiv-taam::052 | za'atar with sesame: pinned code 7290015130981 not in PriceFull7290873255550-000-052-20261216-004004.gz",
         "tiv-taam::052 | frozen broccoli: pinned code 7290018989555 not in PriceFull7290873255550-000-052-20261216-004004.gz",
         "tiv-taam::052 | pearl barley: code 7290100700020 has no derivable pack size or valid price"
       ]

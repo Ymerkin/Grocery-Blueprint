@@ -9,10 +9,10 @@
         "source_url": "https://url.publishedprices.co.il/file/d/PriceFull7290803800003-000-060-20261216-004100.gz",
         "published_at": "2026-12-16T00:41:00+02:00",
         "published_at_assumed_tz": "Asia/Jerusalem",
-        "retrieved_at": "2026-12-16T00:02:29.527050+00:00",
+        "retrieved_at": "2026-12-16T15:04:37.191558+00:00",
         "sha256": "382aa5aa53a3eb6cd798a4d4b39565ad6cd0d08e1e9c607826c7449f684f0b84",
         "item_count": 7775,
-        "priced_count": 160,
+        "priced_count": 166,
         "chain": "yochananof",
         "kind": "physical",
         "address": "unknown",
@@ -618,6 +618,28 @@
         "priceUpdateTime": "2026-07-09T13:58:00",
         "metadataSource": "PriceFull7290803800003-000-060-20261216-004100.gz (published 2026-12-16T00:41:00+02:00, store 060): ItemCode=7290107974066, price=7.9, pack=320.0 g",
         "matchMethod": "chain-local-pin"
+      }
+    },
+    "fluffy jasmine rice": {
+      "ingredient_name": "Fluffy Jasmine Rice",
+      "yochananof::060": {
+        "item_code": "7290100700396",
+        "gtin": "07290100700396",
+        "nameHe": "אורז יסמין סוגת 1 ק\"",
+        "brand": "סוגת תעשיות בעמ",
+        "packPrice": 11.9,
+        "packQty": 1000.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.0119,
+        "priceUpdateTime": "2026-05-31T13:12:00",
+        "metadataSource": "PriceFull7290803800003-000-060-20261216-004100.gz (published 2026-12-16T00:41:00+02:00, store 060): ItemCode=7290100700396, price=11.9, pack=1000.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "osher-ad"
       }
     },
     "fragrant basmati rice": {
@@ -2533,6 +2555,82 @@
         "matchMethod": "chain-local-pin"
       }
     },
+    "yellow cheese slices": {
+      "ingredient_name": "Yellow Cheese Slices",
+      "yochananof::060": {
+        "item_code": "7290014763395",
+        "gtin": "07290014763395",
+        "nameHe": "עמק סמי מעדניה 600 ג",
+        "brand": "תנובה",
+        "packPrice": 34.5,
+        "packQty": 600.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.0575,
+        "priceUpdateTime": "2026-10-04T09:27:00",
+        "metadataSource": "PriceFull7290803800003-000-060-20261216-004100.gz (published 2026-12-16T00:41:00+02:00, store 060): ItemCode=7290014763395, price=34.5, pack=600.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "osher-ad"
+      }
+    },
+    "feta cheese": {
+      "ingredient_name": "Feta Cheese",
+      "yochananof::060": {
+        "item_code": "7290013771216",
+        "gtin": "07290013771216",
+        "nameHe": "גבינת פטאקי 16% 250",
+        "brand": "מחלבות רמת הגולן",
+        "packPrice": 17.9,
+        "packQty": 250.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.0716,
+        "priceUpdateTime": "2026-10-04T11:10:00",
+        "metadataSource": "PriceFull7290803800003-000-060-20261216-004100.gz (published 2026-12-16T00:41:00+02:00, store 060): ItemCode=7290013771216, price=17.9, pack=250.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "osher-ad"
+      }
+    },
+    "canned chunk light tuna": {
+      "ingredient_name": "Canned Chunk Light Tuna",
+      "yochananof::060": {
+        "item_code": "7290005287206",
+        "gtin": "07290005287206",
+        "nameHe": "סטארקיסט בשמן רביעיי",
+        "brand": "סטארקיסט פודור בע\"מ",
+        "packPrice": 24.9,
+        "packQty": 448.0,
+        "packUnit": "g",
+        "packBasis": "drained weight 112 g x 4 (source-verified)",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": "user rule: canned tuna in oil, no pouch substitution",
+        "packOverride": null,
+        "unitPriceNorm": 0.05558,
+        "priceUpdateTime": "2026-06-15T08:36:00",
+        "metadataSource": "PriceFull7290803800003-000-060-20261216-004100.gz (published 2026-12-16T00:41:00+02:00, store 060): ItemCode=7290005287206, price=24.9, pack=640.0 g",
+        "grossPackQty": 640.0,
+        "grossPackUnit": "g",
+        "drained": {
+          "per_unit_g": 112.0,
+          "units": 4,
+          "gross_pack": "640 g",
+          "gross_per_unit_g": 160,
+          "status": "source-verified",
+          "evidence": "Pack photo https://img.rami-levy.co.il/product/7290005287206/large.jpg (viewed 4 Nov, same barcode): 'בשמן 160 גר' ליחידה, 112 גר' מסונן', 4 יח''. 4 tins x 112 g drained = 448 g; gross 640 g."
+        },
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "shufersal"
+      }
+    },
     "extra virgin olive oil": {
       "ingredient_name": "Extra Virgin Olive Oil",
       "yochananof::060": {
@@ -2722,6 +2820,28 @@
         "matchMethod": "chain-local-pin"
       }
     },
+    "butter (100g)": {
+      "ingredient_name": "butter (100g)",
+      "yochananof::060": {
+        "item_code": "7290108503746",
+        "gtin": "07290108503746",
+        "nameHe": "*מבצע* חמאה מלוחה 20",
+        "brand": "סוסייטה פרמייר",
+        "packPrice": 13.9,
+        "packQty": 200.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.0695,
+        "priceUpdateTime": "2026-11-01T10:05:00",
+        "metadataSource": "PriceFull7290803800003-000-060-20261216-004100.gz (published 2026-12-16T00:41:00+02:00, store 060): ItemCode=7290108503746, price=13.9, pack=200.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "rami-levy"
+      }
+    },
     "canned beans": {
       "ingredient_name": "canned beans",
       "yochananof::060": {
@@ -2867,6 +2987,28 @@
         "priceUpdateTime": "2026-06-02T11:15:00",
         "metadataSource": "PriceFull7290803800003-000-060-20261216-004100.gz (published 2026-12-16T00:41:00+02:00, store 060): ItemCode=7290006653819, price=7.9, pack=350.0 g",
         "matchMethod": "chain-local-pin"
+      }
+    },
+    "denis / tilapia fillets": {
+      "ingredient_name": "denis / tilapia fillets",
+      "yochananof::060": {
+        "item_code": "7290000664019",
+        "gtin": "07290000664019",
+        "nameHe": "נגיסי פילה דג אמנון",
+        "brand": "תנובה",
+        "packPrice": 33.9,
+        "packQty": 450.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.07533,
+        "priceUpdateTime": "2026-06-15T08:38:00",
+        "metadataSource": "PriceFull7290803800003-000-060-20261216-004100.gz (published 2026-12-16T00:41:00+02:00, store 060): ItemCode=7290000664019, price=33.9, pack=450.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "rami-levy"
       }
     },
     "dijon / yellow mustard": {
@@ -3427,7 +3569,6 @@
     "yochananof::060 | Burger Buns: pinned code 7290000574462 not in PriceFull7290803800003-000-060-20261216-004100.gz",
     "yochananof::060 | Cut Green Beans: pinned code 7290016584233 not in PriceFull7290803800003-000-060-20261216-004100.gz",
     "yochananof::060 | Egg Stir-Fry Noodles: pinned code 7290018860984 not in PriceFull7290803800003-000-060-20261216-004100.gz",
-    "yochananof::060 | Fluffy Jasmine Rice: pinned code 5011157730271 not in PriceFull7290803800003-000-060-20261216-004100.gz",
     "yochananof::060 | Fresh Green Asparagus: pinned code 7290010650866 not in PriceFull7290803800003-000-060-20261216-004100.gz",
     "yochananof::060 | Grated Parmesan Cheese: pinned code 7290019635000 not in PriceFull7290803800003-000-060-20261216-004100.gz",
     "yochananof::060 | Raw Walnuts: pinned code 7290006241191 not in PriceFull7290803800003-000-060-20261216-004100.gz",
@@ -3437,12 +3578,7 @@
     "yochananof::060 | Fresh Strawberries: pinned code 7290020187062 not in PriceFull7290803800003-000-060-20261216-004100.gz",
     "yochananof::060 | Artisan Sourdough Loaf: pinned code 7290001461105 not in PriceFull7290803800003-000-060-20261216-004100.gz",
     "yochananof::060 | Fresh Chicken Breast: pinned code 407708 not in PriceFull7290803800003-000-060-20261216-004100.gz",
-    "yochananof::060 | Mozzarella Cheese: pinned code 729001234308 not in PriceFull7290803800003-000-060-20261216-004100.gz",
-    "yochananof::060 | Yellow Cheese Slices: pinned code 1022801 not in PriceFull7290803800003-000-060-20261216-004100.gz",
-    "yochananof::060 | Feta Cheese: pinned code 7290005384899 not in PriceFull7290803800003-000-060-20261216-004100.gz",
-    "yochananof::060 | Canned Chunk Light Tuna: pinned code 7290000551005 not in PriceFull7290803800003-000-060-20261216-004100.gz",
-    "yochananof::060 | butter (100g): pinned code 7290018024683 not in PriceFull7290803800003-000-060-20261216-004100.gz",
-    "yochananof::060 | denis / tilapia fillets: pinned code 7290000664026 not in PriceFull7290803800003-000-060-20261216-004100.gz"
+    "yochananof::060 | Mozzarella Cheese: pinned code 729001234308 not in PriceFull7290803800003-000-060-20261216-004100.gz"
   ],
   "sync_status": {
     "yochananof::060": {
@@ -3451,7 +3587,6 @@
         "yochananof::060 | Burger Buns: pinned code 7290000574462 not in PriceFull7290803800003-000-060-20261216-004100.gz",
         "yochananof::060 | Cut Green Beans: pinned code 7290016584233 not in PriceFull7290803800003-000-060-20261216-004100.gz",
         "yochananof::060 | Egg Stir-Fry Noodles: pinned code 7290018860984 not in PriceFull7290803800003-000-060-20261216-004100.gz",
-        "yochananof::060 | Fluffy Jasmine Rice: pinned code 5011157730271 not in PriceFull7290803800003-000-060-20261216-004100.gz",
         "yochananof::060 | Fresh Green Asparagus: pinned code 7290010650866 not in PriceFull7290803800003-000-060-20261216-004100.gz",
         "yochananof::060 | Grated Parmesan Cheese: pinned code 7290019635000 not in PriceFull7290803800003-000-060-20261216-004100.gz",
         "yochananof::060 | Raw Walnuts: pinned code 7290006241191 not in PriceFull7290803800003-000-060-20261216-004100.gz",
@@ -3461,12 +3596,7 @@
         "yochananof::060 | Fresh Strawberries: pinned code 7290020187062 not in PriceFull7290803800003-000-060-20261216-004100.gz",
         "yochananof::060 | Artisan Sourdough Loaf: pinned code 7290001461105 not in PriceFull7290803800003-000-060-20261216-004100.gz",
         "yochananof::060 | Fresh Chicken Breast: pinned code 407708 not in PriceFull7290803800003-000-060-20261216-004100.gz",
-        "yochananof::060 | Mozzarella Cheese: pinned code 729001234308 not in PriceFull7290803800003-000-060-20261216-004100.gz",
-        "yochananof::060 | Yellow Cheese Slices: pinned code 1022801 not in PriceFull7290803800003-000-060-20261216-004100.gz",
-        "yochananof::060 | Feta Cheese: pinned code 7290005384899 not in PriceFull7290803800003-000-060-20261216-004100.gz",
-        "yochananof::060 | Canned Chunk Light Tuna: pinned code 7290000551005 not in PriceFull7290803800003-000-060-20261216-004100.gz",
-        "yochananof::060 | butter (100g): pinned code 7290018024683 not in PriceFull7290803800003-000-060-20261216-004100.gz",
-        "yochananof::060 | denis / tilapia fillets: pinned code 7290000664026 not in PriceFull7290803800003-000-060-20261216-004100.gz"
+        "yochananof::060 | Mozzarella Cheese: pinned code 729001234308 not in PriceFull7290803800003-000-060-20261216-004100.gz"
       ]
     }
   }

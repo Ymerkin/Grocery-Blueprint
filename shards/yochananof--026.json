@@ -9,10 +9,10 @@
         "source_url": "https://url.publishedprices.co.il/file/d/PriceFull7290803800003-000-026-20261216-004100.gz",
         "published_at": "2026-12-16T00:41:00+02:00",
         "published_at_assumed_tz": "Asia/Jerusalem",
-        "retrieved_at": "2026-12-16T00:01:19.408472+00:00",
+        "retrieved_at": "2026-12-16T15:03:56.803589+00:00",
         "sha256": "886f03caea9223da898e18854b56630db6e12bf7dc6731c3f773a371f272c013",
         "item_count": 11887,
-        "priced_count": 163,
+        "priced_count": 166,
         "chain": "yochananof",
         "kind": "physical",
         "address": "unknown",
@@ -829,6 +829,28 @@
         "priceUpdateTime": "2025-10-27T19:42:00",
         "metadataSource": "PriceFull7290803800003-000-026-20261216-004100.gz (published 2026-12-16T00:41:00+02:00, store 026): ItemCode=400761, price=24.9, pack=1000.0 g",
         "matchMethod": "chain-local-pin"
+      }
+    },
+    "fresh chives": {
+      "ingredient_name": "Fresh Chives",
+      "yochananof::026": {
+        "item_code": "7290010050109",
+        "gtin": "07290010050109",
+        "nameHe": "עירית יח",
+        "brand": "לא ידוע",
+        "packPrice": 4.9,
+        "packQty": 1.0,
+        "packUnit": "units",
+        "packBasis": "feed quantity",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 4.9,
+        "priceUpdateTime": "2025-10-27T19:42:00",
+        "metadataSource": "PriceFull7290803800003-000-026-20261216-004100.gz (published 2026-12-16T00:41:00+02:00, store 026): ItemCode=7290010050109, price=4.9, pack=1.0 units",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "rami-levy"
       }
     },
     "fresh cucumbers": {
@@ -2596,6 +2618,38 @@
         "matchMethod": "chain-local-pin"
       }
     },
+    "canned chunk light tuna": {
+      "ingredient_name": "Canned Chunk Light Tuna",
+      "yochananof::026": {
+        "item_code": "7290005287206",
+        "gtin": "07290005287206",
+        "nameHe": "סטארקיסט בשמן רביעיי",
+        "brand": "סטארקיסט פודור בע\"מ",
+        "packPrice": 24.9,
+        "packQty": 448.0,
+        "packUnit": "g",
+        "packBasis": "drained weight 112 g x 4 (source-verified)",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": "user rule: canned tuna in oil, no pouch substitution",
+        "packOverride": null,
+        "unitPriceNorm": 0.05558,
+        "priceUpdateTime": "2026-08-09T12:47:00",
+        "metadataSource": "PriceFull7290803800003-000-026-20261216-004100.gz (published 2026-12-16T00:41:00+02:00, store 026): ItemCode=7290005287206, price=24.9, pack=640.0 g",
+        "grossPackQty": 640.0,
+        "grossPackUnit": "g",
+        "drained": {
+          "per_unit_g": 112.0,
+          "units": 4,
+          "gross_pack": "640 g",
+          "gross_per_unit_g": 160,
+          "status": "source-verified",
+          "evidence": "Pack photo https://img.rami-levy.co.il/product/7290005287206/large.jpg (viewed 4 Nov, same barcode): 'בשמן 160 גר' ליחידה, 112 גר' מסונן', 4 יח''. 4 tins x 112 g drained = 448 g; gross 640 g."
+        },
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "shufersal"
+      }
+    },
     "extra virgin olive oil": {
       "ingredient_name": "Extra Virgin Olive Oil",
       "yochananof::026": {
@@ -2783,6 +2837,28 @@
         "priceUpdateTime": "2025-11-02T18:51:00",
         "metadataSource": "PriceFull7290803800003-000-026-20261216-004100.gz (published 2026-12-16T00:41:00+02:00, store 026): ItemCode=7290005992575, price=18.9, pack=250.0 g",
         "matchMethod": "chain-local-pin"
+      }
+    },
+    "butter (100g)": {
+      "ingredient_name": "butter (100g)",
+      "yochananof::026": {
+        "item_code": "7290108503746",
+        "gtin": "07290108503746",
+        "nameHe": "*מבצע* חמאה מלוחה 20",
+        "brand": "סוסייטה פרמייר",
+        "packPrice": 13.9,
+        "packQty": 200.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.0695,
+        "priceUpdateTime": "2026-11-01T10:42:00",
+        "metadataSource": "PriceFull7290803800003-000-026-20261216-004100.gz (published 2026-12-16T00:41:00+02:00, store 026): ItemCode=7290108503746, price=13.9, pack=200.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "rami-levy"
       }
     },
     "canned beans": {
@@ -3490,7 +3566,6 @@
     "yochananof::026 | Beef Stew Chuck Cubes: pinned code 403045 not in PriceFull7290803800003-000-026-20261216-004100.gz",
     "yochananof::026 | Fresh Basil Leaves: pinned code 7290016823004 not in PriceFull7290803800003-000-026-20261216-004100.gz",
     "yochananof::026 | Fresh Celery: pinned code 7290018795811 not in PriceFull7290803800003-000-026-20261216-004100.gz",
-    "yochananof::026 | Fresh Chives: pinned code 7290016823028 not in PriceFull7290803800003-000-026-20261216-004100.gz",
     "yochananof::026 | Fresh Dill: pinned code 7290012724824 not in PriceFull7290803800003-000-026-20261216-004100.gz",
     "yochananof::026 | Fresh Parsley: pinned code 7290012724848 not in PriceFull7290803800003-000-026-20261216-004100.gz",
     "yochananof::026 | Fresh Salmon Fillet: pinned code 7290002332329 not in PriceFull7290803800003-000-026-20261216-004100.gz",
@@ -3500,8 +3575,6 @@
     "yochananof::026 | Fresh Denis (Sea Bream) Fillets: pinned code 7290008618021 not in PriceFull7290803800003-000-026-20261216-004100.gz",
     "yochananof::026 | Sea Bass Fillets: pinned code 7290008255806 not in PriceFull7290803800003-000-026-20261216-004100.gz",
     "yochananof::026 | Cod / White Fish Fillets: pinned code 7290002332350 not in PriceFull7290803800003-000-026-20261216-004100.gz",
-    "yochananof::026 | Canned Chunk Light Tuna: pinned code 7290000551005 not in PriceFull7290803800003-000-026-20261216-004100.gz",
-    "yochananof::026 | butter (100g): pinned code 7290018024683 not in PriceFull7290803800003-000-026-20261216-004100.gz",
     "yochananof::026 | denis / tilapia fillets: pinned code 7290000664026 not in PriceFull7290803800003-000-026-20261216-004100.gz"
   ],
   "sync_status": {
@@ -3511,7 +3584,6 @@
         "yochananof::026 | Beef Stew Chuck Cubes: pinned code 403045 not in PriceFull7290803800003-000-026-20261216-004100.gz",
         "yochananof::026 | Fresh Basil Leaves: pinned code 7290016823004 not in PriceFull7290803800003-000-026-20261216-004100.gz",
         "yochananof::026 | Fresh Celery: pinned code 7290018795811 not in PriceFull7290803800003-000-026-20261216-004100.gz",
-        "yochananof::026 | Fresh Chives: pinned code 7290016823028 not in PriceFull7290803800003-000-026-20261216-004100.gz",
         "yochananof::026 | Fresh Dill: pinned code 7290012724824 not in PriceFull7290803800003-000-026-20261216-004100.gz",
         "yochananof::026 | Fresh Parsley: pinned code 7290012724848 not in PriceFull7290803800003-000-026-20261216-004100.gz",
         "yochananof::026 | Fresh Salmon Fillet: pinned code 7290002332329 not in PriceFull7290803800003-000-026-20261216-004100.gz",
@@ -3521,8 +3593,6 @@
         "yochananof::026 | Fresh Denis (Sea Bream) Fillets: pinned code 7290008618021 not in PriceFull7290803800003-000-026-20261216-004100.gz",
         "yochananof::026 | Sea Bass Fillets: pinned code 7290008255806 not in PriceFull7290803800003-000-026-20261216-004100.gz",
         "yochananof::026 | Cod / White Fish Fillets: pinned code 7290002332350 not in PriceFull7290803800003-000-026-20261216-004100.gz",
-        "yochananof::026 | Canned Chunk Light Tuna: pinned code 7290000551005 not in PriceFull7290803800003-000-026-20261216-004100.gz",
-        "yochananof::026 | butter (100g): pinned code 7290018024683 not in PriceFull7290803800003-000-026-20261216-004100.gz",
         "yochananof::026 | denis / tilapia fillets: pinned code 7290000664026 not in PriceFull7290803800003-000-026-20261216-004100.gz"
       ]
     }

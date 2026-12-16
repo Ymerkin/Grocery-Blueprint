@@ -9,10 +9,10 @@
         "source_url": "https://url.publishedprices.co.il/file/d/PriceFull7290873255550-000-080-20261216-004004.gz",
         "published_at": "2026-12-16T00:40:04+02:00",
         "published_at_assumed_tz": "Asia/Jerusalem",
-        "retrieved_at": "2026-12-16T00:01:39.819313+00:00",
+        "retrieved_at": "2026-12-16T15:04:09.794412+00:00",
         "sha256": "465d04d2bee0e03f21bfefb8879cdc20d6af4e55324bc6b2785213899ea3ca30",
         "item_count": 10993,
-        "priced_count": 95,
+        "priced_count": 98,
         "chain": "tiv-taam",
         "kind": "physical",
         "address": "יגאל אלון 94",
@@ -1552,6 +1552,28 @@
         "matchMethod": "chain-local-pin"
       }
     },
+    "butter (100g)": {
+      "ingredient_name": "butter (100g)",
+      "tiv-taam::080": {
+        "item_code": "7290108503746",
+        "gtin": "07290108503746",
+        "nameHe": "חמאה מלוחה 200 גר",
+        "brand": "לא ידוע",
+        "packPrice": 19.9,
+        "packQty": 200.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity and product name agree",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.0995,
+        "priceUpdateTime": "2024-11-25T14:00:00",
+        "metadataSource": "PriceFull7290873255550-000-080-20261216-004004.gz (published 2026-12-16T00:40:04+02:00, store 080): ItemCode=7290108503746, price=19.9, pack=200.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "rami-levy"
+      }
+    },
     "canned beans": {
       "ingredient_name": "canned beans",
       "tiv-taam::080": {
@@ -1655,6 +1677,28 @@
         "priceUpdateTime": "2021-07-28T19:59:00",
         "metadataSource": "PriceFull7290873255550-000-080-20261216-004004.gz (published 2026-12-16T00:40:04+02:00, store 080): ItemCode=7290014860988, price=11.5, pack=400.0 ml",
         "matchMethod": "chain-local-pin"
+      }
+    },
+    "couscous": {
+      "ingredient_name": "couscous",
+      "tiv-taam::080": {
+        "item_code": "7290006653819",
+        "gtin": "07290006653819",
+        "nameHe": "פתיתי קוסקוס דק 350 גרם",
+        "brand": "לא ידוע",
+        "packPrice": 11.6,
+        "packQty": 350.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity and product name agree",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.03314,
+        "priceUpdateTime": "2026-01-27T08:51:00",
+        "metadataSource": "PriceFull7290873255550-000-080-20261216-004004.gz (published 2026-12-16T00:40:04+02:00, store 080): ItemCode=7290006653819, price=11.6, pack=350.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "rami-levy"
       }
     },
     "cucumbers in brine (pickles)": {
@@ -1823,6 +1867,28 @@
         "priceUpdateTime": "2026-01-13T15:02:00",
         "metadataSource": "PriceFull7290873255550-000-080-20261216-004004.gz (published 2026-12-16T00:40:04+02:00, store 080): ItemCode=4770265214752, price=13.1, pack=200.0 g",
         "matchMethod": "chain-local-pin"
+      }
+    },
+    "ground beef": {
+      "ingredient_name": "ground beef",
+      "tiv-taam::080": {
+        "item_code": "7290010922406",
+        "gtin": "07290010922406",
+        "nameHe": "בשר טחון בלדי טהור 500 גר",
+        "brand": "לא ידוע",
+        "packPrice": 44.9,
+        "packQty": 500.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity and product name agree",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.0898,
+        "priceUpdateTime": "2025-11-07T14:01:00",
+        "metadataSource": "PriceFull7290873255550-000-080-20261216-004004.gz (published 2026-12-16T00:40:04+02:00, store 080): ItemCode=7290010922406, price=44.9, pack=500.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "fresh-market"
       }
     },
     "ground coriander": {
@@ -2128,10 +2194,7 @@
     }
   },
   "warnings": [
-    "tiv-taam::080 | butter (100g): pinned code 7290102394814 not in PriceFull7290873255550-000-080-20261216-004004.gz",
     "tiv-taam::080 | chicken pargiyot: pinned code 7290003570164 not in PriceFull7290873255550-000-080-20261216-004004.gz",
-    "tiv-taam::080 | couscous: pinned code 7290002040064 not in PriceFull7290873255550-000-080-20261216-004004.gz",
-    "tiv-taam::080 | ground beef: pinned code 7290117610480 not in PriceFull7290873255550-000-080-20261216-004004.gz",
     "tiv-taam::080 | pitted syrian / manzanilla olives: pinned code 5201043001206 not in PriceFull7290873255550-000-080-20261216-004004.gz",
     "tiv-taam::080 | za'atar with sesame: pinned code 7290015130981 not in PriceFull7290873255550-000-080-20261216-004004.gz",
     "tiv-taam::080 | frozen broccoli: pinned code 7290018989555 not in PriceFull7290873255550-000-080-20261216-004004.gz",
@@ -2141,10 +2204,7 @@
     "tiv-taam::080": {
       "status": "ok",
       "warnings": [
-        "tiv-taam::080 | butter (100g): pinned code 7290102394814 not in PriceFull7290873255550-000-080-20261216-004004.gz",
         "tiv-taam::080 | chicken pargiyot: pinned code 7290003570164 not in PriceFull7290873255550-000-080-20261216-004004.gz",
-        "tiv-taam::080 | couscous: pinned code 7290002040064 not in PriceFull7290873255550-000-080-20261216-004004.gz",
-        "tiv-taam::080 | ground beef: pinned code 7290117610480 not in PriceFull7290873255550-000-080-20261216-004004.gz",
         "tiv-taam::080 | pitted syrian / manzanilla olives: pinned code 5201043001206 not in PriceFull7290873255550-000-080-20261216-004004.gz",
         "tiv-taam::080 | za'atar with sesame: pinned code 7290015130981 not in PriceFull7290873255550-000-080-20261216-004004.gz",
         "tiv-taam::080 | frozen broccoli: pinned code 7290018989555 not in PriceFull7290873255550-000-080-20261216-004004.gz",

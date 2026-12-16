@@ -9,10 +9,10 @@
         "source_url": "https://url.publishedprices.co.il/file/d/PriceFull7290876100000-001-027-20261216-001012.gz",
         "published_at": "2026-12-16T00:10:12+02:00",
         "published_at_assumed_tz": "Asia/Jerusalem",
-        "retrieved_at": "2026-12-16T00:00:18.936076+00:00",
+        "retrieved_at": "2026-12-16T15:03:31.345159+00:00",
         "sha256": "0d5dc65a19510b18bc76242839bb81b0b699b063a10bb8edc40ba4876f46d2e5",
         "item_count": 9667,
-        "priced_count": 99,
+        "priced_count": 106,
         "chain": "fresh-market",
         "kind": "physical",
         "address": "חרוד 1 נוף הגליל",
@@ -1777,6 +1777,28 @@
         "matchMethod": "chain-local-pin"
       }
     },
+    "basmati or persian rice": {
+      "ingredient_name": "basmati or persian rice",
+      "fresh-market::027": {
+        "item_code": "7290003643004",
+        "gtin": "07290003643004",
+        "nameHe": "אורז בסמטי סוגת 1קג",
+        "brand": "קריות זול",
+        "packPrice": 14.9,
+        "packQty": 1000.0,
+        "packUnit": "g",
+        "packBasis": "product name",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.0149,
+        "priceUpdateTime": "2026-12-01T10:39:27",
+        "metadataSource": "PriceFull7290876100000-001-027-20261216-001012.gz (published 2026-12-16T00:10:12+02:00, store 027): ItemCode=7290003643004, price=14.9, pack=1000.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "tiv-taam"
+      }
+    },
     "brown / basmati rice": {
       "ingredient_name": "brown / basmati rice",
       "fresh-market::027": {
@@ -1798,6 +1820,28 @@
         "matchMethod": "chain-local-pin"
       }
     },
+    "bulgarian / feta cheese": {
+      "ingredient_name": "bulgarian / feta cheese",
+      "fresh-market::027": {
+        "item_code": "7290102397334",
+        "gtin": "07290102397334",
+        "nameHe": "בולגרית קלאסית 5% מש",
+        "brand": "לא ידוע",
+        "packPrice": 30.4,
+        "packQty": 250.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity (osher-style uom)",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.1216,
+        "priceUpdateTime": "2026-06-02T10:42:59",
+        "metadataSource": "PriceFull7290876100000-001-027-20261216-001012.gz (published 2026-12-16T00:10:12+02:00, store 027): ItemCode=7290102397334, price=30.4, pack=250.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "rami-levy"
+      }
+    },
     "canned beans": {
       "ingredient_name": "canned beans",
       "fresh-market::027": {
@@ -1817,6 +1861,50 @@
         "priceUpdateTime": "2026-04-08T10:55:48",
         "metadataSource": "PriceFull7290876100000-001-027-20261216-001012.gz (published 2026-12-16T00:10:12+02:00, store 027): ItemCode=7290011254018, price=10.9, pack=500.0 g",
         "matchMethod": "chain-local-pin"
+      }
+    },
+    "canned tuna in oil": {
+      "ingredient_name": "canned tuna in oil",
+      "fresh-market::027": {
+        "item_code": "7290005287510",
+        "gtin": "07290005287510",
+        "nameHe": "טונה סטארקיסט בשמן פ",
+        "brand": "קריות זול",
+        "packPrice": 8.5,
+        "packQty": 160.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity (osher-style uom)",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.05312,
+        "priceUpdateTime": "2024-12-25T10:54:15",
+        "metadataSource": "PriceFull7290876100000-001-027-20261216-001012.gz (published 2026-12-16T00:10:12+02:00, store 027): ItemCode=7290005287510, price=8.5, pack=160.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "osher-ad"
+      }
+    },
+    "canned tuna in oil/water": {
+      "ingredient_name": "canned tuna in oil/water",
+      "fresh-market::027": {
+        "item_code": "7290005287510",
+        "gtin": "07290005287510",
+        "nameHe": "טונה סטארקיסט בשמן פ",
+        "brand": "קריות זול",
+        "packPrice": 8.5,
+        "packQty": 160.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity (osher-style uom)",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.05312,
+        "priceUpdateTime": "2024-12-25T10:54:15",
+        "metadataSource": "PriceFull7290876100000-001-027-20261216-001012.gz (published 2026-12-16T00:10:12+02:00, store 027): ItemCode=7290005287510, price=8.5, pack=160.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "osher-ad"
       }
     },
     "canola / sunflower oil": {
@@ -1964,6 +2052,50 @@
         "priceUpdateTime": "2024-12-29T13:15:22",
         "metadataSource": "PriceFull7290876100000-001-027-20261216-001012.gz (published 2026-12-16T00:10:12+02:00, store 027): ItemCode=7290110322014, price=14.9, pack=300.0 g",
         "matchMethod": "chain-local-pin"
+      }
+    },
+    "greek yogurt 7%": {
+      "ingredient_name": "greek yogurt 7%",
+      "fresh-market::027": {
+        "item_code": "7290017065588",
+        "gtin": "07290017065588",
+        "nameHe": "גד יוגורט יווני 10%",
+        "brand": "קריות זול",
+        "packPrice": 21.9,
+        "packQty": 600.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity (osher-style uom)",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.0365,
+        "priceUpdateTime": "2025-07-01T13:21:06",
+        "metadataSource": "PriceFull7290876100000-001-027-20261216-001012.gz (published 2026-12-16T00:10:12+02:00, store 027): ItemCode=7290017065588, price=21.9, pack=600.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "osher-ad"
+      }
+    },
+    "ground beef": {
+      "ingredient_name": "ground beef",
+      "fresh-market::027": {
+        "item_code": "7290117610480",
+        "gtin": "07290117610480",
+        "nameHe": "בשר בקר טחון לקציצות",
+        "brand": "לא ידוע",
+        "packPrice": 40.9,
+        "packQty": 1000.0,
+        "packUnit": "g",
+        "packBasis": "pack adopted from GTIN-identical tiv-taam item 7290117610480 (local feed pack underivable)",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.0409,
+        "priceUpdateTime": "2024-12-16T12:06:15",
+        "metadataSource": "PriceFull7290876100000-001-027-20261216-001012.gz (published 2026-12-16T00:10:12+02:00, store 027): ItemCode=7290117610480, price=40.9, pack=1000.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "tiv-taam"
       }
     },
     "herb pepper sauce (skhug / harissa)": {
@@ -2134,6 +2266,28 @@
         "matchMethod": "chain-local-pin"
       }
     },
+    "tomato paste (28-30%)": {
+      "ingredient_name": "tomato paste (28-30%)",
+      "fresh-market::027": {
+        "item_code": "7290018989333",
+        "gtin": "07290018989333",
+        "nameHe": "רסק עגבניות טבעי 100",
+        "brand": "לא ידוע",
+        "packPrice": 3.5,
+        "packQty": 100.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity (osher-style uom)",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.035,
+        "priceUpdateTime": "2025-03-04T10:39:13",
+        "metadataSource": "PriceFull7290876100000-001-027-20261216-001012.gz (published 2026-12-16T00:10:12+02:00, store 027): ItemCode=7290018989333, price=3.5, pack=100.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "shufersal"
+      }
+    },
     "white / brown sugar": {
       "ingredient_name": "white / brown sugar",
       "fresh-market::027": {
@@ -2227,50 +2381,36 @@
     }
   },
   "warnings": [
-    "fresh-market::027 | basmati or persian rice: pinned code 7290117907733 not in PriceFull7290876100000-001-027-20261216-001012.gz",
     "fresh-market::027 | brown whole-grain rice: code 7290100700372 has no derivable pack size or valid price",
     "fresh-market::027 | buckwheat soba noodles: code 7290020035486 has no derivable pack size or valid price",
-    "fresh-market::027 | bulgarian / feta cheese: pinned code 7290116934297 not in PriceFull7290876100000-001-027-20261216-001012.gz",
     "fresh-market::027 | butter (100g): pinned code 616932184314 not in PriceFull7290876100000-001-027-20261216-001012.gz",
-    "fresh-market::027 | canned tuna in oil: pinned code 7290002551003 not in PriceFull7290876100000-001-027-20261216-001012.gz",
-    "fresh-market::027 | canned tuna in oil/water: pinned code 7290002551003 not in PriceFull7290876100000-001-027-20261216-001012.gz",
     "fresh-market::027 | chicken pargiyot: code 7290003570164 has no derivable pack size or valid price",
     "fresh-market::027 | denis / tilapia fillets: code 7290013579577 has no derivable pack size or valid price",
     "fresh-market::027 | farm eggs: pinned code 7290005271465 not in PriceFull7290876100000-001-027-20261216-001012.gz",
     "fresh-market::027 | farm eggs (12 pk): pinned code 7290005271465 not in PriceFull7290876100000-001-027-20261216-001012.gz",
-    "fresh-market::027 | greek yogurt 7%: pinned code 7290013771384 not in PriceFull7290876100000-001-027-20261216-001012.gz",
-    "fresh-market::027 | ground beef: pinned code 7290010922406 not in PriceFull7290876100000-001-027-20261216-001012.gz",
     "fresh-market::027 | ground coriander: code 7290015324564 has no derivable pack size or valid price",
     "fresh-market::027 | pasta pearls (ptitim): code 7290000060408 has no derivable pack size or valid price",
     "fresh-market::027 | pickled mango sauce (amba): code 7290003411276 has no derivable pack size or valid price",
     "fresh-market::027 | pita bread: pinned code 7290018527207 not in PriceFull7290876100000-001-027-20261216-001012.gz",
     "fresh-market::027 | pitted syrian / manzanilla olives: code 7290005113222 has no derivable pack size or valid price",
-    "fresh-market::027 | tomato paste (28-30%): pinned code 7290117266144 not in PriceFull7290876100000-001-027-20261216-001012.gz",
     "fresh-market::027 | pearl barley: code 7290100700020 has no derivable pack size or valid price"
   ],
   "sync_status": {
     "fresh-market::027": {
       "status": "ok",
       "warnings": [
-        "fresh-market::027 | basmati or persian rice: pinned code 7290117907733 not in PriceFull7290876100000-001-027-20261216-001012.gz",
         "fresh-market::027 | brown whole-grain rice: code 7290100700372 has no derivable pack size or valid price",
         "fresh-market::027 | buckwheat soba noodles: code 7290020035486 has no derivable pack size or valid price",
-        "fresh-market::027 | bulgarian / feta cheese: pinned code 7290116934297 not in PriceFull7290876100000-001-027-20261216-001012.gz",
         "fresh-market::027 | butter (100g): pinned code 616932184314 not in PriceFull7290876100000-001-027-20261216-001012.gz",
-        "fresh-market::027 | canned tuna in oil: pinned code 7290002551003 not in PriceFull7290876100000-001-027-20261216-001012.gz",
-        "fresh-market::027 | canned tuna in oil/water: pinned code 7290002551003 not in PriceFull7290876100000-001-027-20261216-001012.gz",
         "fresh-market::027 | chicken pargiyot: code 7290003570164 has no derivable pack size or valid price",
         "fresh-market::027 | denis / tilapia fillets: code 7290013579577 has no derivable pack size or valid price",
         "fresh-market::027 | farm eggs: pinned code 7290005271465 not in PriceFull7290876100000-001-027-20261216-001012.gz",
         "fresh-market::027 | farm eggs (12 pk): pinned code 7290005271465 not in PriceFull7290876100000-001-027-20261216-001012.gz",
-        "fresh-market::027 | greek yogurt 7%: pinned code 7290013771384 not in PriceFull7290876100000-001-027-20261216-001012.gz",
-        "fresh-market::027 | ground beef: pinned code 7290010922406 not in PriceFull7290876100000-001-027-20261216-001012.gz",
         "fresh-market::027 | ground coriander: code 7290015324564 has no derivable pack size or valid price",
         "fresh-market::027 | pasta pearls (ptitim): code 7290000060408 has no derivable pack size or valid price",
         "fresh-market::027 | pickled mango sauce (amba): code 7290003411276 has no derivable pack size or valid price",
         "fresh-market::027 | pita bread: pinned code 7290018527207 not in PriceFull7290876100000-001-027-20261216-001012.gz",
         "fresh-market::027 | pitted syrian / manzanilla olives: code 7290005113222 has no derivable pack size or valid price",
-        "fresh-market::027 | tomato paste (28-30%): pinned code 7290117266144 not in PriceFull7290876100000-001-027-20261216-001012.gz",
         "fresh-market::027 | pearl barley: code 7290100700020 has no derivable pack size or valid price"
       ]
     }

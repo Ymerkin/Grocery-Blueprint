@@ -9,10 +9,10 @@
         "source_url": "https://url.publishedprices.co.il/file/d/PriceFull7290876100000-001-036-20261216-001015.gz",
         "published_at": "2026-12-16T00:10:15+02:00",
         "published_at_assumed_tz": "Asia/Jerusalem",
-        "retrieved_at": "2026-12-16T00:00:49.600571+00:00",
+        "retrieved_at": "2026-12-16T15:03:42.585381+00:00",
         "sha256": "42962dee57ce31e6f526707acd144df66769bfc0fe853fbdb591bfbc2f76ccfb",
         "item_count": 11774,
-        "priced_count": 116,
+        "priced_count": 117,
         "chain": "fresh-market",
         "kind": "physical",
         "address": "ניסינבאום 35",
@@ -1926,6 +1926,28 @@
         "matchMethod": "chain-local-pin"
       }
     },
+    "butter (100g)": {
+      "ingredient_name": "butter (100g)",
+      "fresh-market::036": {
+        "item_code": "7290000369709",
+        "gtin": "07290000369709",
+        "nameHe": "ממרח חמאה 100 גרם",
+        "brand": "קריות זול",
+        "packPrice": 15.9,
+        "packQty": 100.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity and product name agree",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.159,
+        "priceUpdateTime": "2026-04-03T09:05:06",
+        "metadataSource": "PriceFull7290876100000-001-036-20261216-001015.gz (published 2026-12-16T00:10:15+02:00, store 036): ItemCode=7290000369709, price=15.9, pack=100.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "shufersal"
+      }
+    },
     "canned beans": {
       "ingredient_name": "canned beans",
       "fresh-market::036": {
@@ -2008,6 +2030,28 @@
         "priceUpdateTime": "2026-04-01T09:41:20",
         "metadataSource": "PriceFull7290876100000-001-036-20261216-001015.gz (published 2026-12-16T00:10:15+02:00, store 036): ItemCode=4600829002870, price=12.9, pack=900.0 ml",
         "matchMethod": "chain-local-pin"
+      }
+    },
+    "chicken pargiyot": {
+      "ingredient_name": "chicken pargiyot",
+      "fresh-market::036": {
+        "item_code": "7290003287055",
+        "gtin": "07290003287055",
+        "nameHe": "שיפודי פרגית בלדי 50",
+        "brand": "לא ידוע",
+        "packPrice": 57.9,
+        "packQty": 500.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.1158,
+        "priceUpdateTime": "2025-04-24T16:07:15",
+        "metadataSource": "PriceFull7290876100000-001-036-20261216-001015.gz (published 2026-12-16T00:10:15+02:00, store 036): ItemCode=7290003287055, price=57.9, pack=500.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "yochananof"
       }
     },
     "coconut milk / cream": {
@@ -2430,27 +2474,6 @@
         "matchMethod": "chain-local-pin"
       }
     },
-    "toasted sesame oil": {
-      "ingredient_name": "toasted sesame oil",
-      "fresh-market::036": {
-        "item_code": "7290013725707",
-        "gtin": "07290013725707",
-        "nameHe": "שמן שומשום 150מ\"ל",
-        "brand": "לא ידוע",
-        "packPrice": 14.9,
-        "packQty": 150.0,
-        "packUnit": "g",
-        "packBasis": "feed quantity",
-        "isWeighted": false,
-        "selectionSource": "assistant",
-        "selectionNote": null,
-        "packOverride": null,
-        "unitPriceNorm": 0.09933,
-        "priceUpdateTime": "2026-04-08T11:17:49",
-        "metadataSource": "PriceFull7290876100000-001-036-20261216-001015.gz (published 2026-12-16T00:10:15+02:00, store 036): ItemCode=7290013725707, price=14.9, pack=150.0 g",
-        "matchMethod": "chain-local-pin"
-      }
-    },
     "tomato paste (28-30%)": {
       "ingredient_name": "tomato paste (28-30%)",
       "fresh-market::036": {
@@ -2586,21 +2609,19 @@
     }
   },
   "warnings": [
-    "fresh-market::036 | butter (100g): pinned code 616932184314 not in PriceFull7290876100000-001-036-20261216-001015.gz",
-    "fresh-market::036 | chicken pargiyot: pinned code 7290003570164 not in PriceFull7290876100000-001-036-20261216-001015.gz",
     "fresh-market::036 | farm eggs: pinned code 7290005271465 not in PriceFull7290876100000-001-036-20261216-001015.gz",
     "fresh-market::036 | farm eggs (12 pk): pinned code 7290005271465 not in PriceFull7290876100000-001-036-20261216-001015.gz",
-    "fresh-market::036 | pita bread: pinned code 7290018527207 not in PriceFull7290876100000-001-036-20261216-001015.gz"
+    "fresh-market::036 | pita bread: pinned code 7290018527207 not in PriceFull7290876100000-001-036-20261216-001015.gz",
+    "fresh-market::036 | toasted sesame oil: code 7290013725707 has no derivable pack size or valid price"
   ],
   "sync_status": {
     "fresh-market::036": {
       "status": "ok",
       "warnings": [
-        "fresh-market::036 | butter (100g): pinned code 616932184314 not in PriceFull7290876100000-001-036-20261216-001015.gz",
-        "fresh-market::036 | chicken pargiyot: pinned code 7290003570164 not in PriceFull7290876100000-001-036-20261216-001015.gz",
         "fresh-market::036 | farm eggs: pinned code 7290005271465 not in PriceFull7290876100000-001-036-20261216-001015.gz",
         "fresh-market::036 | farm eggs (12 pk): pinned code 7290005271465 not in PriceFull7290876100000-001-036-20261216-001015.gz",
-        "fresh-market::036 | pita bread: pinned code 7290018527207 not in PriceFull7290876100000-001-036-20261216-001015.gz"
+        "fresh-market::036 | pita bread: pinned code 7290018527207 not in PriceFull7290876100000-001-036-20261216-001015.gz",
+        "fresh-market::036 | toasted sesame oil: code 7290013725707 has no derivable pack size or valid price"
       ]
     }
   }

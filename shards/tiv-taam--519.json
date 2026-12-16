@@ -9,10 +9,10 @@
         "source_url": "https://url.publishedprices.co.il/file/d/PriceFull7290873255550-000-519-20261216-004004.gz",
         "published_at": "2026-12-16T00:40:04+02:00",
         "published_at_assumed_tz": "Asia/Jerusalem",
-        "retrieved_at": "2026-12-15T23:59:50.501154+00:00",
+        "retrieved_at": "2026-12-16T15:04:34.450739+00:00",
         "sha256": "577c0d7e9c36794f871bdb24347e370727d6501d9983c77439aeb83e57b2a383",
         "item_count": 16351,
-        "priced_count": 106,
+        "priced_count": 108,
         "chain": "tiv-taam",
         "kind": "online",
         "address": "",
@@ -2190,6 +2190,28 @@
         "matchMethod": "chain-local-pin"
       }
     },
+    "pitted syrian / manzanilla olives": {
+      "ingredient_name": "pitted syrian / manzanilla olives",
+      "tiv-taam::519": {
+        "item_code": "7290014890152",
+        "gtin": "07290014890152",
+        "nameHe": "שמנת זיתים 25% 225 גר",
+        "brand": "לא ידוע",
+        "packPrice": 12.9,
+        "packQty": 225.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity and product name agree",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.05733,
+        "priceUpdateTime": "2026-11-11T06:14:00",
+        "metadataSource": "PriceFull7290873255550-000-519-20261216-004004.gz (published 2026-12-16T00:40:04+02:00, store 519): ItemCode=7290014890152, price=12.9, pack=225.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "rami-levy"
+      }
+    },
     "pure date silan": {
       "ingredient_name": "pure date silan",
       "tiv-taam::519": {
@@ -2316,6 +2338,28 @@
         "matchMethod": "chain-local-pin"
       }
     },
+    "za'atar with sesame": {
+      "ingredient_name": "za'atar with sesame",
+      "tiv-taam::519": {
+        "item_code": "7290002277248",
+        "gtin": "07290002277248",
+        "nameHe": "גבינה מון בלאן זעתר 120 גר",
+        "brand": "לא ידוע",
+        "packPrice": 15.9,
+        "packQty": 120.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity and product name agree",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.1325,
+        "priceUpdateTime": "2026-01-22T06:51:00",
+        "metadataSource": "PriceFull7290873255550-000-519-20261216-004004.gz (published 2026-12-16T00:40:04+02:00, store 519): ItemCode=7290002277248, price=15.9, pack=120.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "rami-levy"
+      }
+    },
     "frozen broccoli": {
       "ingredient_name": "frozen broccoli",
       "tiv-taam::519": {
@@ -2369,8 +2413,6 @@
   "warnings": [
     "tiv-taam::519 | farm eggs: pinned code 7290001201893 not in PriceFull7290873255550-000-519-20261216-004004.gz",
     "tiv-taam::519 | farm eggs (12 pk): pinned code 7290001201893 not in PriceFull7290873255550-000-519-20261216-004004.gz",
-    "tiv-taam::519 | pitted syrian / manzanilla olives: pinned code 5201043001206 not in PriceFull7290873255550-000-519-20261216-004004.gz",
-    "tiv-taam::519 | za'atar with sesame: pinned code 7290015130981 not in PriceFull7290873255550-000-519-20261216-004004.gz",
     "tiv-taam::519 | pearl barley: code 7290100700020 has no derivable pack size or valid price"
   ],
   "sync_status": {
@@ -2379,8 +2421,6 @@
       "warnings": [
         "tiv-taam::519 | farm eggs: pinned code 7290001201893 not in PriceFull7290873255550-000-519-20261216-004004.gz",
         "tiv-taam::519 | farm eggs (12 pk): pinned code 7290001201893 not in PriceFull7290873255550-000-519-20261216-004004.gz",
-        "tiv-taam::519 | pitted syrian / manzanilla olives: pinned code 5201043001206 not in PriceFull7290873255550-000-519-20261216-004004.gz",
-        "tiv-taam::519 | za'atar with sesame: pinned code 7290015130981 not in PriceFull7290873255550-000-519-20261216-004004.gz",
         "tiv-taam::519 | pearl barley: code 7290100700020 has no derivable pack size or valid price"
       ]
     }

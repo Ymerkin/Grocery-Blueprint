@@ -9,10 +9,10 @@
         "source_url": "https://url.publishedprices.co.il/file/d/PriceFull7290876100000-001-039-20261216-001018.gz",
         "published_at": "2026-12-16T00:10:18+02:00",
         "published_at_assumed_tz": "Asia/Jerusalem",
-        "retrieved_at": "2026-12-16T00:00:53.213474+00:00",
+        "retrieved_at": "2026-12-16T15:03:42.411363+00:00",
         "sha256": "d2a6ed2bb0165ef16ddfe654704c1983e2bee1126a0f639396c05a0cd8faf772",
         "item_count": 10885,
-        "priced_count": 101,
+        "priced_count": 100,
         "chain": "fresh-market",
         "kind": "physical",
         "address": "דוד שלתיאל",
@@ -1240,6 +1240,28 @@
         "matchedFromChain": "rami-levy"
       }
     },
+    "soy sauce": {
+      "ingredient_name": "Soy Sauce",
+      "fresh-market::039": {
+        "item_code": "4903001904192",
+        "gtin": "04903001904192",
+        "nameHe": "סויה פרימיום 500מ\"ל",
+        "brand": "לא ידוע",
+        "packPrice": 20.9,
+        "packQty": 500.0,
+        "packUnit": "ml",
+        "packBasis": "pack adopted from GTIN-identical yochananof item 4903001904192 (local feed pack underivable)",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.0418,
+        "priceUpdateTime": "2026-04-08T06:50:30",
+        "metadataSource": "PriceFull7290876100000-001-039-20261216-001018.gz (published 2026-12-16T00:10:18+02:00, store 039): ItemCode=4903001904192, price=20.9, pack=500.0 ml",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "yochananof"
+      }
+    },
     "sushi short grain rice": {
       "ingredient_name": "Sushi Short Grain Rice",
       "fresh-market::039": {
@@ -1756,27 +1778,6 @@
         "matchedFromChain": "shufersal"
       }
     },
-    "apple cider / white vinegar": {
-      "ingredient_name": "apple cider / white vinegar",
-      "fresh-market::039": {
-        "item_code": "7290000209012",
-        "gtin": "07290000209012",
-        "nameHe": "חומץ 5% יכין 1 ל'",
-        "brand": "קריות זול",
-        "packPrice": 6.9,
-        "packQty": 1000.0,
-        "packUnit": "g",
-        "packBasis": "feed quantity (osher-style uom)",
-        "isWeighted": false,
-        "selectionSource": "assistant",
-        "selectionNote": null,
-        "packOverride": null,
-        "unitPriceNorm": 0.0069,
-        "priceUpdateTime": "2025-03-23T10:11:46",
-        "metadataSource": "PriceFull7290876100000-001-039-20261216-001018.gz (published 2026-12-16T00:10:18+02:00, store 039): ItemCode=7290000209012, price=6.9, pack=1000.0 g",
-        "matchMethod": "chain-local-pin"
-      }
-    },
     "basmati or persian rice": {
       "ingredient_name": "basmati or persian rice",
       "fresh-market::039": {
@@ -1879,27 +1880,6 @@
         "unitPriceNorm": 0.04313,
         "priceUpdateTime": "2020-01-28T17:29:40",
         "metadataSource": "PriceFull7290876100000-001-039-20261216-001018.gz (published 2026-12-16T00:10:18+02:00, store 039): ItemCode=7290002551003, price=6.9, pack=160.0 g",
-        "matchMethod": "chain-local-pin"
-      }
-    },
-    "canola / sunflower oil": {
-      "ingredient_name": "canola / sunflower oil",
-      "fresh-market::039": {
-        "item_code": "4600829002870",
-        "gtin": "04600829002870",
-        "nameHe": "שמן קנולה 900 מל",
-        "brand": "לא ידוע",
-        "packPrice": 12.9,
-        "packQty": 900.0,
-        "packUnit": "g",
-        "packBasis": "feed quantity (osher-style uom)",
-        "isWeighted": false,
-        "selectionSource": "assistant",
-        "selectionNote": null,
-        "packOverride": null,
-        "unitPriceNorm": 0.01433,
-        "priceUpdateTime": "2026-04-01T09:50:19",
-        "metadataSource": "PriceFull7290876100000-001-039-20261216-001018.gz (published 2026-12-16T00:10:18+02:00, store 039): ItemCode=4600829002870, price=12.9, pack=900.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -2269,10 +2249,12 @@
     }
   },
   "warnings": [
+    "fresh-market::039 | apple cider / white vinegar: code 7290000209012 has no derivable pack size or valid price",
     "fresh-market::039 | brown whole-grain rice: code 7290100700372 has no derivable pack size or valid price",
     "fresh-market::039 | buckwheat soba noodles: pinned code 7290020035486 not in PriceFull7290876100000-001-039-20261216-001018.gz",
     "fresh-market::039 | bulgarian / feta cheese: code 7290116934297 has no derivable pack size or valid price",
     "fresh-market::039 | butter (100g): pinned code 616932184314 not in PriceFull7290876100000-001-039-20261216-001018.gz",
+    "fresh-market::039 | canola / sunflower oil: code 4600829002870 has no derivable pack size or valid price",
     "fresh-market::039 | chicken pargiyot: code 7290003570164 has no derivable pack size or valid price",
     "fresh-market::039 | cucumbers in brine (pickles): code 7290117268643 has no derivable pack size or valid price",
     "fresh-market::039 | denis / tilapia fillets: code 7290013579577 has no derivable pack size or valid price",
@@ -2292,10 +2274,12 @@
     "fresh-market::039": {
       "status": "ok",
       "warnings": [
+        "fresh-market::039 | apple cider / white vinegar: code 7290000209012 has no derivable pack size or valid price",
         "fresh-market::039 | brown whole-grain rice: code 7290100700372 has no derivable pack size or valid price",
         "fresh-market::039 | buckwheat soba noodles: pinned code 7290020035486 not in PriceFull7290876100000-001-039-20261216-001018.gz",
         "fresh-market::039 | bulgarian / feta cheese: code 7290116934297 has no derivable pack size or valid price",
         "fresh-market::039 | butter (100g): pinned code 616932184314 not in PriceFull7290876100000-001-039-20261216-001018.gz",
+        "fresh-market::039 | canola / sunflower oil: code 4600829002870 has no derivable pack size or valid price",
         "fresh-market::039 | chicken pargiyot: code 7290003570164 has no derivable pack size or valid price",
         "fresh-market::039 | cucumbers in brine (pickles): code 7290117268643 has no derivable pack size or valid price",
         "fresh-market::039 | denis / tilapia fillets: code 7290013579577 has no derivable pack size or valid price",

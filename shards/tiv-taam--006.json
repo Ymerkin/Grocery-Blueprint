@@ -9,10 +9,10 @@
         "source_url": "https://url.publishedprices.co.il/file/d/PriceFull7290873255550-000-006-20261216-004004.gz",
         "published_at": "2026-12-16T00:40:04+02:00",
         "published_at_assumed_tz": "Asia/Jerusalem",
-        "retrieved_at": "2026-12-16T00:00:26.966285+00:00",
+        "retrieved_at": "2026-12-16T15:03:03.502936+00:00",
         "sha256": "a8c9fbf83f0503f79619b5e1c61802ffb387e9c91dc390314ae01d25e12d2aae",
         "item_count": 15951,
-        "priced_count": 92,
+        "priced_count": 94,
         "chain": "tiv-taam",
         "kind": "physical",
         "address": "אהוד קינמון 14",
@@ -1696,6 +1696,28 @@
         "matchMethod": "chain-local-pin"
       }
     },
+    "dijon / yellow mustard": {
+      "ingredient_name": "dijon / yellow mustard",
+      "tiv-taam::006": {
+        "item_code": "7290011587826",
+        "gtin": "07290011587826",
+        "nameHe": "חרדל דיזון 370 גרם",
+        "brand": "לא ידוע",
+        "packPrice": 14.9,
+        "packQty": 370.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity and product name agree",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.04027,
+        "priceUpdateTime": "2024-02-04T17:23:00",
+        "metadataSource": "PriceFull7290873255550-000-006-20261216-004004.gz (published 2026-12-16T00:40:04+02:00, store 006): ItemCode=7290011587826, price=14.9, pack=370.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "fresh-market"
+      }
+    },
     "dry green / brown lentils": {
       "ingredient_name": "dry green / brown lentils",
       "tiv-taam::006": {
@@ -1820,6 +1842,28 @@
         "priceUpdateTime": "2024-04-02T12:39:00",
         "metadataSource": "PriceFull7290873255550-000-006-20261216-004004.gz (published 2026-12-16T00:40:04+02:00, store 006): ItemCode=7290117610480, price=45.9, pack=1000.0 g",
         "matchMethod": "chain-local-pin"
+      }
+    },
+    "herb pepper sauce (skhug / harissa)": {
+      "ingredient_name": "herb pepper sauce (skhug / harissa)",
+      "tiv-taam::006": {
+        "item_code": "7290017121000",
+        "gtin": "07290017121000",
+        "nameHe": "סחוג ירוק 140 גרם עללחם",
+        "brand": "לא ידוע",
+        "packPrice": 13.5,
+        "packQty": 140.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity and product name agree",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.09643,
+        "priceUpdateTime": "2023-08-23T11:00:00",
+        "metadataSource": "PriceFull7290873255550-000-006-20261216-004004.gz (published 2026-12-16T00:40:04+02:00, store 006): ItemCode=7290017121000, price=13.5, pack=140.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "osher-ad"
       }
     },
     "natural peanut butter": {
@@ -2062,9 +2106,7 @@
     }
   },
   "warnings": [
-    "tiv-taam::006 | dijon / yellow mustard: pinned code 7290015695824 not in PriceFull7290873255550-000-006-20261216-004004.gz",
     "tiv-taam::006 | ground coriander: pinned code 7290010002016 not in PriceFull7290873255550-000-006-20261216-004004.gz",
-    "tiv-taam::006 | herb pepper sauce (skhug / harissa): pinned code 7290010154418 not in PriceFull7290873255550-000-006-20261216-004004.gz",
     "tiv-taam::006 | pickled mango sauce (amba): pinned code 7290005095801 not in PriceFull7290873255550-000-006-20261216-004004.gz",
     "tiv-taam::006 | pitted syrian / manzanilla olives: pinned code 5201043001206 not in PriceFull7290873255550-000-006-20261216-004004.gz",
     "tiv-taam::006 | za'atar with sesame: pinned code 7290015130981 not in PriceFull7290873255550-000-006-20261216-004004.gz",
@@ -2075,9 +2117,7 @@
     "tiv-taam::006": {
       "status": "ok",
       "warnings": [
-        "tiv-taam::006 | dijon / yellow mustard: pinned code 7290015695824 not in PriceFull7290873255550-000-006-20261216-004004.gz",
         "tiv-taam::006 | ground coriander: pinned code 7290010002016 not in PriceFull7290873255550-000-006-20261216-004004.gz",
-        "tiv-taam::006 | herb pepper sauce (skhug / harissa): pinned code 7290010154418 not in PriceFull7290873255550-000-006-20261216-004004.gz",
         "tiv-taam::006 | pickled mango sauce (amba): pinned code 7290005095801 not in PriceFull7290873255550-000-006-20261216-004004.gz",
         "tiv-taam::006 | pitted syrian / manzanilla olives: pinned code 5201043001206 not in PriceFull7290873255550-000-006-20261216-004004.gz",
         "tiv-taam::006 | za'atar with sesame: pinned code 7290015130981 not in PriceFull7290873255550-000-006-20261216-004004.gz",

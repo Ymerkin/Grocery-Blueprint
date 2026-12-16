@@ -9,10 +9,10 @@
         "source_url": "https://url.publishedprices.co.il/file/d/PriceFull7290803800003-000-034-20261216-004100.gz",
         "published_at": "2026-12-16T00:41:00+02:00",
         "published_at_assumed_tz": "Asia/Jerusalem",
-        "retrieved_at": "2026-12-16T00:01:59.804553+00:00",
+        "retrieved_at": "2026-12-16T15:04:20.444110+00:00",
         "sha256": "6623ad66f8d5bd88175fd29f895df66a78e3b0eaa3aab11ebeefdecadee174cb",
         "item_count": 11281,
-        "priced_count": 165,
+        "priced_count": 171,
         "chain": "yochananof",
         "kind": "physical",
         "address": "מתחם גלובוס סנטר, מבקיעים",
@@ -2364,6 +2364,28 @@
         "matchMethod": "chain-local-pin"
       }
     },
+    "fresh sweet challah": {
+      "ingredient_name": "Fresh Sweet Challah",
+      "yochananof::034": {
+        "item_code": "7290000497358",
+        "gtin": "07290000497358",
+        "nameHe": "חלומית ארוזה ברמן",
+        "brand": "לא ידוע",
+        "packPrice": 13.9,
+        "packQty": 500.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.0278,
+        "priceUpdateTime": "2026-04-21T12:10:00",
+        "metadataSource": "PriceFull7290803800003-000-034-20261216-004100.gz (published 2026-12-16T00:41:00+02:00, store 034): ItemCode=7290000497358, price=13.9, pack=500.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "osher-ad"
+      }
+    },
     "artisan sourdough loaf": {
       "ingredient_name": "Artisan Sourdough Loaf",
       "yochananof::034": {
@@ -2383,6 +2405,28 @@
         "priceUpdateTime": "2025-10-27T19:50:00",
         "metadataSource": "PriceFull7290803800003-000-034-20261216-004100.gz (published 2026-12-16T00:41:00+02:00, store 034): ItemCode=7290001461105, price=18.9, pack=1.0 units",
         "matchMethod": "chain-local-pin"
+      }
+    },
+    "caraway rye bread": {
+      "ingredient_name": "Caraway Rye Bread",
+      "yochananof::034": {
+        "item_code": "7290003719259",
+        "gtin": "07290003719259",
+        "nameHe": "ליבו אקסלוסיבי",
+        "brand": "לא ידוע",
+        "packPrice": 16.9,
+        "packQty": 1000.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.0169,
+        "priceUpdateTime": "2026-04-21T12:10:00",
+        "metadataSource": "PriceFull7290803800003-000-034-20261216-004100.gz (published 2026-12-16T00:41:00+02:00, store 034): ItemCode=7290003719259, price=16.9, pack=1000.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "osher-ad"
       }
     },
     "crispy brown rice cakes": {
@@ -2679,6 +2723,38 @@
         "matchMethod": "chain-local-pin"
       }
     },
+    "canned chunk light tuna": {
+      "ingredient_name": "Canned Chunk Light Tuna",
+      "yochananof::034": {
+        "item_code": "7290005287206",
+        "gtin": "07290005287206",
+        "nameHe": "סטארקיסט בשמן רביעיי",
+        "brand": "סטארקיסט פודור בע\"מ",
+        "packPrice": 24.9,
+        "packQty": 448.0,
+        "packUnit": "g",
+        "packBasis": "drained weight 112 g x 4 (source-verified)",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": "user rule: canned tuna in oil, no pouch substitution",
+        "packOverride": null,
+        "unitPriceNorm": 0.05558,
+        "priceUpdateTime": "2026-06-14T17:36:00",
+        "metadataSource": "PriceFull7290803800003-000-034-20261216-004100.gz (published 2026-12-16T00:41:00+02:00, store 034): ItemCode=7290005287206, price=24.9, pack=640.0 g",
+        "grossPackQty": 640.0,
+        "grossPackUnit": "g",
+        "drained": {
+          "per_unit_g": 112.0,
+          "units": 4,
+          "gross_pack": "640 g",
+          "gross_per_unit_g": 160,
+          "status": "source-verified",
+          "evidence": "Pack photo https://img.rami-levy.co.il/product/7290005287206/large.jpg (viewed 4 Nov, same barcode): 'בשמן 160 גר' ליחידה, 112 גר' מסונן', 4 יח''. 4 tins x 112 g drained = 448 g; gross 640 g."
+        },
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "shufersal"
+      }
+    },
     "extra virgin olive oil": {
       "ingredient_name": "Extra Virgin Olive Oil",
       "yochananof::034": {
@@ -2847,6 +2923,28 @@
         "matchMethod": "chain-local-pin"
       }
     },
+    "butter (100g)": {
+      "ingredient_name": "butter (100g)",
+      "yochananof::034": {
+        "item_code": "7290108503746",
+        "gtin": "07290108503746",
+        "nameHe": "*מבצע* חמאה מלוחה 20",
+        "brand": "סוסייטה פרמייר",
+        "packPrice": 13.9,
+        "packQty": 200.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.0695,
+        "priceUpdateTime": "2026-11-01T09:38:00",
+        "metadataSource": "PriceFull7290803800003-000-034-20261216-004100.gz (published 2026-12-16T00:41:00+02:00, store 034): ItemCode=7290108503746, price=13.9, pack=200.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "rami-levy"
+      }
+    },
     "canned beans": {
       "ingredient_name": "canned beans",
       "yochananof::034": {
@@ -2992,6 +3090,28 @@
         "priceUpdateTime": "2026-02-04T09:28:00",
         "metadataSource": "PriceFull7290803800003-000-034-20261216-004100.gz (published 2026-12-16T00:41:00+02:00, store 034): ItemCode=7290006653819, price=7.9, pack=350.0 g",
         "matchMethod": "chain-local-pin"
+      }
+    },
+    "denis / tilapia fillets": {
+      "ingredient_name": "denis / tilapia fillets",
+      "yochananof::034": {
+        "item_code": "7290000664019",
+        "gtin": "07290000664019",
+        "nameHe": "נגיסי פילה דג אמנון",
+        "brand": "תנובה",
+        "packPrice": 33.9,
+        "packQty": 450.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.07533,
+        "priceUpdateTime": "2026-06-11T11:50:00",
+        "metadataSource": "PriceFull7290803800003-000-034-20261216-004100.gz (published 2026-12-16T00:41:00+02:00, store 034): ItemCode=7290000664019, price=33.9, pack=450.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "rami-levy"
       }
     },
     "dijon / yellow mustard": {
@@ -3288,6 +3408,28 @@
         "matchMethod": "chain-local-pin"
       }
     },
+    "pita bread": {
+      "ingredient_name": "pita bread",
+      "yochananof::034": {
+        "item_code": "7290018500644",
+        "gtin": "07290018500644",
+        "nameHe": "פיתות כוסמין לבן 8 י",
+        "brand": "אנג'ל",
+        "packPrice": 16.9,
+        "packQty": 1.0,
+        "packUnit": "units",
+        "packBasis": "feed quantity",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 16.9,
+        "priceUpdateTime": "2025-11-12T21:52:00",
+        "metadataSource": "PriceFull7290803800003-000-034-20261216-004100.gz (published 2026-12-16T00:41:00+02:00, store 034): ItemCode=7290018500644, price=16.9, pack=1.0 units",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "rami-levy"
+      }
+    },
     "pitted syrian / manzanilla olives": {
       "ingredient_name": "pitted syrian / manzanilla olives",
       "yochananof::034": {
@@ -3531,16 +3673,10 @@
     "yochananof::034 | Fresh Salmon Fillet: pinned code 7290002332329 not in PriceFull7290803800003-000-034-20261216-004100.gz",
     "yochananof::034 | Sushi Short Grain Rice: pinned code 7290100701157 not in PriceFull7290803800003-000-034-20261216-004100.gz",
     "yochananof::034 | Tilapia Fillets: pinned code 7290002332350 not in PriceFull7290803800003-000-034-20261216-004100.gz",
-    "yochananof::034 | Fresh Sweet Challah: pinned code 7290000379746 not in PriceFull7290803800003-000-034-20261216-004100.gz",
-    "yochananof::034 | Caraway Rye Bread: pinned code 7290000574370 not in PriceFull7290803800003-000-034-20261216-004100.gz",
     "yochananof::034 | Fresh Denis (Sea Bream) Fillets: pinned code 7290008618021 not in PriceFull7290803800003-000-034-20261216-004100.gz",
     "yochananof::034 | Sea Bass Fillets: pinned code 7290008255806 not in PriceFull7290803800003-000-034-20261216-004100.gz",
     "yochananof::034 | Cod / White Fish Fillets: pinned code 7290002332350 not in PriceFull7290803800003-000-034-20261216-004100.gz",
-    "yochananof::034 | Canned Chunk Light Tuna: pinned code 7290000551005 not in PriceFull7290803800003-000-034-20261216-004100.gz",
-    "yochananof::034 | Sliced Sandwich Bread: pinned code 7290000574035 not in PriceFull7290803800003-000-034-20261216-004100.gz",
-    "yochananof::034 | butter (100g): pinned code 7290018024683 not in PriceFull7290803800003-000-034-20261216-004100.gz",
-    "yochananof::034 | denis / tilapia fillets: pinned code 7290000664026 not in PriceFull7290803800003-000-034-20261216-004100.gz",
-    "yochananof::034 | pita bread: pinned code 7290018296813 not in PriceFull7290803800003-000-034-20261216-004100.gz"
+    "yochananof::034 | Sliced Sandwich Bread: pinned code 7290000574035 not in PriceFull7290803800003-000-034-20261216-004100.gz"
   ],
   "sync_status": {
     "yochananof::034": {
@@ -3549,16 +3685,10 @@
         "yochananof::034 | Fresh Salmon Fillet: pinned code 7290002332329 not in PriceFull7290803800003-000-034-20261216-004100.gz",
         "yochananof::034 | Sushi Short Grain Rice: pinned code 7290100701157 not in PriceFull7290803800003-000-034-20261216-004100.gz",
         "yochananof::034 | Tilapia Fillets: pinned code 7290002332350 not in PriceFull7290803800003-000-034-20261216-004100.gz",
-        "yochananof::034 | Fresh Sweet Challah: pinned code 7290000379746 not in PriceFull7290803800003-000-034-20261216-004100.gz",
-        "yochananof::034 | Caraway Rye Bread: pinned code 7290000574370 not in PriceFull7290803800003-000-034-20261216-004100.gz",
         "yochananof::034 | Fresh Denis (Sea Bream) Fillets: pinned code 7290008618021 not in PriceFull7290803800003-000-034-20261216-004100.gz",
         "yochananof::034 | Sea Bass Fillets: pinned code 7290008255806 not in PriceFull7290803800003-000-034-20261216-004100.gz",
         "yochananof::034 | Cod / White Fish Fillets: pinned code 7290002332350 not in PriceFull7290803800003-000-034-20261216-004100.gz",
-        "yochananof::034 | Canned Chunk Light Tuna: pinned code 7290000551005 not in PriceFull7290803800003-000-034-20261216-004100.gz",
-        "yochananof::034 | Sliced Sandwich Bread: pinned code 7290000574035 not in PriceFull7290803800003-000-034-20261216-004100.gz",
-        "yochananof::034 | butter (100g): pinned code 7290018024683 not in PriceFull7290803800003-000-034-20261216-004100.gz",
-        "yochananof::034 | denis / tilapia fillets: pinned code 7290000664026 not in PriceFull7290803800003-000-034-20261216-004100.gz",
-        "yochananof::034 | pita bread: pinned code 7290018296813 not in PriceFull7290803800003-000-034-20261216-004100.gz"
+        "yochananof::034 | Sliced Sandwich Bread: pinned code 7290000574035 not in PriceFull7290803800003-000-034-20261216-004100.gz"
       ]
     }
   }

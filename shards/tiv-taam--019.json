@@ -9,10 +9,10 @@
         "source_url": "https://url.publishedprices.co.il/file/d/PriceFull7290873255550-000-019-20261216-004004.gz",
         "published_at": "2026-12-16T00:40:04+02:00",
         "published_at_assumed_tz": "Asia/Jerusalem",
-        "retrieved_at": "2026-12-16T00:00:57.834067+00:00",
+        "retrieved_at": "2026-12-16T15:03:46.028979+00:00",
         "sha256": "92508a2315bee69e74bf73570f440a55ddae0c8efb2c7ed2d5dabca97dca4745",
         "item_count": 21381,
-        "priced_count": 107,
+        "priced_count": 109,
         "chain": "tiv-taam",
         "kind": "physical",
         "address": "דבורה הנביאה 122",
@@ -2212,6 +2212,28 @@
         "matchMethod": "chain-local-pin"
       }
     },
+    "pitted syrian / manzanilla olives": {
+      "ingredient_name": "pitted syrian / manzanilla olives",
+      "tiv-taam::019": {
+        "item_code": "7290014890152",
+        "gtin": "07290014890152",
+        "nameHe": "שמנת זיתים 25% 225 גר",
+        "brand": "לא ידוע",
+        "packPrice": 12.9,
+        "packQty": 225.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity and product name agree",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.05733,
+        "priceUpdateTime": "2026-11-08T12:37:00",
+        "metadataSource": "PriceFull7290873255550-000-019-20261216-004004.gz (published 2026-12-16T00:40:04+02:00, store 019): ItemCode=7290014890152, price=12.9, pack=225.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "rami-levy"
+      }
+    },
     "pure date silan": {
       "ingredient_name": "pure date silan",
       "tiv-taam::019": {
@@ -2338,6 +2360,28 @@
         "matchMethod": "chain-local-pin"
       }
     },
+    "za'atar with sesame": {
+      "ingredient_name": "za'atar with sesame",
+      "tiv-taam::019": {
+        "item_code": "7290002277248",
+        "gtin": "07290002277248",
+        "nameHe": "גבינה מון בלאן זעתר 120 גר",
+        "brand": "לא ידוע",
+        "packPrice": 15.9,
+        "packQty": 120.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity and product name agree",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.1325,
+        "priceUpdateTime": "2026-01-26T13:51:00",
+        "metadataSource": "PriceFull7290873255550-000-019-20261216-004004.gz (published 2026-12-16T00:40:04+02:00, store 019): ItemCode=7290002277248, price=15.9, pack=120.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "rami-levy"
+      }
+    },
     "frozen broccoli": {
       "ingredient_name": "frozen broccoli",
       "tiv-taam::019": {
@@ -2391,8 +2435,6 @@
   "warnings": [
     "tiv-taam::019 | farm eggs: pinned code 7290001201893 not in PriceFull7290873255550-000-019-20261216-004004.gz",
     "tiv-taam::019 | farm eggs (12 pk): pinned code 7290001201893 not in PriceFull7290873255550-000-019-20261216-004004.gz",
-    "tiv-taam::019 | pitted syrian / manzanilla olives: pinned code 5201043001206 not in PriceFull7290873255550-000-019-20261216-004004.gz",
-    "tiv-taam::019 | za'atar with sesame: pinned code 7290015130981 not in PriceFull7290873255550-000-019-20261216-004004.gz",
     "tiv-taam::019 | pearl barley: code 7290100700020 has no derivable pack size or valid price"
   ],
   "sync_status": {
@@ -2401,8 +2443,6 @@
       "warnings": [
         "tiv-taam::019 | farm eggs: pinned code 7290001201893 not in PriceFull7290873255550-000-019-20261216-004004.gz",
         "tiv-taam::019 | farm eggs (12 pk): pinned code 7290001201893 not in PriceFull7290873255550-000-019-20261216-004004.gz",
-        "tiv-taam::019 | pitted syrian / manzanilla olives: pinned code 5201043001206 not in PriceFull7290873255550-000-019-20261216-004004.gz",
-        "tiv-taam::019 | za'atar with sesame: pinned code 7290015130981 not in PriceFull7290873255550-000-019-20261216-004004.gz",
         "tiv-taam::019 | pearl barley: code 7290100700020 has no derivable pack size or valid price"
       ]
     }

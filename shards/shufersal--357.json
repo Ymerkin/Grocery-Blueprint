@@ -5,14 +5,14 @@
       "shufersal::357": {
         "store_id": "357",
         "store_name": "דיל צורן קדימה- לב השרון",
-        "source_file": "PriceFull7290027600007-001-357-20261215-034000.gz",
-        "source_url": "https://pricesprodpublic.blob.core.windows.net/pricefull/PriceFull7290027600007-001-357-20261215-034000.gz?sv=2014-02-14&sr=b&sig=6bWjQm63IlaebEYor9%2BZK%2BVzdwM9Qpr%2BDZ%2BX1Od3owM%3D&se=2026-12-16T00%3A26%3A32Z&sp=r",
-        "published_at": "2026-12-15T03:40:00+02:00",
+        "source_file": "PriceFull7290027600007-001-357-20261216-034000.gz",
+        "source_url": "https://pricesprodpublic.blob.core.windows.net/pricefull/PriceFull7290027600007-001-357-20261216-034000.gz?sv=2014-02-14&sr=b&sig=0BTx%2FpAYylTJKZPaO%2BYH7t2iidEUqzUPJDGkpscvqTM%3D&se=2026-12-16T15%3A28%3A39Z&sp=r",
+        "published_at": "2026-12-16T03:40:00+02:00",
         "published_at_assumed_tz": "Asia/Jerusalem",
-        "retrieved_at": "2026-12-16T00:00:37.062005+00:00",
-        "sha256": "89f60bdc3aefc5b101d8e5a3b7cd67791e7b63e656c96126b0b923c6bda72e65",
-        "item_count": 6074,
-        "priced_count": 99,
+        "retrieved_at": "2026-12-16T15:03:26.967259+00:00",
+        "sha256": "e75d384741ad5631d972bd429ac74fa30d61a344d06525d68598ce3ec73603c6",
+        "item_count": 6071,
+        "priced_count": 120,
         "chain": "shufersal",
         "kind": "physical",
         "address": "דרך לב השרון 422",
@@ -41,7 +41,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0059,
         "priceUpdateTime": "2024-12-17T07:24:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290003107216, price=5.9, pack=1000.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290003107216, price=5.9, pack=1000.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -62,12 +62,34 @@
         "packOverride": null,
         "unitPriceNorm": 0.0956,
         "priceUpdateTime": "2025-08-06T06:44:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290002133889, price=23.9, pack=250.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290002133889, price=23.9, pack=250.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
     "canned chickpeas": {
       "ingredient_name": "Canned Chickpeas"
+    },
+    "canned red kidney beans": {
+      "ingredient_name": "Canned Red Kidney Beans",
+      "shufersal::357": {
+        "item_code": "7290112357106",
+        "gtin": "07290112357106",
+        "nameHe": "שעועית אדומה 380 גרם",
+        "brand": "קונסרב איטליה",
+        "packPrice": 8.9,
+        "packQty": 380.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity and product name agree",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.02342,
+        "priceUpdateTime": "2024-12-31T13:53:00",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290112357106, price=8.9, pack=380.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "osher-ad"
+      }
     },
     "canned white cannellini beans": {
       "ingredient_name": "Canned White Cannellini Beans",
@@ -86,7 +108,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0387,
         "priceUpdateTime": "2024-12-31T13:53:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290112348142, price=8.9, pack=380.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290112348142, price=8.9, pack=380.0 g",
         "grossPackQty": 380.0,
         "grossPackUnit": "g",
         "drained": {
@@ -118,8 +140,30 @@
         "packOverride": null,
         "unitPriceNorm": 0.073,
         "priceUpdateTime": "2024-12-10T10:39:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7296073381693, price=21.9, pack=300.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7296073381693, price=21.9, pack=300.0 g",
         "matchMethod": "chain-local-pin"
+      }
+    },
+    "classic spaghetti pasta": {
+      "ingredient_name": "Classic Spaghetti Pasta",
+      "shufersal::357": {
+        "item_code": "7290000060880",
+        "gtin": "07290000060880",
+        "nameHe": "פסטה ספגטי מס 8 אסם 500ג",
+        "brand": "פסטה זארה",
+        "packPrice": 6.5,
+        "packQty": 500.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.013,
+        "priceUpdateTime": "2025-07-09T13:17:00",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290000060880, price=6.5, pack=500.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "osher-ad"
       }
     },
     "coconut cream / milk": {
@@ -139,7 +183,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.02725,
         "priceUpdateTime": "2025-04-18T00:51:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290012911477, price=10.9, pack=400.0 ml",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290012911477, price=10.9, pack=400.0 ml",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -160,7 +204,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0356,
         "priceUpdateTime": "2025-04-06T14:12:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290000522340, price=8.9, pack=250.0 ml",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290000522340, price=8.9, pack=250.0 ml",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -181,7 +225,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0244,
         "priceUpdateTime": "2025-05-12T12:07:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290004127329, price=6.1, pack=250.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290004127329, price=6.1, pack=250.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -202,7 +246,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.04543,
         "priceUpdateTime": "2024-12-22T05:33:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290000446547, price=15.9, pack=350.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290000446547, price=15.9, pack=350.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -223,7 +267,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0129,
         "priceUpdateTime": "2024-09-12T07:48:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290000963518, price=12.9, pack=1000.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290000963518, price=12.9, pack=1000.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -244,7 +288,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.07316,
         "priceUpdateTime": "2024-12-30T10:11:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7296073592891, price=13.9, pack=190.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7296073592891, price=13.9, pack=190.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -265,7 +309,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.01188,
         "priceUpdateTime": "2026-12-07T07:49:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7296073079866, price=9.5, pack=800.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7296073079866, price=9.5, pack=800.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -286,8 +330,30 @@
         "packOverride": null,
         "unitPriceNorm": 0.04122,
         "priceUpdateTime": "2024-11-04T08:48:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7296073422211, price=16.9, pack=410.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7296073422211, price=16.9, pack=410.0 g",
         "matchMethod": "chain-local-pin"
+      }
+    },
+    "dry green lentils": {
+      "ingredient_name": "Dry Green Lentils",
+      "shufersal::357": {
+        "item_code": "7290003643752",
+        "gtin": "07290003643752",
+        "nameHe": "עדשים ירוקות 500ג סוגת",
+        "brand": "סוגת תעשיות בע\"מ",
+        "packPrice": 9.9,
+        "packQty": 500.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.0198,
+        "priceUpdateTime": "2024-12-17T12:11:00",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290003643752, price=9.9, pack=500.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "yochananof"
       }
     },
     "dry red lentils": {
@@ -307,7 +373,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0159,
         "priceUpdateTime": "2025-10-30T18:07:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7296073733409, price=15.9, pack=1000.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7296073733409, price=15.9, pack=1000.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -328,7 +394,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.02867,
         "priceUpdateTime": "2025-05-26T09:21:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7296073691372, price=12.9, pack=450.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7296073691372, price=12.9, pack=450.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -349,8 +415,30 @@
         "packOverride": null,
         "unitPriceNorm": 0.0158,
         "priceUpdateTime": "2025-01-28T07:27:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7296073011248, price=7.9, pack=500.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7296073011248, price=7.9, pack=500.0 g",
         "matchMethod": "chain-local-pin"
+      }
+    },
+    "fluffy jasmine rice": {
+      "ingredient_name": "Fluffy Jasmine Rice",
+      "shufersal::357": {
+        "item_code": "7290100700396",
+        "gtin": "07290100700396",
+        "nameHe": "אורז יסמין קלאסי 1ק סוגת",
+        "brand": "סוגת תעשיות בע\"מ",
+        "packPrice": 12.9,
+        "packQty": 1000.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.0129,
+        "priceUpdateTime": "2024-12-17T12:11:00",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290100700396, price=12.9, pack=1000.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "osher-ad"
       }
     },
     "fresh bananas": {
@@ -370,7 +458,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0099,
         "priceUpdateTime": "2026-12-06T10:39:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290000964775, price=9.9, pack=1000.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290000964775, price=9.9, pack=1000.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -396,7 +484,7 @@
         },
         "unitPriceNorm": 0.138,
         "priceUpdateTime": "2025-05-07T07:19:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290000001050, price=6.9, pack=50.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290000001050, price=6.9, pack=50.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -417,7 +505,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0099,
         "priceUpdateTime": "2026-11-23T08:03:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290000000176, price=9.9, pack=1000.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290000000176, price=9.9, pack=1000.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -438,7 +526,7 @@
         "packOverride": null,
         "unitPriceNorm": 6.9,
         "priceUpdateTime": "2025-05-07T07:19:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290000000633, price=6.9, pack=1.0 units",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290000000633, price=6.9, pack=1.0 units",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -459,7 +547,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0089,
         "priceUpdateTime": "2026-12-10T07:38:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290000000046, price=8.9, pack=1000.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290000000046, price=8.9, pack=1000.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -480,7 +568,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0079,
         "priceUpdateTime": "2026-08-31T19:36:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290000000114, price=7.9, pack=1000.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290000000114, price=7.9, pack=1000.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -501,7 +589,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0198,
         "priceUpdateTime": "2025-10-30T18:07:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7296073733324, price=9.9, pack=500.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7296073733324, price=9.9, pack=500.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -522,7 +610,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0109,
         "priceUpdateTime": "2026-10-08T13:01:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290000964492, price=10.9, pack=1000.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290000964492, price=10.9, pack=1000.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -543,7 +631,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.00735,
         "priceUpdateTime": "2026-04-30T11:47:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290010945306, price=14.7, pack=2000.0 ml",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290010945306, price=14.7, pack=2000.0 ml",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -564,7 +652,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.018,
         "priceUpdateTime": "2024-12-09T08:15:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290009398786, price=9.0, pack=500.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290009398786, price=9.0, pack=500.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -585,7 +673,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0756,
         "priceUpdateTime": "2025-12-21T12:11:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290000554822, price=18.9, pack=250.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290000554822, price=18.9, pack=250.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -606,7 +694,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0089,
         "priceUpdateTime": "2026-12-10T07:38:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290000000022, price=8.9, pack=1000.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290000000022, price=8.9, pack=1000.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -627,7 +715,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0049,
         "priceUpdateTime": "2026-11-10T06:59:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290000000138, price=4.9, pack=1000.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290000000138, price=4.9, pack=1000.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -648,7 +736,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0109,
         "priceUpdateTime": "2026-11-10T06:59:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290000000053, price=10.9, pack=1000.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290000000053, price=10.9, pack=1000.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -669,7 +757,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.02237,
         "priceUpdateTime": "2025-01-29T09:50:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7296073692621, price=17.9, pack=800.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7296073692621, price=17.9, pack=800.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -690,7 +778,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.02487,
         "priceUpdateTime": "2024-05-16T11:53:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290000104720, price=19.9, pack=800.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290000104720, price=19.9, pack=800.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -711,7 +799,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.03317,
         "priceUpdateTime": "2025-01-14T11:41:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290000104201, price=19.9, pack=600.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290000104201, price=19.9, pack=600.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -732,8 +820,30 @@
         "packOverride": null,
         "unitPriceNorm": 0.02694,
         "priceUpdateTime": "2026-07-07T08:03:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290014890589, price=22.9, pack=850.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290014890589, price=22.9, pack=850.0 g",
         "matchMethod": "chain-local-pin"
+      }
+    },
+    "ground cumin": {
+      "ingredient_name": "Ground Cumin",
+      "shufersal::357": {
+        "item_code": "7290015324090",
+        "gtin": "07290015324090",
+        "nameHe": "כמון בשקית 80 גרם",
+        "brand": "תבליני טעם וריח",
+        "packPrice": 6.9,
+        "packQty": 80.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity and product name agree",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.08625,
+        "priceUpdateTime": "2024-12-17T07:24:00",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290015324090, price=6.9, pack=80.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "yochananof"
       }
     },
     "ground turmeric": {
@@ -753,7 +863,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.119,
         "priceUpdateTime": "2024-12-17T07:24:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290000134840, price=11.9, pack=100.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290000134840, price=11.9, pack=100.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -774,7 +884,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.1245,
         "priceUpdateTime": "2025-08-31T07:31:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290102393718, price=24.9, pack=200.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290102393718, price=24.9, pack=200.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -795,8 +905,30 @@
         "packOverride": null,
         "unitPriceNorm": 0.02864,
         "priceUpdateTime": "2024-12-25T13:54:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290002327066, price=17.9, pack=625.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290002327066, price=17.9, pack=625.0 g",
         "matchMethod": "chain-local-pin"
+      }
+    },
+    "labneh yogurt cheese": {
+      "ingredient_name": "Labneh Yogurt Cheese",
+      "shufersal::357": {
+        "item_code": "7290106663091",
+        "gtin": "07290106663091",
+        "nameHe": "לאבנה 9% 500 גרם",
+        "brand": "מחלבות בר בכפר בע\"מ",
+        "packPrice": 19.9,
+        "packQty": 500.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity and product name agree",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.0398,
+        "priceUpdateTime": "2026-09-23T13:44:00",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290106663091, price=19.9, pack=500.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "osher-ad"
       }
     },
     "matzo meal": {
@@ -816,7 +948,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0146,
         "priceUpdateTime": "2024-12-26T12:32:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290000130248, price=7.3, pack=500.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290000130248, price=7.3, pack=500.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -837,7 +969,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0159,
         "priceUpdateTime": "2023-06-16T00:57:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7296073629153, price=15.9, pack=1000.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7296073629153, price=15.9, pack=1000.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -858,8 +990,30 @@
         "packOverride": null,
         "unitPriceNorm": 0.0259,
         "priceUpdateTime": "2026-01-02T06:41:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7296073719618, price=25.9, pack=1000.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7296073719618, price=25.9, pack=1000.0 g",
         "matchMethod": "chain-local-pin"
+      }
+    },
+    "paprika": {
+      "ingredient_name": "Paprika",
+      "shufersal::357": {
+        "item_code": "7290000134857",
+        "gtin": "07290000134857",
+        "nameHe": "פפריקה מתוקה במיכל100גרם",
+        "brand": "תבליני טעם וריח",
+        "packPrice": 11.9,
+        "packQty": 100.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity and product name agree",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.119,
+        "priceUpdateTime": "2024-12-17T07:24:00",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290000134857, price=11.9, pack=100.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "yochananof"
       }
     },
     "penne rigate pasta": {
@@ -879,8 +1033,30 @@
         "packOverride": null,
         "unitPriceNorm": 0.0158,
         "priceUpdateTime": "2025-01-28T07:27:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7296073011217, price=7.9, pack=500.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7296073011217, price=7.9, pack=500.0 g",
         "matchMethod": "chain-local-pin"
+      }
+    },
+    "pickled cucumbers in brine": {
+      "ingredient_name": "Pickled Cucumbers in Brine",
+      "shufersal::357": {
+        "item_code": "7290113192539",
+        "gtin": "07290113192539",
+        "nameHe": "מלפפון במלח 7-9 560 גרם",
+        "brand": "בית-השיטה תעשיות בע\"מ",
+        "packPrice": 8.9,
+        "packQty": 560.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity and product name agree",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.01589,
+        "priceUpdateTime": "2024-12-25T13:54:00",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290113192539, price=8.9, pack=560.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "osher-ad"
       }
     },
     "pitted kalamata olives": {
@@ -900,7 +1076,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.03375,
         "priceUpdateTime": "2026-04-21T07:05:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290113194090, price=18.9, pack=560.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290113194090, price=18.9, pack=560.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -921,7 +1097,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0089,
         "priceUpdateTime": "2025-12-30T07:30:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290018619308, price=8.9, pack=1000.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290018619308, price=8.9, pack=1000.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -942,7 +1118,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0895,
         "priceUpdateTime": "2026-06-22T17:10:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=3274932103819, price=17.9, pack=200.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=3274932103819, price=17.9, pack=200.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -963,7 +1139,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.02211,
         "priceUpdateTime": "2025-09-11T18:07:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290002703679, price=19.9, pack=900.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290002703679, price=19.9, pack=900.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -984,7 +1160,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0399,
         "priceUpdateTime": "2024-08-29T06:20:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7296073078609, price=39.9, pack=1000.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7296073078609, price=39.9, pack=1000.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -1005,7 +1181,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.016,
         "priceUpdateTime": "2024-12-31T16:35:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290002040064, price=5.6, pack=350.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290002040064, price=5.6, pack=350.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -1026,7 +1202,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0298,
         "priceUpdateTime": "2024-08-27T09:18:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7296073596387, price=14.9, pack=500.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7296073596387, price=14.9, pack=500.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -1047,7 +1223,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0795,
         "priceUpdateTime": "2025-01-07T07:28:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7296073705895, price=15.9, pack=200.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7296073705895, price=15.9, pack=200.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -1068,7 +1244,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0995,
         "priceUpdateTime": "2025-01-07T07:28:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7296073705949, price=19.9, pack=200.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7296073705949, price=19.9, pack=200.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -1089,7 +1265,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0239,
         "priceUpdateTime": "2025-01-20T15:49:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290008343626, price=23.9, pack=1000.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290008343626, price=23.9, pack=1000.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -1110,7 +1286,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0198,
         "priceUpdateTime": "2025-10-30T18:07:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7296073733324, price=9.9, pack=500.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7296073733324, price=9.9, pack=500.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -1131,7 +1307,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0079,
         "priceUpdateTime": "2026-12-04T11:01:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290000000091, price=7.9, pack=1000.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290000000091, price=7.9, pack=1000.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -1152,7 +1328,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0069,
         "priceUpdateTime": "2025-12-10T11:08:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290000001036, price=6.9, pack=1000.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290000001036, price=6.9, pack=1000.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -1173,7 +1349,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0099,
         "priceUpdateTime": "2026-09-06T07:55:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290000964980, price=9.9, pack=1000.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290000964980, price=9.9, pack=1000.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -1194,7 +1370,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0245,
         "priceUpdateTime": "2024-12-17T12:11:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290100700075, price=4.9, pack=200.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290100700075, price=4.9, pack=200.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -1215,7 +1391,7 @@
         "packOverride": null,
         "unitPriceNorm": 5.33333,
         "priceUpdateTime": "2026-01-12T11:12:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290002020868, price=16.0, pack=3.0 units",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290002020868, price=16.0, pack=3.0 units",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -1236,8 +1412,30 @@
         "packOverride": null,
         "unitPriceNorm": 0.229,
         "priceUpdateTime": "2024-12-25T13:54:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290008340618, price=22.9, pack=100.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290008340618, price=22.9, pack=100.0 g",
         "matchMethod": "chain-local-pin"
+      }
+    },
+    "soft white cheese 5%": {
+      "ingredient_name": "Soft White Cheese 5%",
+      "shufersal::357": {
+        "item_code": "7290000474502",
+        "gtin": "07290000474502",
+        "nameHe": "גבינה לבנה 5% שומן 250 ג",
+        "brand": "---",
+        "packPrice": 5.87,
+        "packQty": 250.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.02348,
+        "priceUpdateTime": "2026-04-30T11:47:00",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290000474502, price=5.87, pack=250.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "rami-levy"
       }
     },
     "soy sauce": {
@@ -1257,8 +1455,30 @@
         "packOverride": null,
         "unitPriceNorm": 0.0258,
         "priceUpdateTime": "2025-04-18T00:51:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290012911095, price=12.9, pack=500.0 ml",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290012911095, price=12.9, pack=500.0 ml",
         "matchMethod": "chain-local-pin"
+      }
+    },
+    "sushi short grain rice": {
+      "ingredient_name": "Sushi Short Grain Rice",
+      "shufersal::357": {
+        "item_code": "7290100701157",
+        "gtin": "07290100701157",
+        "nameHe": "אורז להכנת סושי 1ק סוגת",
+        "brand": "סוגת תעשיות בע\"מ",
+        "packPrice": 13.9,
+        "packQty": 1000.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.0139,
+        "priceUpdateTime": "2024-12-17T12:11:00",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290100701157, price=13.9, pack=1000.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "rami-levy"
       }
     },
     "sweet cherry tomatoes": {
@@ -1278,7 +1498,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.02587,
         "priceUpdateTime": "2026-10-18T07:46:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290000000916, price=11.9, pack=460.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290000000916, price=11.9, pack=460.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -1299,7 +1519,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.07375,
         "priceUpdateTime": "2024-12-12T11:50:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7296073216223, price=5.9, pack=80.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7296073216223, price=5.9, pack=80.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -1320,7 +1540,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0079,
         "priceUpdateTime": "2026-10-12T11:18:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290000000428, price=7.9, pack=1000.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290000000428, price=7.9, pack=1000.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -1341,7 +1561,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.03225,
         "priceUpdateTime": "2024-12-26T12:32:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290015395045, price=12.9, pack=400.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290015395045, price=12.9, pack=400.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -1362,7 +1582,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0299,
         "priceUpdateTime": "2025-02-02T10:42:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290011131968, price=29.9, pack=1000.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290011131968, price=29.9, pack=1000.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -1383,7 +1603,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0212,
         "priceUpdateTime": "2026-01-27T13:24:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290013027399, price=15.9, pack=750.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290013027399, price=15.9, pack=750.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -1404,7 +1624,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0049,
         "priceUpdateTime": "2025-02-03T08:52:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290000000480, price=4.9, pack=1000.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290000000480, price=4.9, pack=1000.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -1425,7 +1645,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.06167,
         "priceUpdateTime": "2024-12-31T13:53:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290000101927, price=18.5, pack=300.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290000101927, price=18.5, pack=300.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -1446,7 +1666,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0279,
         "priceUpdateTime": "2026-10-25T07:39:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290000961606, price=27.9, pack=1000.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290000961606, price=27.9, pack=1000.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -1467,8 +1687,30 @@
         "packOverride": null,
         "unitPriceNorm": 0.03444,
         "priceUpdateTime": "2024-12-09T08:15:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290001902301, price=15.5, pack=450.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290001902301, price=15.5, pack=450.0 g",
         "matchMethod": "chain-local-pin"
+      }
+    },
+    "caraway rye bread": {
+      "ingredient_name": "Caraway Rye Bread",
+      "shufersal::357": {
+        "item_code": "7290002065616",
+        "gtin": "07290002065616",
+        "nameHe": "לחם שיפון גרעינים 750גרם",
+        "brand": "מאפיית שלמה א. אנגל",
+        "packPrice": 15.5,
+        "packQty": 750.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity and product name agree",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.02067,
+        "priceUpdateTime": "2025-02-05T10:57:00",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290002065616, price=15.5, pack=750.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "rami-levy"
       }
     },
     "crispy brown rice cakes": {
@@ -1488,7 +1730,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.08091,
         "priceUpdateTime": "2024-11-05T09:56:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7296073441335, price=8.9, pack=110.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7296073441335, price=8.9, pack=110.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -1509,7 +1751,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0636,
         "priceUpdateTime": "2025-06-04T11:03:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290000078212, price=15.9, pack=250.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290000078212, price=15.9, pack=250.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -1530,7 +1772,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.119,
         "priceUpdateTime": "2025-12-25T18:10:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7296073728900, price=11.9, pack=100.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7296073728900, price=11.9, pack=100.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -1551,7 +1793,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.03062,
         "priceUpdateTime": "2024-12-31T13:53:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290000238173, price=24.5, pack=800.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290000238173, price=24.5, pack=800.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -1572,7 +1814,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.02487,
         "priceUpdateTime": "2024-05-16T11:53:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290000104881, price=19.9, pack=800.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290000104881, price=19.9, pack=800.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -1593,7 +1835,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0399,
         "priceUpdateTime": "2026-11-03T07:06:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290009805291, price=39.9, pack=1000.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290009805291, price=39.9, pack=1000.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -1614,8 +1856,30 @@
         "packOverride": null,
         "unitPriceNorm": 0.06975,
         "priceUpdateTime": "2025-05-12T12:07:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290014760448, price=27.9, pack=400.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290014760448, price=27.9, pack=400.0 g",
         "matchMethod": "chain-local-pin"
+      }
+    },
+    "feta cheese": {
+      "ingredient_name": "Feta Cheese",
+      "shufersal::357": {
+        "item_code": "7290013771216",
+        "gtin": "07290013771216",
+        "nameHe": "פטאקי 16%שומן 250 גרם",
+        "brand": "מחלבות רמת הגולן",
+        "packPrice": 17.9,
+        "packQty": 250.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity and product name agree",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.0716,
+        "priceUpdateTime": "2025-07-29T09:44:00",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290013771216, price=17.9, pack=250.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "osher-ad"
       }
     },
     "canned chunk light tuna": {
@@ -1635,7 +1899,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.05781,
         "priceUpdateTime": "2023-12-19T12:19:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290005287206, price=25.9, pack=640.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290005287206, price=25.9, pack=640.0 g",
         "grossPackQty": 640.0,
         "grossPackUnit": "g",
         "drained": {
@@ -1647,6 +1911,28 @@
           "evidence": "Pack photo https://img.rami-levy.co.il/product/7290005287206/large.jpg (viewed 4 Nov, same barcode): 'בשמן 160 גר' ליחידה, 112 גר' מסונן', 4 יח''. 4 tins x 112 g drained = 448 g; gross 640 g."
         },
         "matchMethod": "chain-local-pin"
+      }
+    },
+    "sliced sandwich bread": {
+      "ingredient_name": "Sliced Sandwich Bread",
+      "shufersal::357": {
+        "item_code": "7290002079477",
+        "gtin": "07290002079477",
+        "nameHe": "לחם אחיד פרוס 750 גרם",
+        "brand": "מאפיית דוידוביץ ובניו בע",
+        "packPrice": 8.38,
+        "packQty": 750.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity and product name agree",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": "user rule: standard sliced loaf",
+        "packOverride": null,
+        "unitPriceNorm": 0.01117,
+        "priceUpdateTime": "2025-01-01T08:13:00",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290002079477, price=8.38, pack=750.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "rami-levy"
       }
     },
     "bell peppers": {
@@ -1666,7 +1952,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0079,
         "priceUpdateTime": "2026-12-04T11:01:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290000000091, price=7.9, pack=1000.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290000000091, price=7.9, pack=1000.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -1687,8 +1973,52 @@
         "packOverride": null,
         "unitPriceNorm": 0.0069,
         "priceUpdateTime": "2025-01-16T16:00:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290000209012, price=6.9, pack=1000.0 ml",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290000209012, price=6.9, pack=1000.0 ml",
         "matchMethod": "chain-local-pin"
+      }
+    },
+    "basmati or persian rice": {
+      "ingredient_name": "basmati or persian rice",
+      "shufersal::357": {
+        "item_code": "7290003643004",
+        "gtin": "07290003643004",
+        "nameHe": "אורז בסמטי קלאסי1ק סוגת",
+        "brand": "סוגת תעשיות בע\"מ",
+        "packPrice": 15.9,
+        "packQty": 1000.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.0159,
+        "priceUpdateTime": "2024-12-17T12:11:00",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290003643004, price=15.9, pack=1000.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "tiv-taam"
+      }
+    },
+    "brown / basmati rice": {
+      "ingredient_name": "brown / basmati rice",
+      "shufersal::357": {
+        "item_code": "7290003643004",
+        "gtin": "07290003643004",
+        "nameHe": "אורז בסמטי קלאסי1ק סוגת",
+        "brand": "סוגת תעשיות בע\"מ",
+        "packPrice": 15.9,
+        "packQty": 1000.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.0159,
+        "priceUpdateTime": "2024-12-17T12:11:00",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290003643004, price=15.9, pack=1000.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "fresh-market"
       }
     },
     "brown whole-grain rice": {
@@ -1708,7 +2038,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0169,
         "priceUpdateTime": "2024-12-19T07:25:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=8901537076679, price=16.9, pack=1000.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=8901537076679, price=16.9, pack=1000.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -1729,8 +2059,30 @@
         "packOverride": null,
         "unitPriceNorm": 0.1196,
         "priceUpdateTime": "2026-11-10T07:06:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290001258798, price=29.9, pack=250.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290001258798, price=29.9, pack=250.0 g",
         "matchMethod": "chain-local-pin"
+      }
+    },
+    "butter (100g)": {
+      "ingredient_name": "butter (100g)",
+      "shufersal::357": {
+        "item_code": "7290108503746",
+        "gtin": "07290108503746",
+        "nameHe": "חמאה מלוחה 200 גרם ווליו",
+        "brand": "ואליו אל.טי.די",
+        "packPrice": 16.9,
+        "packQty": 200.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity and product name agree",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.0845,
+        "priceUpdateTime": "2025-07-29T09:44:00",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290108503746, price=16.9, pack=200.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "rami-levy"
       }
     },
     "canned beans": {
@@ -1750,7 +2102,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0198,
         "priceUpdateTime": "2025-10-30T18:07:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7296073733461, price=9.9, pack=500.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7296073733461, price=9.9, pack=500.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -1771,7 +2123,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0169,
         "priceUpdateTime": "2024-12-17T12:11:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290002692393, price=16.9, pack=1000.0 ml",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290002692393, price=16.9, pack=1000.0 ml",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -1792,7 +2144,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0238,
         "priceUpdateTime": "2024-12-22T13:08:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=8850161166204, price=11.9, pack=500.0 ml",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=8850161166204, price=11.9, pack=500.0 ml",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -1813,8 +2165,30 @@
         "packOverride": null,
         "unitPriceNorm": 0.02543,
         "priceUpdateTime": "2026-04-21T07:05:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290006653819, price=8.9, pack=350.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290006653819, price=8.9, pack=350.0 g",
         "matchMethod": "chain-local-pin"
+      }
+    },
+    "dijon / yellow mustard": {
+      "ingredient_name": "dijon / yellow mustard",
+      "shufersal::357": {
+        "item_code": "7290003450602",
+        "gtin": "07290003450602",
+        "nameHe": "ממרח חרדל צהוב 255 גרם",
+        "brand": "היינץ",
+        "packPrice": 12.5,
+        "packQty": 255.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity and product name agree",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.04902,
+        "priceUpdateTime": "2024-12-22T13:08:00",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290003450602, price=12.5, pack=255.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "osher-ad"
       }
     },
     "dry green / brown lentils": {
@@ -1834,7 +2208,7 @@
         "packOverride": null,
         "unitPriceNorm": 8.9,
         "priceUpdateTime": "2026-12-07T07:49:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7296073733430, price=8.9, pack=1.0 units",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7296073733430, price=8.9, pack=1.0 units",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -1855,7 +2229,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.04833,
         "priceUpdateTime": "2025-01-01T16:45:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290110322021, price=14.5, pack=300.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290110322021, price=14.5, pack=300.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -1876,7 +2250,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.03475,
         "priceUpdateTime": "2025-07-29T09:44:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290013771384, price=13.9, pack=400.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290013771384, price=13.9, pack=400.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -1897,8 +2271,96 @@
         "packOverride": null,
         "unitPriceNorm": 0.02088,
         "priceUpdateTime": "2025-07-20T11:02:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290000208008, price=11.9, pack=570.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290000208008, price=11.9, pack=570.0 g",
         "matchMethod": "chain-local-pin"
+      }
+    },
+    "natural peanut butter": {
+      "ingredient_name": "natural peanut butter",
+      "shufersal::357": {
+        "item_code": "7290011498955",
+        "gtin": "07290011498955",
+        "nameHe": "חמאת בוטנים300ג שקד תבור",
+        "brand": "שקרצי",
+        "packPrice": 15.9,
+        "packQty": 300.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.053,
+        "priceUpdateTime": "2024-12-24T16:19:00",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290011498955, price=15.9, pack=300.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "fresh-market"
+      }
+    },
+    "pasta pearls (ptitim)": {
+      "ingredient_name": "pasta pearls (ptitim)",
+      "shufersal::357": {
+        "item_code": "7290122781663",
+        "gtin": "07290122781663",
+        "nameHe": "פתיתים ללא גלוטן350 אסם",
+        "brand": "פרינסס איטליה אס.פי.איי",
+        "packPrice": 12.9,
+        "packQty": 350.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.03686,
+        "priceUpdateTime": "2026-03-25T08:05:00",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290122781663, price=12.9, pack=350.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "osher-ad"
+      }
+    },
+    "penne / spaghetti": {
+      "ingredient_name": "penne / spaghetti",
+      "shufersal::357": {
+        "item_code": "8076802085738",
+        "gtin": "08076802085738",
+        "nameHe": "פנה ריגטה מס73 500 גרם",
+        "brand": "ברילה גי.אי.אר פרטלי ס.פ",
+        "packPrice": 7.9,
+        "packQty": 500.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity and product name agree",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.0158,
+        "priceUpdateTime": "2025-07-15T07:50:00",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=8076802085738, price=7.9, pack=500.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "osher-ad"
+      }
+    },
+    "penne or spaghetti": {
+      "ingredient_name": "penne or spaghetti",
+      "shufersal::357": {
+        "item_code": "8076802085738",
+        "gtin": "08076802085738",
+        "nameHe": "פנה ריגטה מס73 500 גרם",
+        "brand": "ברילה גי.אי.אר פרטלי ס.פ",
+        "packPrice": 7.9,
+        "packQty": 500.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity and product name agree",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.0158,
+        "priceUpdateTime": "2025-07-15T07:50:00",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=8076802085738, price=7.9, pack=500.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "osher-ad"
       }
     },
     "pickled mango sauce (amba)": {
@@ -1918,7 +2380,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0318,
         "priceUpdateTime": "2024-12-17T07:24:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290005095801, price=15.9, pack=500.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290005095801, price=15.9, pack=500.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -1939,7 +2401,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.01693,
         "priceUpdateTime": "2024-09-04T08:13:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290018540329, price=14.9, pack=880.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290018540329, price=14.9, pack=880.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -1960,7 +2422,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.04676,
         "priceUpdateTime": "2025-09-11T07:25:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290005113222, price=15.9, pack=340.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290005113222, price=15.9, pack=340.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -1981,7 +2443,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.02211,
         "priceUpdateTime": "2025-09-11T18:07:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290002703679, price=19.9, pack=900.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290002703679, price=19.9, pack=900.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -2002,7 +2464,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.03475,
         "priceUpdateTime": "2024-08-06T07:16:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290119042302, price=13.9, pack=400.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290119042302, price=13.9, pack=400.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -2023,7 +2485,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.106,
         "priceUpdateTime": "2025-04-21T16:27:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290012911804, price=15.9, pack=150.0 ml",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290012911804, price=15.9, pack=150.0 ml",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -2044,7 +2506,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.035,
         "priceUpdateTime": "2026-05-13T07:22:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290018989333, price=3.5, pack=100.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290018989333, price=3.5, pack=100.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -2065,7 +2527,7 @@
         "packOverride": null,
         "unitPriceNorm": 6.9,
         "priceUpdateTime": "2025-05-07T07:19:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7296073600862, price=6.9, pack=1.0 units",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7296073600862, price=6.9, pack=1.0 units",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -2086,7 +2548,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.02237,
         "priceUpdateTime": "2025-01-29T09:50:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7296073692621, price=17.9, pack=800.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7296073692621, price=17.9, pack=800.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -2107,7 +2569,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.02862,
         "priceUpdateTime": "2024-12-31T13:53:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7290000104683, price=22.9, pack=800.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7290000104683, price=22.9, pack=800.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -2128,7 +2590,7 @@
         "packOverride": null,
         "unitPriceNorm": 0.0099,
         "priceUpdateTime": "2026-12-07T07:49:00",
-        "metadataSource": "PriceFull7290027600007-001-357-20261215-034000.gz (published 2026-12-15T03:40:00+02:00, store 357): ItemCode=7296073733300, price=9.9, pack=1000.0 g",
+        "metadataSource": "PriceFull7290027600007-001-357-20261216-034000.gz (published 2026-12-16T03:40:00+02:00, store 357): ItemCode=7296073733300, price=9.9, pack=1000.0 g",
         "matchMethod": "chain-local-pin"
       }
     }
@@ -2141,172 +2603,130 @@
     }
   },
   "warnings": [
-    "shufersal::357 | Beef Stew Chuck Cubes: pinned code 7290000916118 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | Burger Buns: pinned code 7290000574462 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | Canned Black Beans: pinned code 7290015009461 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | Canned Red Kidney Beans: pinned code 7290015009478 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | Chickpea Falafel Mix: pinned code 7290015809214 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | Classic Spaghetti Pasta: pinned code 8008912010034 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | Cooked Vacuum-Packed Beets: pinned code 7290003996575 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | Cream Cheese Spread: pinned code 7290019635369 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | Crisp Romaine Lettuce: pinned code 7290000000978 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | Dry Brown Lentils: pinned code 7290018989937 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | Dry Green Lentils: pinned code 7290001041208 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | Egg Stir-Fry Noodles: pinned code 4260147890513 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | Fettuccine Pasta: pinned code 8004690050507 not in PriceFull7290027600007-001-357-20261215-034000.gz",
+    "shufersal::357 | Beef Stew Chuck Cubes: pinned code 7290000916118 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+    "shufersal::357 | Burger Buns: pinned code 7290000574462 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+    "shufersal::357 | Canned Black Beans: pinned code 7290015009461 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+    "shufersal::357 | Chickpea Falafel Mix: pinned code 7290015809214 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+    "shufersal::357 | Cooked Vacuum-Packed Beets: pinned code 7290003996575 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+    "shufersal::357 | Cream Cheese Spread: pinned code 7290019635369 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+    "shufersal::357 | Crisp Romaine Lettuce: pinned code 7290000000978 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+    "shufersal::357 | Dry Brown Lentils: pinned code 7290018989937 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+    "shufersal::357 | Egg Stir-Fry Noodles: pinned code 4260147890513 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+    "shufersal::357 | Fettuccine Pasta: pinned code 8004690050507 not in PriceFull7290027600007-001-357-20261216-034000.gz",
     "shufersal::357 | Firm Tofu: name changed for code 7290003726615 (pinned 'טופו ויילר 300 גרם', feed 'טופו קשה טבעי300 ויילר') - re-review",
-    "shufersal::357 | Flour Tortilla Wraps: pinned code 7290117901205 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | Fluffy Jasmine Rice: pinned code 7290013200198 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | Fragrant Basmati Rice: pinned code 7290113196414 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | Fresh Baby Spinach: pinned code 7290003996742 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | Fresh Celery: pinned code 7290016334623 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | Fresh Chicken Livers: pinned code 7290002069577 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | Fresh Dill: pinned code 7290016334593 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | Fresh Green Asparagus: pinned code 7290016334975 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | Fresh Mango: pinned code 7290000966434 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | Fresh Parsley: pinned code 7290016334579 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | Fresh Salmon Fillet: pinned code 7290002345404 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | Grated Parmesan Cheese: pinned code 7290019635000 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | Ground Cinnamon: pinned code 7290000134307 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | Ground Cumin: pinned code 7290010003754 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | Labneh Yogurt Cheese: pinned code 7290003075652 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | Lean Ground Turkey: pinned code 7290003751242 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | Natural Almond Butter: pinned code 8010024006010 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | Paprika: pinned code 7296073216247 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | Pickled Cucumbers in Brine: pinned code 7290117905302 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | Potato Gnocchi: pinned code 7290013861740 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | Rice Vermicelli Noodles: pinned code 7296073274667 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | Rolled Oats (Oatmeal): pinned code 7290014095960 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | Smoked Turkey Breast Slices: pinned code 7290000318950 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | Soft White Cheese 5%: pinned code 7290000047621 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | Sushi Short Grain Rice: pinned code 7290011996062 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | Sweet Corn Kernels: pinned code 7290016087796 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | Tilapia Fillets: pinned code 7290008255523 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | Toasted Pasta Pearls (Ptitim): pinned code 7290000060408 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | White Rice: pinned code 7290013200389 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | Whole Fresh Chicken: pinned code 7290009802191 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | Za'atar Herb Blend: pinned code 7290015324076 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | Artisan Sourdough Loaf: pinned code 7290001598405 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | Caraway Rye Bread: pinned code 7290000574370 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | Basil Pesto Spread: pinned code 7296073451914 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | Red Lentil Protein Pasta: pinned code 8032804430471 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | Leek or Yellow Onion: pinned code 7290016334166 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | Chicken Drumsticks: pinned code 7290008455848 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | Chicken Thighs & Drumsticks: pinned code 7290008455824 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | Boneless Chicken Thighs (Pargiyot): pinned code 7290002804666 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | Fresh Ground Beef: pinned code 7290000997704 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | Fresh Denis (Sea Bream) Fillets: pinned code 7290000918983 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | Sea Bass Fillets: pinned code 7290009393385 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | Cod / White Fish Fillets: pinned code 7290008255523 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | Mozzarella Cheese: pinned code 7290009952988 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | Feta Cheese: pinned code 7290004229740 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | Farm Fresh Eggs: pinned code 7290001201572 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | Sliced Sandwich Bread: pinned code 7290000574035 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | basmati or persian rice: pinned code 7290013200297 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | brown / basmati rice: pinned code 7290013200297 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | butter (100g): pinned code 7290000369709 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | canned tuna in oil: pinned code 8009470013017 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | canned tuna in oil/water: pinned code 8009470013017 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | chicken pargiyot: pinned code 7290002804666 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | cucumbers in brine (pickles): pinned code 7290117268643 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | denis / tilapia fillets: pinned code 7290008255127 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | dijon / yellow mustard: pinned code 7290105439598 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | farm eggs: pinned code 7290001201619 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | farm eggs (12 pk): pinned code 7290001201619 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | ground beef: pinned code 7290000971230 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | ground coriander: pinned code 7290015324564 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | natural peanut butter: pinned code 7290019297536 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | pasta pearls (ptitim): pinned code 7290000060408 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | penne / spaghetti: pinned code 8008912010034 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | penne or spaghetti: pinned code 8008912010034 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | sweet corn kernel can: pinned code 7290010153534 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-    "shufersal::357 | white / brown sugar: pinned code 9012501004730 not in PriceFull7290027600007-001-357-20261215-034000.gz",
+    "shufersal::357 | Flour Tortilla Wraps: pinned code 7290117901205 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+    "shufersal::357 | Fragrant Basmati Rice: pinned code 7290113196414 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+    "shufersal::357 | Fresh Baby Spinach: pinned code 7290003996742 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+    "shufersal::357 | Fresh Celery: pinned code 7290016334623 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+    "shufersal::357 | Fresh Chicken Livers: pinned code 7290002069577 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+    "shufersal::357 | Fresh Dill: pinned code 7290016334593 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+    "shufersal::357 | Fresh Green Asparagus: pinned code 7290016334975 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+    "shufersal::357 | Fresh Mango: pinned code 7290000966434 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+    "shufersal::357 | Fresh Parsley: pinned code 7290016334579 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+    "shufersal::357 | Fresh Salmon Fillet: pinned code 7290002345404 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+    "shufersal::357 | Grated Parmesan Cheese: pinned code 7290019635000 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+    "shufersal::357 | Ground Cinnamon: pinned code 7290000134307 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+    "shufersal::357 | Lean Ground Turkey: pinned code 7290003751242 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+    "shufersal::357 | Natural Almond Butter: pinned code 8010024006010 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+    "shufersal::357 | Potato Gnocchi: pinned code 7290013861740 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+    "shufersal::357 | Rice Vermicelli Noodles: pinned code 7296073274667 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+    "shufersal::357 | Rolled Oats (Oatmeal): pinned code 7290014095960 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+    "shufersal::357 | Smoked Turkey Breast Slices: pinned code 7290000318950 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+    "shufersal::357 | Sweet Corn Kernels: pinned code 7290016087796 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+    "shufersal::357 | Tilapia Fillets: pinned code 7290008255523 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+    "shufersal::357 | Toasted Pasta Pearls (Ptitim): pinned code 7290000060408 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+    "shufersal::357 | White Rice: pinned code 7290013200389 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+    "shufersal::357 | Whole Fresh Chicken: pinned code 7290009802191 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+    "shufersal::357 | Za'atar Herb Blend: pinned code 7290015324076 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+    "shufersal::357 | Artisan Sourdough Loaf: pinned code 7290001598405 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+    "shufersal::357 | Basil Pesto Spread: pinned code 7296073451914 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+    "shufersal::357 | Red Lentil Protein Pasta: pinned code 8032804430471 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+    "shufersal::357 | Leek or Yellow Onion: pinned code 7290016334166 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+    "shufersal::357 | Chicken Drumsticks: pinned code 7290008455848 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+    "shufersal::357 | Chicken Thighs & Drumsticks: pinned code 7290008455824 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+    "shufersal::357 | Boneless Chicken Thighs (Pargiyot): pinned code 7290002804666 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+    "shufersal::357 | Fresh Ground Beef: pinned code 7290000997704 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+    "shufersal::357 | Fresh Denis (Sea Bream) Fillets: pinned code 7290000918983 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+    "shufersal::357 | Sea Bass Fillets: pinned code 7290009393385 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+    "shufersal::357 | Cod / White Fish Fillets: pinned code 7290008255523 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+    "shufersal::357 | Mozzarella Cheese: pinned code 7290009952988 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+    "shufersal::357 | Farm Fresh Eggs: pinned code 7290001201572 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+    "shufersal::357 | canned tuna in oil: pinned code 8009470013017 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+    "shufersal::357 | canned tuna in oil/water: pinned code 8009470013017 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+    "shufersal::357 | chicken pargiyot: pinned code 7290002804666 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+    "shufersal::357 | cucumbers in brine (pickles): pinned code 7290117268643 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+    "shufersal::357 | denis / tilapia fillets: pinned code 7290008255127 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+    "shufersal::357 | farm eggs: pinned code 7290001201619 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+    "shufersal::357 | farm eggs (12 pk): pinned code 7290001201619 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+    "shufersal::357 | ground beef: pinned code 7290000971230 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+    "shufersal::357 | ground coriander: pinned code 7290015324564 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+    "shufersal::357 | sweet corn kernel can: pinned code 7290010153534 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+    "shufersal::357 | white / brown sugar: pinned code 9012501004730 not in PriceFull7290027600007-001-357-20261216-034000.gz",
     "shufersal::357 | Canned Chickpeas: no source-verified drained weight for code 7290016087901"
   ],
   "sync_status": {
     "shufersal::357": {
       "status": "ok",
       "warnings": [
-        "shufersal::357 | Beef Stew Chuck Cubes: pinned code 7290000916118 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | Burger Buns: pinned code 7290000574462 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | Canned Black Beans: pinned code 7290015009461 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | Canned Red Kidney Beans: pinned code 7290015009478 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | Chickpea Falafel Mix: pinned code 7290015809214 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | Classic Spaghetti Pasta: pinned code 8008912010034 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | Cooked Vacuum-Packed Beets: pinned code 7290003996575 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | Cream Cheese Spread: pinned code 7290019635369 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | Crisp Romaine Lettuce: pinned code 7290000000978 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | Dry Brown Lentils: pinned code 7290018989937 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | Dry Green Lentils: pinned code 7290001041208 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | Egg Stir-Fry Noodles: pinned code 4260147890513 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | Fettuccine Pasta: pinned code 8004690050507 not in PriceFull7290027600007-001-357-20261215-034000.gz",
+        "shufersal::357 | Beef Stew Chuck Cubes: pinned code 7290000916118 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+        "shufersal::357 | Burger Buns: pinned code 7290000574462 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+        "shufersal::357 | Canned Black Beans: pinned code 7290015009461 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+        "shufersal::357 | Chickpea Falafel Mix: pinned code 7290015809214 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+        "shufersal::357 | Cooked Vacuum-Packed Beets: pinned code 7290003996575 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+        "shufersal::357 | Cream Cheese Spread: pinned code 7290019635369 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+        "shufersal::357 | Crisp Romaine Lettuce: pinned code 7290000000978 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+        "shufersal::357 | Dry Brown Lentils: pinned code 7290018989937 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+        "shufersal::357 | Egg Stir-Fry Noodles: pinned code 4260147890513 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+        "shufersal::357 | Fettuccine Pasta: pinned code 8004690050507 not in PriceFull7290027600007-001-357-20261216-034000.gz",
         "shufersal::357 | Firm Tofu: name changed for code 7290003726615 (pinned 'טופו ויילר 300 גרם', feed 'טופו קשה טבעי300 ויילר') - re-review",
-        "shufersal::357 | Flour Tortilla Wraps: pinned code 7290117901205 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | Fluffy Jasmine Rice: pinned code 7290013200198 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | Fragrant Basmati Rice: pinned code 7290113196414 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | Fresh Baby Spinach: pinned code 7290003996742 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | Fresh Celery: pinned code 7290016334623 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | Fresh Chicken Livers: pinned code 7290002069577 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | Fresh Dill: pinned code 7290016334593 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | Fresh Green Asparagus: pinned code 7290016334975 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | Fresh Mango: pinned code 7290000966434 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | Fresh Parsley: pinned code 7290016334579 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | Fresh Salmon Fillet: pinned code 7290002345404 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | Grated Parmesan Cheese: pinned code 7290019635000 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | Ground Cinnamon: pinned code 7290000134307 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | Ground Cumin: pinned code 7290010003754 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | Labneh Yogurt Cheese: pinned code 7290003075652 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | Lean Ground Turkey: pinned code 7290003751242 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | Natural Almond Butter: pinned code 8010024006010 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | Paprika: pinned code 7296073216247 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | Pickled Cucumbers in Brine: pinned code 7290117905302 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | Potato Gnocchi: pinned code 7290013861740 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | Rice Vermicelli Noodles: pinned code 7296073274667 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | Rolled Oats (Oatmeal): pinned code 7290014095960 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | Smoked Turkey Breast Slices: pinned code 7290000318950 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | Soft White Cheese 5%: pinned code 7290000047621 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | Sushi Short Grain Rice: pinned code 7290011996062 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | Sweet Corn Kernels: pinned code 7290016087796 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | Tilapia Fillets: pinned code 7290008255523 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | Toasted Pasta Pearls (Ptitim): pinned code 7290000060408 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | White Rice: pinned code 7290013200389 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | Whole Fresh Chicken: pinned code 7290009802191 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | Za'atar Herb Blend: pinned code 7290015324076 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | Artisan Sourdough Loaf: pinned code 7290001598405 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | Caraway Rye Bread: pinned code 7290000574370 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | Basil Pesto Spread: pinned code 7296073451914 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | Red Lentil Protein Pasta: pinned code 8032804430471 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | Leek or Yellow Onion: pinned code 7290016334166 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | Chicken Drumsticks: pinned code 7290008455848 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | Chicken Thighs & Drumsticks: pinned code 7290008455824 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | Boneless Chicken Thighs (Pargiyot): pinned code 7290002804666 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | Fresh Ground Beef: pinned code 7290000997704 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | Fresh Denis (Sea Bream) Fillets: pinned code 7290000918983 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | Sea Bass Fillets: pinned code 7290009393385 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | Cod / White Fish Fillets: pinned code 7290008255523 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | Mozzarella Cheese: pinned code 7290009952988 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | Feta Cheese: pinned code 7290004229740 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | Farm Fresh Eggs: pinned code 7290001201572 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | Sliced Sandwich Bread: pinned code 7290000574035 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | basmati or persian rice: pinned code 7290013200297 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | brown / basmati rice: pinned code 7290013200297 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | butter (100g): pinned code 7290000369709 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | canned tuna in oil: pinned code 8009470013017 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | canned tuna in oil/water: pinned code 8009470013017 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | chicken pargiyot: pinned code 7290002804666 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | cucumbers in brine (pickles): pinned code 7290117268643 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | denis / tilapia fillets: pinned code 7290008255127 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | dijon / yellow mustard: pinned code 7290105439598 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | farm eggs: pinned code 7290001201619 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | farm eggs (12 pk): pinned code 7290001201619 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | ground beef: pinned code 7290000971230 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | ground coriander: pinned code 7290015324564 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | natural peanut butter: pinned code 7290019297536 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | pasta pearls (ptitim): pinned code 7290000060408 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | penne / spaghetti: pinned code 8008912010034 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | penne or spaghetti: pinned code 8008912010034 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | sweet corn kernel can: pinned code 7290010153534 not in PriceFull7290027600007-001-357-20261215-034000.gz",
-        "shufersal::357 | white / brown sugar: pinned code 9012501004730 not in PriceFull7290027600007-001-357-20261215-034000.gz",
+        "shufersal::357 | Flour Tortilla Wraps: pinned code 7290117901205 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+        "shufersal::357 | Fragrant Basmati Rice: pinned code 7290113196414 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+        "shufersal::357 | Fresh Baby Spinach: pinned code 7290003996742 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+        "shufersal::357 | Fresh Celery: pinned code 7290016334623 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+        "shufersal::357 | Fresh Chicken Livers: pinned code 7290002069577 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+        "shufersal::357 | Fresh Dill: pinned code 7290016334593 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+        "shufersal::357 | Fresh Green Asparagus: pinned code 7290016334975 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+        "shufersal::357 | Fresh Mango: pinned code 7290000966434 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+        "shufersal::357 | Fresh Parsley: pinned code 7290016334579 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+        "shufersal::357 | Fresh Salmon Fillet: pinned code 7290002345404 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+        "shufersal::357 | Grated Parmesan Cheese: pinned code 7290019635000 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+        "shufersal::357 | Ground Cinnamon: pinned code 7290000134307 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+        "shufersal::357 | Lean Ground Turkey: pinned code 7290003751242 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+        "shufersal::357 | Natural Almond Butter: pinned code 8010024006010 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+        "shufersal::357 | Potato Gnocchi: pinned code 7290013861740 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+        "shufersal::357 | Rice Vermicelli Noodles: pinned code 7296073274667 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+        "shufersal::357 | Rolled Oats (Oatmeal): pinned code 7290014095960 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+        "shufersal::357 | Smoked Turkey Breast Slices: pinned code 7290000318950 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+        "shufersal::357 | Sweet Corn Kernels: pinned code 7290016087796 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+        "shufersal::357 | Tilapia Fillets: pinned code 7290008255523 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+        "shufersal::357 | Toasted Pasta Pearls (Ptitim): pinned code 7290000060408 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+        "shufersal::357 | White Rice: pinned code 7290013200389 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+        "shufersal::357 | Whole Fresh Chicken: pinned code 7290009802191 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+        "shufersal::357 | Za'atar Herb Blend: pinned code 7290015324076 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+        "shufersal::357 | Artisan Sourdough Loaf: pinned code 7290001598405 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+        "shufersal::357 | Basil Pesto Spread: pinned code 7296073451914 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+        "shufersal::357 | Red Lentil Protein Pasta: pinned code 8032804430471 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+        "shufersal::357 | Leek or Yellow Onion: pinned code 7290016334166 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+        "shufersal::357 | Chicken Drumsticks: pinned code 7290008455848 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+        "shufersal::357 | Chicken Thighs & Drumsticks: pinned code 7290008455824 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+        "shufersal::357 | Boneless Chicken Thighs (Pargiyot): pinned code 7290002804666 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+        "shufersal::357 | Fresh Ground Beef: pinned code 7290000997704 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+        "shufersal::357 | Fresh Denis (Sea Bream) Fillets: pinned code 7290000918983 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+        "shufersal::357 | Sea Bass Fillets: pinned code 7290009393385 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+        "shufersal::357 | Cod / White Fish Fillets: pinned code 7290008255523 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+        "shufersal::357 | Mozzarella Cheese: pinned code 7290009952988 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+        "shufersal::357 | Farm Fresh Eggs: pinned code 7290001201572 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+        "shufersal::357 | canned tuna in oil: pinned code 8009470013017 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+        "shufersal::357 | canned tuna in oil/water: pinned code 8009470013017 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+        "shufersal::357 | chicken pargiyot: pinned code 7290002804666 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+        "shufersal::357 | cucumbers in brine (pickles): pinned code 7290117268643 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+        "shufersal::357 | denis / tilapia fillets: pinned code 7290008255127 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+        "shufersal::357 | farm eggs: pinned code 7290001201619 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+        "shufersal::357 | farm eggs (12 pk): pinned code 7290001201619 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+        "shufersal::357 | ground beef: pinned code 7290000971230 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+        "shufersal::357 | ground coriander: pinned code 7290015324564 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+        "shufersal::357 | sweet corn kernel can: pinned code 7290010153534 not in PriceFull7290027600007-001-357-20261216-034000.gz",
+        "shufersal::357 | white / brown sugar: pinned code 9012501004730 not in PriceFull7290027600007-001-357-20261216-034000.gz",
         "shufersal::357 | Canned Chickpeas: no source-verified drained weight for code 7290016087901"
       ]
     }

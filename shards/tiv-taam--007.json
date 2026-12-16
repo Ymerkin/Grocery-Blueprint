@@ -9,10 +9,10 @@
         "source_url": "https://url.publishedprices.co.il/file/d/PriceFull7290873255550-000-007-20261216-004004.gz",
         "published_at": "2026-12-16T00:40:04+02:00",
         "published_at_assumed_tz": "Asia/Jerusalem",
-        "retrieved_at": "2026-12-16T00:00:53.667765+00:00",
+        "retrieved_at": "2026-12-16T15:03:08.200858+00:00",
         "sha256": "f914378454fe3cf6285e604c6a495a259f112a0196a6004a8d2e9a3847496c7c",
         "item_count": 18765,
-        "priced_count": 96,
+        "priced_count": 99,
         "chain": "tiv-taam",
         "kind": "physical",
         "address": "התחיה 1",
@@ -1531,6 +1531,28 @@
         "matchMethod": "chain-local-pin"
       }
     },
+    "bulgarian / feta cheese": {
+      "ingredient_name": "bulgarian / feta cheese",
+      "tiv-taam::007": {
+        "item_code": "7290102397334",
+        "gtin": "07290102397334",
+        "nameHe": "בולגרית 5% 250 גר",
+        "brand": "לא ידוע",
+        "packPrice": 33.9,
+        "packQty": 250.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity and product name agree",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.1356,
+        "priceUpdateTime": "2026-07-08T12:31:00",
+        "metadataSource": "PriceFull7290873255550-000-007-20261216-004004.gz (published 2026-12-16T00:40:04+02:00, store 007): ItemCode=7290102397334, price=33.9, pack=250.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "rami-levy"
+      }
+    },
     "butter (100g)": {
       "ingredient_name": "butter (100g)",
       "tiv-taam::007": {
@@ -1718,6 +1740,28 @@
         "priceUpdateTime": "2025-09-08T14:51:00",
         "metadataSource": "PriceFull7290873255550-000-007-20261216-004004.gz (published 2026-12-16T00:40:04+02:00, store 007): ItemCode=7290000652542, price=34.9, pack=1000.0 g",
         "matchMethod": "chain-local-pin"
+      }
+    },
+    "dijon / yellow mustard": {
+      "ingredient_name": "dijon / yellow mustard",
+      "tiv-taam::007": {
+        "item_code": "7290011587826",
+        "gtin": "07290011587826",
+        "nameHe": "חרדל דיזון 370 גרם",
+        "brand": "לא ידוע",
+        "packPrice": 14.9,
+        "packQty": 370.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity and product name agree",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.04027,
+        "priceUpdateTime": "2024-02-02T08:58:00",
+        "metadataSource": "PriceFull7290873255550-000-007-20261216-004004.gz (published 2026-12-16T00:40:04+02:00, store 007): ItemCode=7290011587826, price=14.9, pack=370.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "fresh-market"
       }
     },
     "dry green / brown lentils": {
@@ -2098,6 +2142,28 @@
         "matchMethod": "chain-local-pin"
       }
     },
+    "za'atar with sesame": {
+      "ingredient_name": "za'atar with sesame",
+      "tiv-taam::007": {
+        "item_code": "7290002277248",
+        "gtin": "07290002277248",
+        "nameHe": "גבינה מון בלאן זעתר 120 גר",
+        "brand": "לא ידוע",
+        "packPrice": 15.9,
+        "packQty": 120.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity and product name agree",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.1325,
+        "priceUpdateTime": "2026-01-26T07:21:00",
+        "metadataSource": "PriceFull7290873255550-000-007-20261216-004004.gz (published 2026-12-16T00:40:04+02:00, store 007): ItemCode=7290002277248, price=15.9, pack=120.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "rami-levy"
+      }
+    },
     "frozen broccoli": {
       "ingredient_name": "frozen broccoli",
       "tiv-taam::007": {
@@ -2149,24 +2215,18 @@
     }
   },
   "warnings": [
-    "tiv-taam::007 | bulgarian / feta cheese: pinned code 7290011499105 not in PriceFull7290873255550-000-007-20261216-004004.gz",
     "tiv-taam::007 | chicken pargiyot: pinned code 7290003570164 not in PriceFull7290873255550-000-007-20261216-004004.gz",
-    "tiv-taam::007 | dijon / yellow mustard: pinned code 7290015695824 not in PriceFull7290873255550-000-007-20261216-004004.gz",
     "tiv-taam::007 | pickled mango sauce (amba): pinned code 7290005095801 not in PriceFull7290873255550-000-007-20261216-004004.gz",
     "tiv-taam::007 | pitted syrian / manzanilla olives: pinned code 5201043001206 not in PriceFull7290873255550-000-007-20261216-004004.gz",
-    "tiv-taam::007 | za'atar with sesame: pinned code 7290015130981 not in PriceFull7290873255550-000-007-20261216-004004.gz",
     "tiv-taam::007 | pearl barley: code 7290100700020 has no derivable pack size or valid price"
   ],
   "sync_status": {
     "tiv-taam::007": {
       "status": "ok",
       "warnings": [
-        "tiv-taam::007 | bulgarian / feta cheese: pinned code 7290011499105 not in PriceFull7290873255550-000-007-20261216-004004.gz",
         "tiv-taam::007 | chicken pargiyot: pinned code 7290003570164 not in PriceFull7290873255550-000-007-20261216-004004.gz",
-        "tiv-taam::007 | dijon / yellow mustard: pinned code 7290015695824 not in PriceFull7290873255550-000-007-20261216-004004.gz",
         "tiv-taam::007 | pickled mango sauce (amba): pinned code 7290005095801 not in PriceFull7290873255550-000-007-20261216-004004.gz",
         "tiv-taam::007 | pitted syrian / manzanilla olives: pinned code 5201043001206 not in PriceFull7290873255550-000-007-20261216-004004.gz",
-        "tiv-taam::007 | za'atar with sesame: pinned code 7290015130981 not in PriceFull7290873255550-000-007-20261216-004004.gz",
         "tiv-taam::007 | pearl barley: code 7290100700020 has no derivable pack size or valid price"
       ]
     }

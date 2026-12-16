@@ -9,10 +9,10 @@
         "source_url": "https://url.publishedprices.co.il/file/d/PriceFull7290876100000-001-032-20261216-001002.gz",
         "published_at": "2026-12-16T00:10:02+02:00",
         "published_at_assumed_tz": "Asia/Jerusalem",
-        "retrieved_at": "2026-12-16T00:00:49.764580+00:00",
+        "retrieved_at": "2026-12-16T15:03:40.607695+00:00",
         "sha256": "33e18ee0dc142dbe4fedcd61d94cd8aaebf5a2ce245b5b26b71d349b2157bc42",
         "item_count": 8952,
-        "priced_count": 100,
+        "priced_count": 103,
         "chain": "fresh-market",
         "kind": "physical",
         "address": "אינשטיין 64 רמת אביב",
@@ -1907,6 +1907,28 @@
         "matchMethod": "chain-local-pin"
       }
     },
+    "canned beans": {
+      "ingredient_name": "canned beans",
+      "fresh-market::032": {
+        "item_code": "7290112357106",
+        "gtin": "07290112357106",
+        "nameHe": "שעועית אדומה 380גרם",
+        "brand": "לא ידוע",
+        "packPrice": 10.9,
+        "packQty": 380.0,
+        "packUnit": "g",
+        "packBasis": "product name",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.02868,
+        "priceUpdateTime": "2026-02-24T11:09:31",
+        "metadataSource": "PriceFull7290876100000-001-032-20261216-001002.gz (published 2026-12-16T00:10:02+02:00, store 032): ItemCode=7290112357106, price=10.9, pack=380.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "osher-ad"
+      }
+    },
     "canola / sunflower oil": {
       "ingredient_name": "canola / sunflower oil",
       "fresh-market::032": {
@@ -2117,6 +2139,28 @@
         "matchMethod": "chain-local-pin"
       }
     },
+    "pickled mango sauce (amba)": {
+      "ingredient_name": "pickled mango sauce (amba)",
+      "fresh-market::032": {
+        "item_code": "7290005095801",
+        "gtin": "07290005095801",
+        "nameHe": "עמבה תמר 500 ג'",
+        "brand": "לא ידוע",
+        "packPrice": 17.9,
+        "packQty": 500.0,
+        "packUnit": "g",
+        "packBasis": "pack adopted from GTIN-identical shufersal item 7290005095801 (local feed pack underivable)",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.0358,
+        "priceUpdateTime": "2026-04-01T09:36:09",
+        "metadataSource": "PriceFull7290876100000-001-032-20261216-001002.gz (published 2026-12-16T00:10:02+02:00, store 032): ItemCode=7290005095801, price=17.9, pack=500.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "shufersal"
+      }
+    },
     "pure date silan": {
       "ingredient_name": "pure date silan",
       "fresh-market::032": {
@@ -2242,6 +2286,28 @@
         "metadataSource": "PriceFull7290876100000-001-032-20261216-001002.gz (published 2026-12-16T00:10:02+02:00, store 032): ItemCode=7290015324076, price=10.5, pack=80.0 g",
         "matchMethod": "chain-local-pin"
       }
+    },
+    "frozen broccoli": {
+      "ingredient_name": "frozen broccoli",
+      "fresh-market::032": {
+        "item_code": "7290018989555",
+        "gtin": "07290018989555",
+        "nameHe": "פרחי ברוקולי קפואים",
+        "brand": "לא ידוע",
+        "packPrice": 23.9,
+        "packQty": 700.0,
+        "packUnit": "g",
+        "packBasis": "pack adopted from GTIN-identical tiv-taam item 7290018989555 (local feed pack underivable)",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.03414,
+        "priceUpdateTime": "2026-02-17T10:54:34",
+        "metadataSource": "PriceFull7290876100000-001-032-20261216-001002.gz (published 2026-12-16T00:10:02+02:00, store 032): ItemCode=7290018989555, price=23.9, pack=700.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "tiv-taam"
+      }
     }
   },
   "promotions": {
@@ -2256,7 +2322,6 @@
     "fresh-market::032 | buckwheat soba noodles: code 7290020035486 has no derivable pack size or valid price",
     "fresh-market::032 | bulgarian / feta cheese: code 7290116934297 has no derivable pack size or valid price",
     "fresh-market::032 | butter (100g): pinned code 616932184314 not in PriceFull7290876100000-001-032-20261216-001002.gz",
-    "fresh-market::032 | canned beans: pinned code 7290011254018 not in PriceFull7290876100000-001-032-20261216-001002.gz",
     "fresh-market::032 | canned tuna in oil: code 7290002551003 has no derivable pack size or valid price",
     "fresh-market::032 | canned tuna in oil/water: code 7290002551003 has no derivable pack size or valid price",
     "fresh-market::032 | chicken pargiyot: code 7290003570164 has no derivable pack size or valid price",
@@ -2268,11 +2333,9 @@
     "fresh-market::032 | ground beef: pinned code 7290010922406 not in PriceFull7290876100000-001-032-20261216-001002.gz",
     "fresh-market::032 | ground coriander: code 7290015324564 has no derivable pack size or valid price",
     "fresh-market::032 | pasta pearls (ptitim): code 7290000060408 has no derivable pack size or valid price",
-    "fresh-market::032 | pickled mango sauce (amba): pinned code 7290003411276 not in PriceFull7290876100000-001-032-20261216-001002.gz",
     "fresh-market::032 | pita bread: pinned code 7290018527207 not in PriceFull7290876100000-001-032-20261216-001002.gz",
     "fresh-market::032 | pitted syrian / manzanilla olives: pinned code 7290005113222 not in PriceFull7290876100000-001-032-20261216-001002.gz",
     "fresh-market::032 | tomato paste (28-30%): code 7290117266144 has no derivable pack size or valid price",
-    "fresh-market::032 | frozen broccoli: pinned code 7290117268346 not in PriceFull7290876100000-001-032-20261216-001002.gz",
     "fresh-market::032 | frozen green beans: code 7290000104683 has no derivable pack size or valid price",
     "fresh-market::032 | pearl barley: code 7290100700020 has no derivable pack size or valid price"
   ],
@@ -2284,7 +2347,6 @@
         "fresh-market::032 | buckwheat soba noodles: code 7290020035486 has no derivable pack size or valid price",
         "fresh-market::032 | bulgarian / feta cheese: code 7290116934297 has no derivable pack size or valid price",
         "fresh-market::032 | butter (100g): pinned code 616932184314 not in PriceFull7290876100000-001-032-20261216-001002.gz",
-        "fresh-market::032 | canned beans: pinned code 7290011254018 not in PriceFull7290876100000-001-032-20261216-001002.gz",
         "fresh-market::032 | canned tuna in oil: code 7290002551003 has no derivable pack size or valid price",
         "fresh-market::032 | canned tuna in oil/water: code 7290002551003 has no derivable pack size or valid price",
         "fresh-market::032 | chicken pargiyot: code 7290003570164 has no derivable pack size or valid price",
@@ -2296,11 +2358,9 @@
         "fresh-market::032 | ground beef: pinned code 7290010922406 not in PriceFull7290876100000-001-032-20261216-001002.gz",
         "fresh-market::032 | ground coriander: code 7290015324564 has no derivable pack size or valid price",
         "fresh-market::032 | pasta pearls (ptitim): code 7290000060408 has no derivable pack size or valid price",
-        "fresh-market::032 | pickled mango sauce (amba): pinned code 7290003411276 not in PriceFull7290876100000-001-032-20261216-001002.gz",
         "fresh-market::032 | pita bread: pinned code 7290018527207 not in PriceFull7290876100000-001-032-20261216-001002.gz",
         "fresh-market::032 | pitted syrian / manzanilla olives: pinned code 7290005113222 not in PriceFull7290876100000-001-032-20261216-001002.gz",
         "fresh-market::032 | tomato paste (28-30%): code 7290117266144 has no derivable pack size or valid price",
-        "fresh-market::032 | frozen broccoli: pinned code 7290117268346 not in PriceFull7290876100000-001-032-20261216-001002.gz",
         "fresh-market::032 | frozen green beans: code 7290000104683 has no derivable pack size or valid price",
         "fresh-market::032 | pearl barley: code 7290100700020 has no derivable pack size or valid price"
       ]

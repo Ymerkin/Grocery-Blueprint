@@ -9,10 +9,10 @@
         "source_url": "https://url.publishedprices.co.il/file/d/PriceFull7290876100000-001-010-20261216-001001.gz",
         "published_at": "2026-12-16T00:10:01+02:00",
         "published_at_assumed_tz": "Asia/Jerusalem",
-        "retrieved_at": "2026-12-15T23:59:59.348359+00:00",
+        "retrieved_at": "2026-12-16T15:03:18.218878+00:00",
         "sha256": "a7227a600ffb5732185b7a1e9109b6f8116e06633e46cbf20465bd241f553b58",
         "item_count": 10517,
-        "priced_count": 118,
+        "priced_count": 119,
         "chain": "fresh-market",
         "kind": "physical",
         "address": "דרך צהל 22 אזור תעשיה",
@@ -407,23 +407,23 @@
     "crushed canned tomatoes": {
       "ingredient_name": "Crushed Canned Tomatoes",
       "fresh-market::010": {
-        "item_code": "7290000208022",
-        "gtin": "07290000208022",
-        "nameHe": "עגבניות מרוסקות יכין",
-        "brand": "קריות זול",
-        "packPrice": 10.9,
-        "packQty": 800.0,
+        "item_code": "7290112357045",
+        "gtin": "07290112357045",
+        "nameHe": "עגבניות מרוסקות 390ג",
+        "brand": "לא ידוע",
+        "packPrice": 7.9,
+        "packQty": 390.0,
         "packUnit": "g",
         "packBasis": "feed quantity (osher-style uom)",
         "isWeighted": false,
         "selectionSource": "assistant",
         "selectionNote": null,
         "packOverride": null,
-        "unitPriceNorm": 0.01362,
-        "priceUpdateTime": "2024-12-17T11:38:24",
-        "metadataSource": "PriceFull7290876100000-001-010-20261216-001001.gz (published 2026-12-16T00:10:01+02:00, store 010): ItemCode=7290000208022, price=10.9, pack=800.0 g",
+        "unitPriceNorm": 0.02026,
+        "priceUpdateTime": "2022-12-21T07:26:31",
+        "metadataSource": "PriceFull7290876100000-001-010-20261216-001001.gz (published 2026-12-16T00:10:01+02:00, store 010): ItemCode=7290112357045, price=7.9, pack=390.0 g",
         "matchMethod": "exact-gtin",
-        "matchedFromChain": "yochananof"
+        "matchedFromChain": "rami-levy"
       }
     },
     "dry brown lentils": {
@@ -2118,6 +2118,28 @@
         "matchMethod": "chain-local-pin"
       }
     },
+    "couscous": {
+      "ingredient_name": "couscous",
+      "fresh-market::010": {
+        "item_code": "7290006653819",
+        "gtin": "07290006653819",
+        "nameHe": "קוסקוס דק אסם 350 גר",
+        "brand": "קריות זול",
+        "packPrice": 8.9,
+        "packQty": 350.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity (osher-style uom)",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.02543,
+        "priceUpdateTime": "2026-04-08T11:39:36",
+        "metadataSource": "PriceFull7290876100000-001-010-20261216-001001.gz (published 2026-12-16T00:10:01+02:00, store 010): ItemCode=7290006653819, price=8.9, pack=350.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "rami-levy"
+      }
+    },
     "cucumbers in brine (pickles)": {
       "ingredient_name": "cucumbers in brine (pickles)",
       "fresh-market::010": {
@@ -2391,6 +2413,28 @@
         "matchMethod": "chain-local-pin"
       }
     },
+    "pickled mango sauce (amba)": {
+      "ingredient_name": "pickled mango sauce (amba)",
+      "fresh-market::010": {
+        "item_code": "7290005095801",
+        "gtin": "07290005095801",
+        "nameHe": "עמבה תמר 500 ג'",
+        "brand": "לא ידוע",
+        "packPrice": 15.9,
+        "packQty": 500.0,
+        "packUnit": "g",
+        "packBasis": "pack adopted from GTIN-identical shufersal item 7290005095801 (local feed pack underivable)",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.0318,
+        "priceUpdateTime": "2026-04-03T08:34:35",
+        "metadataSource": "PriceFull7290876100000-001-010-20261216-001001.gz (published 2026-12-16T00:10:01+02:00, store 010): ItemCode=7290005095801, price=15.9, pack=500.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "shufersal"
+      }
+    },
     "pitted syrian / manzanilla olives": {
       "ingredient_name": "pitted syrian / manzanilla olives",
       "fresh-market::010": {
@@ -2472,27 +2516,6 @@
         "unitPriceNorm": 0.01725,
         "priceUpdateTime": "2026-04-05T08:23:41",
         "metadataSource": "PriceFull7290876100000-001-010-20261216-001001.gz (published 2026-12-16T00:10:01+02:00, store 010): ItemCode=7290010153534, price=6.9, pack=400.0 g",
-        "matchMethod": "chain-local-pin"
-      }
-    },
-    "toasted sesame oil": {
-      "ingredient_name": "toasted sesame oil",
-      "fresh-market::010": {
-        "item_code": "7290013725707",
-        "gtin": "07290013725707",
-        "nameHe": "שמן שומשום 150מ\"ל",
-        "brand": "לא ידוע",
-        "packPrice": 14.9,
-        "packQty": 150.0,
-        "packUnit": "g",
-        "packBasis": "feed quantity (osher-style uom)",
-        "isWeighted": false,
-        "selectionSource": "assistant",
-        "selectionNote": null,
-        "packOverride": null,
-        "unitPriceNorm": 0.09933,
-        "priceUpdateTime": "2026-04-08T11:34:30",
-        "metadataSource": "PriceFull7290876100000-001-010-20261216-001001.gz (published 2026-12-16T00:10:01+02:00, store 010): ItemCode=7290013725707, price=14.9, pack=150.0 g",
         "matchMethod": "chain-local-pin"
       }
     },
@@ -2632,22 +2655,20 @@
   },
   "warnings": [
     "fresh-market::010 | butter (100g): pinned code 616932184314 not in PriceFull7290876100000-001-010-20261216-001001.gz",
-    "fresh-market::010 | couscous: pinned code 7290002040088 not in PriceFull7290876100000-001-010-20261216-001001.gz",
     "fresh-market::010 | farm eggs: pinned code 7290005271465 not in PriceFull7290876100000-001-010-20261216-001001.gz",
     "fresh-market::010 | farm eggs (12 pk): pinned code 7290005271465 not in PriceFull7290876100000-001-010-20261216-001001.gz",
-    "fresh-market::010 | pickled mango sauce (amba): pinned code 7290003411276 not in PriceFull7290876100000-001-010-20261216-001001.gz",
-    "fresh-market::010 | pita bread: pinned code 7290018527207 not in PriceFull7290876100000-001-010-20261216-001001.gz"
+    "fresh-market::010 | pita bread: pinned code 7290018527207 not in PriceFull7290876100000-001-010-20261216-001001.gz",
+    "fresh-market::010 | toasted sesame oil: code 7290013725707 has no derivable pack size or valid price"
   ],
   "sync_status": {
     "fresh-market::010": {
       "status": "ok",
       "warnings": [
         "fresh-market::010 | butter (100g): pinned code 616932184314 not in PriceFull7290876100000-001-010-20261216-001001.gz",
-        "fresh-market::010 | couscous: pinned code 7290002040088 not in PriceFull7290876100000-001-010-20261216-001001.gz",
         "fresh-market::010 | farm eggs: pinned code 7290005271465 not in PriceFull7290876100000-001-010-20261216-001001.gz",
         "fresh-market::010 | farm eggs (12 pk): pinned code 7290005271465 not in PriceFull7290876100000-001-010-20261216-001001.gz",
-        "fresh-market::010 | pickled mango sauce (amba): pinned code 7290003411276 not in PriceFull7290876100000-001-010-20261216-001001.gz",
-        "fresh-market::010 | pita bread: pinned code 7290018527207 not in PriceFull7290876100000-001-010-20261216-001001.gz"
+        "fresh-market::010 | pita bread: pinned code 7290018527207 not in PriceFull7290876100000-001-010-20261216-001001.gz",
+        "fresh-market::010 | toasted sesame oil: code 7290013725707 has no derivable pack size or valid price"
       ]
     }
   }

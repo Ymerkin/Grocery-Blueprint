@@ -9,10 +9,10 @@
         "source_url": "https://url.publishedprices.co.il/file/d/PriceFull7290873255550-000-156-20261216-004004.gz",
         "published_at": "2026-12-16T00:40:04+02:00",
         "published_at_assumed_tz": "Asia/Jerusalem",
-        "retrieved_at": "2026-12-16T00:02:01.310323+00:00",
+        "retrieved_at": "2026-12-16T15:04:25.906932+00:00",
         "sha256": "d88b9ba25f50af7f17d644011ee6213e812dedc85d1a23d6250ad3198df82c3b",
         "item_count": 12404,
-        "priced_count": 104,
+        "priced_count": 106,
         "chain": "tiv-taam",
         "kind": "physical",
         "address": "אבן גבירול 71",
@@ -1810,6 +1810,28 @@
         "matchMethod": "chain-local-pin"
       }
     },
+    "couscous": {
+      "ingredient_name": "couscous",
+      "tiv-taam::156": {
+        "item_code": "7290006653819",
+        "gtin": "07290006653819",
+        "nameHe": "פתיתי קוסקוס דק 350 גרם",
+        "brand": "לא ידוע",
+        "packPrice": 8.9,
+        "packQty": 350.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity and product name agree",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.02543,
+        "priceUpdateTime": "2026-11-08T16:01:00",
+        "metadataSource": "PriceFull7290873255550-000-156-20261216-004004.gz (published 2026-12-16T00:40:04+02:00, store 156): ItemCode=7290006653819, price=8.9, pack=350.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "rami-levy"
+      }
+    },
     "cucumbers in brine (pickles)": {
       "ingredient_name": "cucumbers in brine (pickles)",
       "tiv-taam::156": {
@@ -2146,6 +2168,28 @@
         "matchMethod": "chain-local-pin"
       }
     },
+    "pitted syrian / manzanilla olives": {
+      "ingredient_name": "pitted syrian / manzanilla olives",
+      "tiv-taam::156": {
+        "item_code": "7290014890152",
+        "gtin": "07290014890152",
+        "nameHe": "שמנת זיתים 25% 225 גר",
+        "brand": "לא ידוע",
+        "packPrice": 12.9,
+        "packQty": 225.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity and product name agree",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.05733,
+        "priceUpdateTime": "2026-11-08T16:03:00",
+        "metadataSource": "PriceFull7290873255550-000-156-20261216-004004.gz (published 2026-12-16T00:40:04+02:00, store 156): ItemCode=7290014890152, price=12.9, pack=225.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "rami-levy"
+      }
+    },
     "pure date silan": {
       "ingredient_name": "pure date silan",
       "tiv-taam::156": {
@@ -2324,8 +2368,6 @@
   },
   "warnings": [
     "tiv-taam::156 | buckwheat soba noodles: pinned code 7290020035486 not in PriceFull7290873255550-000-156-20261216-004004.gz",
-    "tiv-taam::156 | couscous: pinned code 7290002040064 not in PriceFull7290873255550-000-156-20261216-004004.gz",
-    "tiv-taam::156 | pitted syrian / manzanilla olives: pinned code 5201043001206 not in PriceFull7290873255550-000-156-20261216-004004.gz",
     "tiv-taam::156 | sweet corn kernel can: pinned code 7290002348160 not in PriceFull7290873255550-000-156-20261216-004004.gz",
     "tiv-taam::156 | pearl barley: code 7290100700020 has no derivable pack size or valid price"
   ],
@@ -2334,8 +2376,6 @@
       "status": "ok",
       "warnings": [
         "tiv-taam::156 | buckwheat soba noodles: pinned code 7290020035486 not in PriceFull7290873255550-000-156-20261216-004004.gz",
-        "tiv-taam::156 | couscous: pinned code 7290002040064 not in PriceFull7290873255550-000-156-20261216-004004.gz",
-        "tiv-taam::156 | pitted syrian / manzanilla olives: pinned code 5201043001206 not in PriceFull7290873255550-000-156-20261216-004004.gz",
         "tiv-taam::156 | sweet corn kernel can: pinned code 7290002348160 not in PriceFull7290873255550-000-156-20261216-004004.gz",
         "tiv-taam::156 | pearl barley: code 7290100700020 has no derivable pack size or valid price"
       ]

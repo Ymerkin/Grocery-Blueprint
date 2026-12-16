@@ -9,10 +9,10 @@
         "source_url": "https://url.publishedprices.co.il/file/d/PriceFull7290873255550-000-014-20261216-004004.gz",
         "published_at": "2026-12-16T00:40:04+02:00",
         "published_at_assumed_tz": "Asia/Jerusalem",
-        "retrieved_at": "2026-12-16T00:00:57.077441+00:00",
+        "retrieved_at": "2026-12-16T15:03:14.932498+00:00",
         "sha256": "20dfabd69c87018de0253b23c39d823c72cab5ba0e97d322a5feb06fccb92090",
         "item_count": 23591,
-        "priced_count": 112,
+        "priced_count": 113,
         "chain": "tiv-taam",
         "kind": "physical",
         "address": "המכבים 62 צומת בית דגן",
@@ -2298,6 +2298,28 @@
         "matchMethod": "chain-local-pin"
       }
     },
+    "pitted syrian / manzanilla olives": {
+      "ingredient_name": "pitted syrian / manzanilla olives",
+      "tiv-taam::014": {
+        "item_code": "7290014890152",
+        "gtin": "07290014890152",
+        "nameHe": "שמנת זיתים 25% 225 גר",
+        "brand": "לא ידוע",
+        "packPrice": 12.9,
+        "packQty": 225.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity and product name agree",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.05733,
+        "priceUpdateTime": "2026-11-08T15:49:00",
+        "metadataSource": "PriceFull7290873255550-000-014-20261216-004004.gz (published 2026-12-16T00:40:04+02:00, store 014): ItemCode=7290014890152, price=12.9, pack=225.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "rami-levy"
+      }
+    },
     "pure date silan": {
       "ingredient_name": "pure date silan",
       "tiv-taam::014": {
@@ -2496,14 +2518,12 @@
     }
   },
   "warnings": [
-    "tiv-taam::014 | pitted syrian / manzanilla olives: pinned code 5201043001206 not in PriceFull7290873255550-000-014-20261216-004004.gz",
     "tiv-taam::014 | pearl barley: code 7290100700020 has no derivable pack size or valid price"
   ],
   "sync_status": {
     "tiv-taam::014": {
       "status": "ok",
       "warnings": [
-        "tiv-taam::014 | pitted syrian / manzanilla olives: pinned code 5201043001206 not in PriceFull7290873255550-000-014-20261216-004004.gz",
         "tiv-taam::014 | pearl barley: code 7290100700020 has no derivable pack size or valid price"
       ]
     }

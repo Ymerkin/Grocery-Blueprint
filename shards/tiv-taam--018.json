@@ -9,10 +9,10 @@
         "source_url": "https://url.publishedprices.co.il/file/d/PriceFull7290873255550-000-018-20261216-004004.gz",
         "published_at": "2026-12-16T00:40:04+02:00",
         "published_at_assumed_tz": "Asia/Jerusalem",
-        "retrieved_at": "2026-12-16T00:00:57.925516+00:00",
+        "retrieved_at": "2026-12-16T15:03:19.590068+00:00",
         "sha256": "c501a9ef7152c67d13ba697bbffb523451b6bc86ce6af0d84ce73936f693c213",
         "item_count": 20390,
-        "priced_count": 104,
+        "priced_count": 105,
         "chain": "tiv-taam",
         "kind": "physical",
         "address": "אופנהימר 2",
@@ -2000,6 +2000,28 @@
         "matchMethod": "chain-local-pin"
       }
     },
+    "ground beef": {
+      "ingredient_name": "ground beef",
+      "tiv-taam::018": {
+        "item_code": "7290010922406",
+        "gtin": "07290010922406",
+        "nameHe": "בשר טחון בלדי טהור 500 גר",
+        "brand": "לא ידוע",
+        "packPrice": 44.9,
+        "packQty": 500.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity and product name agree",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.0898,
+        "priceUpdateTime": "2025-11-05T08:01:00",
+        "metadataSource": "PriceFull7290873255550-000-018-20261216-004004.gz (published 2026-12-16T00:40:04+02:00, store 018): ItemCode=7290010922406, price=44.9, pack=500.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "fresh-market"
+      }
+    },
     "ground coriander": {
       "ingredient_name": "ground coriander",
       "tiv-taam::018": {
@@ -2326,7 +2348,6 @@
   "warnings": [
     "tiv-taam::018 | farm eggs: pinned code 7290001201893 not in PriceFull7290873255550-000-018-20261216-004004.gz",
     "tiv-taam::018 | farm eggs (12 pk): pinned code 7290001201893 not in PriceFull7290873255550-000-018-20261216-004004.gz",
-    "tiv-taam::018 | ground beef: pinned code 7290117610480 not in PriceFull7290873255550-000-018-20261216-004004.gz",
     "tiv-taam::018 | pitted syrian / manzanilla olives: code 5201043001206 has no derivable pack size or valid price",
     "tiv-taam::018 | sweet corn kernel can: pinned code 7290002348160 not in PriceFull7290873255550-000-018-20261216-004004.gz",
     "tiv-taam::018 | pearl barley: code 7290100700020 has no derivable pack size or valid price"
@@ -2337,7 +2358,6 @@
       "warnings": [
         "tiv-taam::018 | farm eggs: pinned code 7290001201893 not in PriceFull7290873255550-000-018-20261216-004004.gz",
         "tiv-taam::018 | farm eggs (12 pk): pinned code 7290001201893 not in PriceFull7290873255550-000-018-20261216-004004.gz",
-        "tiv-taam::018 | ground beef: pinned code 7290117610480 not in PriceFull7290873255550-000-018-20261216-004004.gz",
         "tiv-taam::018 | pitted syrian / manzanilla olives: code 5201043001206 has no derivable pack size or valid price",
         "tiv-taam::018 | sweet corn kernel can: pinned code 7290002348160 not in PriceFull7290873255550-000-018-20261216-004004.gz",
         "tiv-taam::018 | pearl barley: code 7290100700020 has no derivable pack size or valid price"

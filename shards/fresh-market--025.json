@@ -9,10 +9,10 @@
         "source_url": "https://url.publishedprices.co.il/file/d/PriceFull7290876100000-001-025-20261216-001012.gz",
         "published_at": "2026-12-16T00:10:12+02:00",
         "published_at_assumed_tz": "Asia/Jerusalem",
-        "retrieved_at": "2026-12-16T00:00:36.154876+00:00",
+        "retrieved_at": "2026-12-16T15:03:27.333430+00:00",
         "sha256": "bcfc2fbb8bb3d209cf55bfc034e47df12238d035bdab793887a36e45b9a6166e",
         "item_count": 9043,
-        "priced_count": 104,
+        "priced_count": 108,
         "chain": "fresh-market",
         "kind": "physical",
         "address": "הדוגית 16 יבנה",
@@ -1284,6 +1284,28 @@
         "matchedFromChain": "rami-levy"
       }
     },
+    "soy sauce": {
+      "ingredient_name": "Soy Sauce",
+      "fresh-market::025": {
+        "item_code": "4903001904192",
+        "gtin": "04903001904192",
+        "nameHe": "סויה פרימיום 500מ\"ל",
+        "brand": "לא ידוע",
+        "packPrice": 21.9,
+        "packQty": 500.0,
+        "packUnit": "ml",
+        "packBasis": "pack adopted from GTIN-identical yochananof item 4903001904192 (local feed pack underivable)",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.0438,
+        "priceUpdateTime": "2026-04-08T11:32:30",
+        "metadataSource": "PriceFull7290876100000-001-025-20261216-001012.gz (published 2026-12-16T00:10:12+02:00, store 025): ItemCode=4903001904192, price=21.9, pack=500.0 ml",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "yochananof"
+      }
+    },
     "sushi short grain rice": {
       "ingredient_name": "Sushi Short Grain Rice",
       "fresh-market::025": {
@@ -1884,6 +1906,28 @@
         "matchMethod": "chain-local-pin"
       }
     },
+    "bulgarian / feta cheese": {
+      "ingredient_name": "bulgarian / feta cheese",
+      "fresh-market::025": {
+        "item_code": "7290102397334",
+        "gtin": "07290102397334",
+        "nameHe": "בולגרית קלאסית 5% מש",
+        "brand": "לא ידוע",
+        "packPrice": 30.9,
+        "packQty": 250.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity (osher-style uom)",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.1236,
+        "priceUpdateTime": "2026-06-03T13:27:49",
+        "metadataSource": "PriceFull7290876100000-001-025-20261216-001012.gz (published 2026-12-16T00:10:12+02:00, store 025): ItemCode=7290102397334, price=30.9, pack=250.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "rami-levy"
+      }
+    },
     "canned beans": {
       "ingredient_name": "canned beans",
       "fresh-market::025": {
@@ -1903,6 +1947,50 @@
         "priceUpdateTime": "2026-04-08T11:38:22",
         "metadataSource": "PriceFull7290876100000-001-025-20261216-001012.gz (published 2026-12-16T00:10:12+02:00, store 025): ItemCode=7290011254018, price=11.9, pack=500.0 g",
         "matchMethod": "chain-local-pin"
+      }
+    },
+    "canned tuna in oil": {
+      "ingredient_name": "canned tuna in oil",
+      "fresh-market::025": {
+        "item_code": "7290005287510",
+        "gtin": "07290005287510",
+        "nameHe": "טונה סטארקיסט בשמן פ",
+        "brand": "קריות זול",
+        "packPrice": 8.9,
+        "packQty": 160.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity (osher-style uom)",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.05563,
+        "priceUpdateTime": "2025-01-28T07:20:48",
+        "metadataSource": "PriceFull7290876100000-001-025-20261216-001012.gz (published 2026-12-16T00:10:12+02:00, store 025): ItemCode=7290005287510, price=8.9, pack=160.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "osher-ad"
+      }
+    },
+    "canned tuna in oil/water": {
+      "ingredient_name": "canned tuna in oil/water",
+      "fresh-market::025": {
+        "item_code": "7290005287510",
+        "gtin": "07290005287510",
+        "nameHe": "טונה סטארקיסט בשמן פ",
+        "brand": "קריות זול",
+        "packPrice": 8.9,
+        "packQty": 160.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity (osher-style uom)",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.05563,
+        "priceUpdateTime": "2025-01-28T07:20:48",
+        "metadataSource": "PriceFull7290876100000-001-025-20261216-001012.gz (published 2026-12-16T00:10:12+02:00, store 025): ItemCode=7290005287510, price=8.9, pack=160.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "osher-ad"
       }
     },
     "canola / sunflower oil": {
@@ -2335,10 +2423,7 @@
   },
   "warnings": [
     "fresh-market::025 | buckwheat soba noodles: code 7290020035486 has no derivable pack size or valid price",
-    "fresh-market::025 | bulgarian / feta cheese: pinned code 7290116934297 not in PriceFull7290876100000-001-025-20261216-001012.gz",
     "fresh-market::025 | butter (100g): pinned code 616932184314 not in PriceFull7290876100000-001-025-20261216-001012.gz",
-    "fresh-market::025 | canned tuna in oil: pinned code 7290002551003 not in PriceFull7290876100000-001-025-20261216-001012.gz",
-    "fresh-market::025 | canned tuna in oil/water: pinned code 7290002551003 not in PriceFull7290876100000-001-025-20261216-001012.gz",
     "fresh-market::025 | chicken pargiyot: code 7290003570164 has no derivable pack size or valid price",
     "fresh-market::025 | denis / tilapia fillets: pinned code 7290013579577 not in PriceFull7290876100000-001-025-20261216-001012.gz",
     "fresh-market::025 | farm eggs: pinned code 7290005271465 not in PriceFull7290876100000-001-025-20261216-001012.gz",
@@ -2357,10 +2442,7 @@
       "status": "ok",
       "warnings": [
         "fresh-market::025 | buckwheat soba noodles: code 7290020035486 has no derivable pack size or valid price",
-        "fresh-market::025 | bulgarian / feta cheese: pinned code 7290116934297 not in PriceFull7290876100000-001-025-20261216-001012.gz",
         "fresh-market::025 | butter (100g): pinned code 616932184314 not in PriceFull7290876100000-001-025-20261216-001012.gz",
-        "fresh-market::025 | canned tuna in oil: pinned code 7290002551003 not in PriceFull7290876100000-001-025-20261216-001012.gz",
-        "fresh-market::025 | canned tuna in oil/water: pinned code 7290002551003 not in PriceFull7290876100000-001-025-20261216-001012.gz",
         "fresh-market::025 | chicken pargiyot: code 7290003570164 has no derivable pack size or valid price",
         "fresh-market::025 | denis / tilapia fillets: pinned code 7290013579577 not in PriceFull7290876100000-001-025-20261216-001012.gz",
         "fresh-market::025 | farm eggs: pinned code 7290005271465 not in PriceFull7290876100000-001-025-20261216-001012.gz",

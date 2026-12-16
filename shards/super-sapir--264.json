@@ -9,10 +9,10 @@
         "source_url": "https://supersapir.binaprojects.com/Download/PriceFull7290058156016-008-264-20261216-002122.GZ",
         "published_at": "2026-12-16T00:21:22+02:00",
         "published_at_assumed_tz": "Asia/Jerusalem",
-        "retrieved_at": "2026-12-15T23:59:56.343103+00:00",
+        "retrieved_at": "2026-12-16T15:03:10.078475+00:00",
         "sha256": "e603d492b3c9c0df3c1b027fa6d50f0e82eb0e5e15a2d5c5a6b665f3af2d665d",
         "item_count": 4543,
-        "priced_count": 76,
+        "priced_count": 85,
         "chain": "super-sapir",
         "kind": "physical",
         "address": "גאולה כהן 4",
@@ -160,6 +160,28 @@
         "metadataSource": "PriceFull7290058156016-008-264-20261216-002122.GZ (published 2026-12-16T00:21:22+02:00, store 264): ItemCode=7290000060880, price=7.9, pack=500.0 g",
         "matchMethod": "exact-gtin",
         "matchedFromChain": "osher-ad"
+      }
+    },
+    "coconut cream / milk": {
+      "ingredient_name": "Coconut Cream / Milk",
+      "super-sapir::264": {
+        "item_code": "7290012911477",
+        "gtin": "07290012911477",
+        "nameHe": "קרם קוקוס  400 מל",
+        "brand": "לא ידוע",
+        "packPrice": 13.9,
+        "packQty": 400.0,
+        "packUnit": "ml",
+        "packBasis": "pack adopted from GTIN-identical shufersal item 7290012911477 (local feed pack underivable)",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.03475,
+        "priceUpdateTime": "2026-12-15T17:24:00",
+        "metadataSource": "PriceFull7290058156016-008-264-20261216-002122.GZ (published 2026-12-16T00:21:22+02:00, store 264): ItemCode=7290012911477, price=13.9, pack=400.0 ml",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "shufersal"
       }
     },
     "cooking cream 15%": {
@@ -1221,23 +1243,67 @@
     "apple cider / white vinegar": {
       "ingredient_name": "apple cider / white vinegar",
       "super-sapir::264": {
-        "item_code": "7290000272726",
-        "gtin": "07290000272726",
-        "nameHe": "עסיס חומץ טבעי 5% 12*1ליטר חדש",
+        "item_code": "7290000209012",
+        "gtin": "07290000209012",
+        "nameHe": "חומץ 5% 1 ל יכין כשר לפסח",
         "brand": "לא ידוע",
-        "packPrice": 8.9,
+        "packPrice": 6.9,
         "packQty": 1000.0,
         "packUnit": "ml",
+        "packBasis": "feed quantity",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.0069,
+        "priceUpdateTime": "2026-12-15T23:55:00",
+        "metadataSource": "PriceFull7290058156016-008-264-20261216-002122.GZ (published 2026-12-16T00:21:22+02:00, store 264): ItemCode=7290000209012, price=6.9, pack=1000.0 ml",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "fresh-market"
+      }
+    },
+    "basmati or persian rice": {
+      "ingredient_name": "basmati or persian rice",
+      "super-sapir::264": {
+        "item_code": "7290003643004",
+        "gtin": "07290003643004",
+        "nameHe": "אורז בסמטי קלאסי 1 ק\"ג סוגת",
+        "brand": "לא ידוע",
+        "packPrice": 16.9,
+        "packQty": 1000.0,
+        "packUnit": "g",
         "packBasis": "feed quantity and product name agree",
         "isWeighted": false,
         "selectionSource": "assistant",
         "selectionNote": null,
         "packOverride": null,
-        "unitPriceNorm": 0.0089,
+        "unitPriceNorm": 0.0169,
         "priceUpdateTime": "2026-12-15T22:56:00",
-        "metadataSource": "PriceFull7290058156016-008-264-20261216-002122.GZ (published 2026-12-16T00:21:22+02:00, store 264): ItemCode=7290000272726, price=8.9, pack=1000.0 ml",
+        "metadataSource": "PriceFull7290058156016-008-264-20261216-002122.GZ (published 2026-12-16T00:21:22+02:00, store 264): ItemCode=7290003643004, price=16.9, pack=1000.0 g",
         "matchMethod": "exact-gtin",
-        "matchedFromChain": "osher-ad"
+        "matchedFromChain": "tiv-taam"
+      }
+    },
+    "brown / basmati rice": {
+      "ingredient_name": "brown / basmati rice",
+      "super-sapir::264": {
+        "item_code": "7290003643004",
+        "gtin": "07290003643004",
+        "nameHe": "אורז בסמטי קלאסי 1 ק\"ג סוגת",
+        "brand": "לא ידוע",
+        "packPrice": 16.9,
+        "packQty": 1000.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity and product name agree",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.0169,
+        "priceUpdateTime": "2026-12-15T22:56:00",
+        "metadataSource": "PriceFull7290058156016-008-264-20261216-002122.GZ (published 2026-12-16T00:21:22+02:00, store 264): ItemCode=7290003643004, price=16.9, pack=1000.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "fresh-market"
       }
     },
     "brown whole-grain rice": {
@@ -1350,6 +1416,28 @@
         "matchedFromChain": "osher-ad"
       }
     },
+    "canola / sunflower oil": {
+      "ingredient_name": "canola / sunflower oil",
+      "super-sapir::264": {
+        "item_code": "7290002374312",
+        "gtin": "07290002374312",
+        "nameHe": "שמן קנולה מילומור 1 ל'",
+        "brand": "לא ידוע",
+        "packPrice": 12.9,
+        "packQty": 1000.0,
+        "packUnit": "ml",
+        "packBasis": "feed quantity and product name agree",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.0129,
+        "priceUpdateTime": "2026-12-15T21:31:00",
+        "metadataSource": "PriceFull7290058156016-008-264-20261216-002122.GZ (published 2026-12-16T00:21:22+02:00, store 264): ItemCode=7290002374312, price=12.9, pack=1000.0 ml",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "tiv-taam"
+      }
+    },
     "couscous": {
       "ingredient_name": "couscous",
       "super-sapir::264": {
@@ -1375,23 +1463,23 @@
     "denis / tilapia fillets": {
       "ingredient_name": "denis / tilapia fillets",
       "super-sapir::264": {
-        "item_code": "7290000664019",
-        "gtin": "07290000664019",
-        "nameHe": "נגטס דג נגיסי פילה אמנון בציפוי",
+        "item_code": "7290013579577",
+        "gtin": "07290013579577",
+        "nameHe": "אמנון פילה ללא עור 800 גרם - סדרת המאה כשל״פ עדה ח",
         "brand": "לא ידוע",
-        "packPrice": 35.9,
-        "packQty": 450.0,
+        "packPrice": 36.9,
+        "packQty": 800.0,
         "packUnit": "g",
-        "packBasis": "feed quantity",
+        "packBasis": "feed quantity and product name agree",
         "isWeighted": false,
         "selectionSource": "assistant",
         "selectionNote": null,
         "packOverride": null,
-        "unitPriceNorm": 0.07978,
-        "priceUpdateTime": "2026-12-15T20:18:00",
-        "metadataSource": "PriceFull7290058156016-008-264-20261216-002122.GZ (published 2026-12-16T00:21:22+02:00, store 264): ItemCode=7290000664019, price=35.9, pack=450.0 g",
+        "unitPriceNorm": 0.04612,
+        "priceUpdateTime": "2026-12-15T22:31:00",
+        "metadataSource": "PriceFull7290058156016-008-264-20261216-002122.GZ (published 2026-12-16T00:21:22+02:00, store 264): ItemCode=7290013579577, price=36.9, pack=800.0 g",
         "matchMethod": "exact-gtin",
-        "matchedFromChain": "rami-levy"
+        "matchedFromChain": "fresh-market"
       }
     },
     "dijon / yellow mustard": {
@@ -1441,11 +1529,11 @@
     "firm tofu tnuva": {
       "ingredient_name": "firm tofu tnuva",
       "super-sapir::264": {
-        "item_code": "7290110322021",
-        "gtin": "07290110322021",
-        "nameHe": "טופו בזיליקום 300 גר'",
+        "item_code": "7290110322014",
+        "gtin": "07290110322014",
+        "nameHe": "טופו טבעי 300 גר'",
         "brand": "לא ידוע",
-        "packPrice": 14.5,
+        "packPrice": 14.9,
         "packQty": 300.0,
         "packUnit": "g",
         "packBasis": "feed quantity and product name agree",
@@ -1453,11 +1541,11 @@
         "selectionSource": "assistant",
         "selectionNote": null,
         "packOverride": null,
-        "unitPriceNorm": 0.04833,
+        "unitPriceNorm": 0.04967,
         "priceUpdateTime": "2026-12-15T20:56:00",
-        "metadataSource": "PriceFull7290058156016-008-264-20261216-002122.GZ (published 2026-12-16T00:21:22+02:00, store 264): ItemCode=7290110322021, price=14.5, pack=300.0 g",
+        "metadataSource": "PriceFull7290058156016-008-264-20261216-002122.GZ (published 2026-12-16T00:21:22+02:00, store 264): ItemCode=7290110322014, price=14.9, pack=300.0 g",
         "matchMethod": "exact-gtin",
-        "matchedFromChain": "shufersal"
+        "matchedFromChain": "fresh-market"
       }
     },
     "greek yogurt 7%": {
@@ -1501,7 +1589,7 @@
         "priceUpdateTime": "2026-12-15T16:23:00",
         "metadataSource": "PriceFull7290058156016-008-264-20261216-002122.GZ (published 2026-12-16T00:21:22+02:00, store 264): ItemCode=7290015324564, price=11.9, pack=70.0 g",
         "matchMethod": "exact-gtin",
-        "matchedFromChain": "shufersal"
+        "matchedFromChain": "fresh-market"
       }
     },
     "herb pepper sauce (skhug / harissa)": {
@@ -1529,23 +1617,23 @@
     "pasta pearls (ptitim)": {
       "ingredient_name": "pasta pearls (ptitim)",
       "super-sapir::264": {
-        "item_code": "7290122781663",
-        "gtin": "07290122781663",
-        "nameHe": "אסם פתיתים אפויים ללא גלוטן 350 גרם",
-        "brand": "לא ידוע",
-        "packPrice": 11.9,
-        "packQty": 350.0,
+        "item_code": "7290000060408",
+        "gtin": "07290000060408",
+        "nameHe": "אסם פתיתים אפויים טבעות 12*500גרם",
+        "brand": "מבצעי מרץ 2011",
+        "packPrice": 8.9,
+        "packQty": 500.0,
         "packUnit": "g",
         "packBasis": "feed quantity and product name agree",
         "isWeighted": false,
         "selectionSource": "assistant",
         "selectionNote": null,
         "packOverride": null,
-        "unitPriceNorm": 0.034,
-        "priceUpdateTime": "2026-12-14T19:25:00",
-        "metadataSource": "PriceFull7290058156016-008-264-20261216-002122.GZ (published 2026-12-16T00:21:22+02:00, store 264): ItemCode=7290122781663, price=11.9, pack=350.0 g",
+        "unitPriceNorm": 0.0178,
+        "priceUpdateTime": "2026-12-15T22:56:00",
+        "metadataSource": "PriceFull7290058156016-008-264-20261216-002122.GZ (published 2026-12-16T00:21:22+02:00, store 264): ItemCode=7290000060408, price=8.9, pack=500.0 g",
         "matchMethod": "exact-gtin",
-        "matchedFromChain": "osher-ad"
+        "matchedFromChain": "fresh-market"
       }
     },
     "penne / spaghetti": {
@@ -1602,7 +1690,7 @@
         "packPrice": 12.9,
         "packQty": 500.0,
         "packUnit": "g",
-        "packBasis": "pack adopted from GTIN-identical rami-levy item 7290003411276 (local feed pack underivable)",
+        "packBasis": "pack adopted from GTIN-identical fresh-market item 7290003411276 (local feed pack underivable)",
         "isWeighted": false,
         "selectionSource": "assistant",
         "selectionNote": null,
@@ -1611,7 +1699,51 @@
         "priceUpdateTime": "2026-12-15T21:56:00",
         "metadataSource": "PriceFull7290058156016-008-264-20261216-002122.GZ (published 2026-12-16T00:21:22+02:00, store 264): ItemCode=7290003411276, price=12.9, pack=500.0 g",
         "matchMethod": "exact-gtin",
-        "matchedFromChain": "rami-levy"
+        "matchedFromChain": "fresh-market"
+      }
+    },
+    "pure date silan": {
+      "ingredient_name": "pure date silan",
+      "super-sapir::264": {
+        "item_code": "7290113190375",
+        "gtin": "07290113190375",
+        "nameHe": "סילאן טבעי שקדיה 720 גרם בדץ עדח",
+        "brand": "לא ידוע",
+        "packPrice": 19.9,
+        "packQty": 720.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity and product name agree",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.02764,
+        "priceUpdateTime": "2026-12-15T19:54:00",
+        "metadataSource": "PriceFull7290058156016-008-264-20261216-002122.GZ (published 2026-12-16T00:21:22+02:00, store 264): ItemCode=7290113190375, price=19.9, pack=720.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "fresh-market"
+      }
+    },
+    "pure flower honey": {
+      "ingredient_name": "pure flower honey",
+      "super-sapir::264": {
+        "item_code": "7290002130567",
+        "gtin": "07290002130567",
+        "nameHe": "דבש טהור יד מרדכי 350 גר' (פסח)",
+        "brand": "לא ידוע",
+        "packPrice": 21.9,
+        "packQty": 350.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity and product name agree",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.06257,
+        "priceUpdateTime": "2026-12-15T21:56:00",
+        "metadataSource": "PriceFull7290058156016-008-264-20261216-002122.GZ (published 2026-12-16T00:21:22+02:00, store 264): ItemCode=7290002130567, price=21.9, pack=350.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "yochananof"
       }
     },
     "sweet corn kernel can": {
@@ -1699,7 +1831,51 @@
         "priceUpdateTime": "2026-12-15T23:43:00",
         "metadataSource": "PriceFull7290058156016-008-264-20261216-002122.GZ (published 2026-12-16T00:21:22+02:00, store 264): ItemCode=7290000211503, price=5.9, pack=1000.0 g",
         "matchMethod": "exact-gtin",
-        "matchedFromChain": "osher-ad"
+        "matchedFromChain": "fresh-market"
+      }
+    },
+    "za'atar with sesame": {
+      "ingredient_name": "za'atar with sesame",
+      "super-sapir::264": {
+        "item_code": "7290015324076",
+        "gtin": "07290015324076",
+        "nameHe": "זעתר מעורב שקית 80 גרם",
+        "brand": "לא ידוע",
+        "packPrice": 8.9,
+        "packQty": 80.0,
+        "packUnit": "g",
+        "packBasis": "pack adopted from GTIN-identical fresh-market item 7290015324076 (local feed pack underivable)",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.11125,
+        "priceUpdateTime": "2026-12-15T21:19:00",
+        "metadataSource": "PriceFull7290058156016-008-264-20261216-002122.GZ (published 2026-12-16T00:21:22+02:00, store 264): ItemCode=7290015324076, price=8.9, pack=80.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "fresh-market"
+      }
+    },
+    "frozen broccoli": {
+      "ingredient_name": "frozen broccoli",
+      "super-sapir::264": {
+        "item_code": "7290117268346",
+        "gtin": "07290117268346",
+        "nameHe": "פרחי ברוקולי מוקפאים 700 גרם",
+        "brand": "לא ידוע",
+        "packPrice": 12.9,
+        "packQty": 700.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity and product name agree",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.01843,
+        "priceUpdateTime": "2026-12-15T18:03:00",
+        "metadataSource": "PriceFull7290058156016-008-264-20261216-002122.GZ (published 2026-12-16T00:21:22+02:00, store 264): ItemCode=7290117268346, price=12.9, pack=700.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "fresh-market"
       }
     },
     "frozen green beans": {
@@ -1721,7 +1897,29 @@
         "priceUpdateTime": "2026-12-15T21:56:00",
         "metadataSource": "PriceFull7290058156016-008-264-20261216-002122.GZ (published 2026-12-16T00:21:22+02:00, store 264): ItemCode=7290000104683, price=24.9, pack=800.0 g",
         "matchMethod": "exact-gtin",
-        "matchedFromChain": "shufersal"
+        "matchedFromChain": "fresh-market"
+      }
+    },
+    "pearl barley": {
+      "ingredient_name": "pearl barley",
+      "super-sapir::264": {
+        "item_code": "7290100700020",
+        "gtin": "07290100700020",
+        "nameHe": "גריסי פנינה 500 ג' סוגת",
+        "brand": "לא ידוע",
+        "packPrice": 7.9,
+        "packQty": 500.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.0158,
+        "priceUpdateTime": "2026-12-15T23:31:00",
+        "metadataSource": "PriceFull7290058156016-008-264-20261216-002122.GZ (published 2026-12-16T00:21:22+02:00, store 264): ItemCode=7290100700020, price=7.9, pack=500.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "fresh-market"
       }
     }
   },

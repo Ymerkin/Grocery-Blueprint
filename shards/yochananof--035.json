@@ -9,10 +9,10 @@
         "source_url": "https://url.publishedprices.co.il/file/d/PriceFull7290803800003-000-035-20261216-004100.gz",
         "published_at": "2026-12-16T00:41:00+02:00",
         "published_at_assumed_tz": "Asia/Jerusalem",
-        "retrieved_at": "2026-12-16T00:01:48.890428+00:00",
+        "retrieved_at": "2026-12-16T15:04:11.973442+00:00",
         "sha256": "3e1c0764bd656dd9a456a4953de164eda5c1813a17d1ba02fb82c77374435645",
         "item_count": 8439,
-        "priced_count": 168,
+        "priced_count": 170,
         "chain": "yochananof",
         "kind": "physical",
         "address": "unknown",
@@ -2978,6 +2978,28 @@
         "matchMethod": "chain-local-pin"
       }
     },
+    "butter (100g)": {
+      "ingredient_name": "butter (100g)",
+      "yochananof::035": {
+        "item_code": "7290108503746",
+        "gtin": "07290108503746",
+        "nameHe": "*מבצע* חמאה מלוחה 20",
+        "brand": "סוסייטה פרמייר",
+        "packPrice": 14.9,
+        "packQty": 200.0,
+        "packUnit": "g",
+        "packBasis": "feed quantity",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 0.0745,
+        "priceUpdateTime": "2026-10-04T10:25:00",
+        "metadataSource": "PriceFull7290803800003-000-035-20261216-004100.gz (published 2026-12-16T00:41:00+02:00, store 035): ItemCode=7290108503746, price=14.9, pack=200.0 g",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "rami-levy"
+      }
+    },
     "canned beans": {
       "ingredient_name": "canned beans",
       "yochananof::035": {
@@ -3377,6 +3399,28 @@
         "matchMethod": "chain-local-pin"
       }
     },
+    "pita bread": {
+      "ingredient_name": "pita bread",
+      "yochananof::035": {
+        "item_code": "7290018500644",
+        "gtin": "07290018500644",
+        "nameHe": "פיתות כוסמין לבן 8 י",
+        "brand": "אנג'ל",
+        "packPrice": 16.9,
+        "packQty": 1.0,
+        "packUnit": "units",
+        "packBasis": "feed quantity",
+        "isWeighted": false,
+        "selectionSource": "assistant",
+        "selectionNote": null,
+        "packOverride": null,
+        "unitPriceNorm": 16.9,
+        "priceUpdateTime": "2025-11-12T22:00:00",
+        "metadataSource": "PriceFull7290803800003-000-035-20261216-004100.gz (published 2026-12-16T00:41:00+02:00, store 035): ItemCode=7290018500644, price=16.9, pack=1.0 units",
+        "matchMethod": "exact-gtin",
+        "matchedFromChain": "rami-levy"
+      }
+    },
     "pitted syrian / manzanilla olives": {
       "ingredient_name": "pitted syrian / manzanilla olives",
       "yochananof::035": {
@@ -3599,11 +3643,9 @@
     "yochananof::035 | Frozen Broccoli Florets: pinned code 7290018989555 not in PriceFull7290803800003-000-035-20261216-004100.gz",
     "yochananof::035 | Raw Whole Almonds: pinned code 7290006241214 not in PriceFull7290803800003-000-035-20261216-004100.gz",
     "yochananof::035 | Farm Fresh Eggs: pinned code 742259241901 not in PriceFull7290803800003-000-035-20261216-004100.gz",
-    "yochananof::035 | butter (100g): pinned code 7290018024683 not in PriceFull7290803800003-000-035-20261216-004100.gz",
     "yochananof::035 | farm eggs: pinned code 742259241932 not in PriceFull7290803800003-000-035-20261216-004100.gz",
     "yochananof::035 | farm eggs (12 pk): pinned code 742259241932 not in PriceFull7290803800003-000-035-20261216-004100.gz",
     "yochananof::035 | ground beef: pinned code 7290002105756 not in PriceFull7290803800003-000-035-20261216-004100.gz",
-    "yochananof::035 | pita bread: pinned code 7290018296813 not in PriceFull7290803800003-000-035-20261216-004100.gz",
     "yochananof::035 | frozen broccoli: pinned code 7290018989555 not in PriceFull7290803800003-000-035-20261216-004100.gz",
     "yochananof::035 | Canned Chunk Light Tuna: no source-verified drained weight for code 7290000551005"
   ],
@@ -3614,11 +3656,9 @@
         "yochananof::035 | Frozen Broccoli Florets: pinned code 7290018989555 not in PriceFull7290803800003-000-035-20261216-004100.gz",
         "yochananof::035 | Raw Whole Almonds: pinned code 7290006241214 not in PriceFull7290803800003-000-035-20261216-004100.gz",
         "yochananof::035 | Farm Fresh Eggs: pinned code 742259241901 not in PriceFull7290803800003-000-035-20261216-004100.gz",
-        "yochananof::035 | butter (100g): pinned code 7290018024683 not in PriceFull7290803800003-000-035-20261216-004100.gz",
         "yochananof::035 | farm eggs: pinned code 742259241932 not in PriceFull7290803800003-000-035-20261216-004100.gz",
         "yochananof::035 | farm eggs (12 pk): pinned code 742259241932 not in PriceFull7290803800003-000-035-20261216-004100.gz",
         "yochananof::035 | ground beef: pinned code 7290002105756 not in PriceFull7290803800003-000-035-20261216-004100.gz",
-        "yochananof::035 | pita bread: pinned code 7290018296813 not in PriceFull7290803800003-000-035-20261216-004100.gz",
         "yochananof::035 | frozen broccoli: pinned code 7290018989555 not in PriceFull7290803800003-000-035-20261216-004100.gz",
         "yochananof::035 | Canned Chunk Light Tuna: no source-verified drained weight for code 7290000551005"
       ]
