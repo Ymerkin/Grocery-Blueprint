@@ -37,11 +37,17 @@ def canonical_products(old, mappings, quarantine):
         entries=(old.get('ingredients',{}).get(ing.lower().strip()) or {})
         for chain,pin in per.items():
             if not (pin.get('approved_by_user') is True or str(pin.get('selected_by') or '').startswith('assistant')):continue
-            code=str(pin.get('item_code','')); e=entries.get(chain)
-            if not e: # schema 3 carries original default branch entries by store key
-                cfg=fp.CHAINS.get(chain)
-                if cfg:e=entries.get(store_key(chain,cfg['store_id']))
-            if not e or str(e.get('item_code'))!=code:continue
+            code=str(pin.get('item_code',''))
+            # The validated entry may live under the legacy chain key (reference file), the legacy
+            # default branch, or any configured branch of this chain (schema 3 store keys such as
+            # 'tiv-taam::025'). Use the first one whose item code matches the pin, so a stale
+            # reference entry with an older code cannot block a current, validated branch entry.
+            cands=[entries.get(chain)]
+            cfg=fp.CHAINS.get(chain)
+            if cfg:cands.append(entries.get(store_key(chain,cfg['store_id'])))
+            cands+=[entries[k] for k in sorted(entries) if k.startswith(chain+'::')]
+            e=next((c for c in cands if isinstance(c,dict) and str(c.get('item_code'))==code),None)
+            if not e:continue
             if (ing.lower().strip(),chain,code) in quarantine:continue
             gt=safe_gtin(code,e.get('isWeighted'))
             if not gt or not fp.same_product_name(e.get('nameHe'),pin.get('pinned_name')):continue
