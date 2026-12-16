@@ -57,8 +57,12 @@ jobs:
             git commit -m "Update supermarket prices ($(date -u +%Y-%m-%d))"
             # The national workflow can land a commit while this run fetches: rebase and retry once
             # instead of dying on a non-fast-forward push.
+            pushed=0
             for i in 1 2 3; do
-              git push && break
+              if git push; then
+                pushed=1
+                break
+              fi
               # another workflow may have landed a commit mid-run; unstaged
               # regenerated artifacts block `pull --rebase`, so stash them first
               git stash -u
@@ -66,6 +70,10 @@ jobs:
               git stash pop || git stash drop
               sleep 5
             done
+            if [ "$pushed" -ne 1 ]; then
+              echo "ERROR: git push failed after 3 attempts" >&2
+              exit 1
+            fi
           fi
 
       - name: Record the post-sync HEAD for the deploy job

@@ -60,8 +60,12 @@ jobs:
             echo "No directory changes to commit."
           else
             git commit -m "Update store directory ($(date -u +%Y-%m-%d))"
+            pushed=0
             for i in 1 2 3; do
-              git push && break
+              if git push; then
+                pushed=1
+                break
+              fi
               # another workflow may have landed a commit mid-run; unstaged
               # regenerated artifacts block `pull --rebase`, so stash them first
               git stash -u
@@ -69,6 +73,10 @@ jobs:
               git stash pop || git stash drop
               sleep 5
             done
+            if [ "$pushed" -ne 1 ]; then
+              echo "ERROR: git push failed after 3 attempts" >&2
+              exit 1
+            fi
           fi
 
   fetch:
@@ -92,7 +100,9 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Fetch this group's store shards
-        run: python scripts/sync_stores.py --shards '${{ join(matrix.group, ',') }}' --shard-out shards-out --workers 6
+        env:
+          SHARD_GROUP: ${{ join(matrix.group, ',') }}
+        run: python scripts/sync_stores.py --shards "$SHARD_GROUP" --shard-out shards-out --workers 6
 
       - name: Upload shard results
         uses: actions/upload-artifact@v4
@@ -145,8 +155,12 @@ jobs:
             echo "No shard changes to commit."
           else
             git commit -m "Update national store prices ($(date -u +%Y-%m-%d))"
+            pushed=0
             for i in 1 2 3; do
-              git push && break
+              if git push; then
+                pushed=1
+                break
+              fi
               # another workflow may have landed a commit mid-run; unstaged
               # regenerated artifacts block `pull --rebase`, so stash them first
               git stash -u
@@ -154,6 +168,10 @@ jobs:
               git stash pop || git stash drop
               sleep 5
             done
+            if [ "$pushed" -ne 1 ]; then
+              echo "ERROR: git push failed after 3 attempts" >&2
+              exit 1
+            fi
           fi
 
       - name: Configure GitHub Pages

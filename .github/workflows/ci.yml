@@ -1,0 +1,63 @@
+name: CI Tests
+
+on:
+  pull_request:
+    paths:
+      - 'index.html'
+      - 'scripts/**'
+      - 'tests/**'
+      - 'mappings.json'
+      - 'quarantine.json'
+      - 'store_config.json'
+      - 'requirements.txt'
+      - '.github/workflows/**'
+  push:
+    branches: [main]
+    paths:
+      - 'index.html'
+      - 'scripts/**'
+      - 'tests/**'
+      - 'mappings.json'
+      - 'quarantine.json'
+      - 'store_config.json'
+      - 'requirements.txt'
+      - '.github/workflows/**'
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Python and browser test dependencies
+        run: |
+          pip install -r requirements.txt playwright
+          playwright install chromium
+
+      - name: Run Python contract and sync tests
+        run: |
+          python tests/test_store_sync.py
+          GB_FIXTURE_OUT=/tmp/fixture_v21.json python tests/test_script_contract.py
+          python tests/test_v10_overrides.py
+
+      - name: Run Playwright UI and contract tests
+        run: |
+          python tests/test_app_contract.py
+          python tests/test_features.py
+          python tests/test_typeahead.py
+          python tests/test_national_shards.py
+          python tests/test_complete_cart.py
+          python tests/test_stores_ui.py
+          python tests/test_v10_fixes.py
+          python tests/test_pricing_regression.py
+          python tests/test_audit_fixes.py

@@ -41,11 +41,15 @@
       } else if(src==='estimate-chains'){ cC+=cents; nC++;
         if(it.isLiveMatch) F(w,ck+' estimate line flagged live '+it.name);
         if(isPub){ const own=getIngredientPricing(it.name,it.qty,it.unit,1.0,ck,0); if(own.isLiveMatch) F(w,ck+' real price replaced by estimate '+it.name); }
-        const prs=REAL.filter(c=>c!==ck && isChainPublished(c)).map(c=>getIngredientPricing(it.name,it.qty,it.unit,1.0,c,0)).filter(p=>p.isLiveMatch);
+        const ckN=normChainKey(ck), myCh=ckN.split('::')[0], allSrc=Object.keys(state.livePrices?.metadata?.chains||{});
+        const sameHits=[], otherHits=[];
+        allSrc.forEach(c=>{ if(c===ckN || !isChainPublished(c)) return; const p=getIngredientPricing(it.name,it.qty,it.unit,1.0,c,0); if(!p.isLiveMatch) return; (c.split('::')[0]===myCh?sameHits:otherHits).push(p); });
+        const prs=sameHits.length?sameHits:otherHits;
         const avg=r2(prs.reduce((a,p)=>a+p.purchaseCost,0)/Math.max(1,prs.length));
-        if(!prs.length || Math.abs(avg-it.storePrice)>0.011 || prs.length!==it.estimateChains) F(w,ck+' estimate '+it.name+' '+it.storePrice+' vs avg-of-others '+avg+' ('+prs.length+' vs '+it.estimateChains+')');
+        if(!prs.length || Math.abs(avg-it.storePrice)>0.011 || prs.length!==it.estimateChains || (sameHits.length>0)!==!!it.estimateSameChain) F(w,ck+' estimate '+it.name+' '+it.storePrice+' vs expected '+avg+' ('+prs.length+' vs '+it.estimateChains+')');
       } else if(src==='estimate-baseline'){ cB+=cents; nB++;
-        const prs=REAL.filter(c=>c!==ck && isChainPublished(c)).map(c=>getIngredientPricing(it.name,it.qty,it.unit,1.0,c,0)).filter(p=>p.isLiveMatch);
+        const ckN=normChainKey(ck), allSrc=Object.keys(state.livePrices?.metadata?.chains||{});
+        const prs=allSrc.filter(c=>c!==ckN && isChainPublished(c)).map(c=>getIngredientPricing(it.name,it.qty,it.unit,1.0,c,0)).filter(p=>p.isLiveMatch);
         if(!it.isCustom && prs.length) F(w,ck+' baseline used though other chains price '+it.name);
         if(!it.isCustom && isPub && getIngredientPricing(it.name,it.qty,it.unit,1.0,ck,0).isLiveMatch) F(w,ck+' real price replaced by baseline '+it.name);
       } else if(src==='user-entered'){ cU+=cents; nU++; }

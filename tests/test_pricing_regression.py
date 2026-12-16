@@ -45,7 +45,8 @@ with sync_playwright() as p:
 
     r = pg.evaluate("""() => {
       const w = getIngredientPricing('Fresh Chicken Breast', 2500, 'g', 1.0, 'shufersal');
-      const t = getIngredientPricing('Firm Tofu', 1400, 'g', 1.0, 'shufersal');
+      const tShuf = getIngredientPricing('Firm Tofu', 1400, 'g', 1.0, 'shufersal');
+      const t = tShuf.isLiveMatch ? tShuf : getIngredientPricing('Firm Tofu', 1400, 'g', 1.0, 'rami-levy');
       // expected estimate sum for shared chicken across the 4 recipe placements
       let expected = 0;
       ['mealprep_chicken_broccoli','schnitzel_ptitim','shawarma_strips','mealprep_chicken_broccoli'].forEach(id => {
@@ -83,7 +84,7 @@ with sync_playwright() as p:
     print(json.dumps(r, indent=1))
     check("weighted 2.5kg charged as 2.5kg not 3kg", abs(r["w"]["purchaseCost"] - 2.5*r["w"]["matchedData"]["packPrice"]) < 0.01 and r["w"]["packsNeeded"] == 2.5, f'got {r["w"]["purchaseCost"]} packs={r["w"]["packsNeeded"]}')
     check("weighted purchase == consumption", abs(r["w"]["purchaseCost"] - r["w"]["recipeCost"]) < 0.01, f'{r["w"]["purchaseCost"]} vs {r["w"]["recipeCost"]}')
-    check("packaged tofu still rounds up to whole packs", abs(r["t"]["purchaseCost"] - 5*r["t"]["matchedData"]["packPrice"]) < 0.01 and r["t"]["packsNeeded"] == 5, f'got {r["t"]["purchaseCost"]} packs={r["t"]["packsNeeded"]}')
+    check("packaged tofu still rounds up to whole packs", r["t"]["isLiveMatch"] and r["t"]["matchedData"] is not None and abs(r["t"]["purchaseCost"] - 5*r["t"]["matchedData"]["packPrice"]) < 0.01 and r["t"]["packsNeeded"] == 5, f'got {r["t"]["purchaseCost"]} packs={r["t"]["packsNeeded"]}')
     check("estimate accumulates across repeated ingredient (chicken x4 placements, carrefour)", r["chickenEst"] is not None and abs(r["chickenEst"] - r["expected"]) < 0.05, f'est={r["chickenEst"]} expected={r["expected"]}')
     check("live chicken aggregated across 4 placements then priced at actual weight", r["chickenQty"] == 2650 and abs(r["chickenLiveCost"] - (r["chickenQty"]/1000*r["w"]["matchedData"]["packPrice"])) < 0.01, f'qty={r["chickenQty"]} cost={r["chickenLiveCost"]}')
     check("victory totalCart equals summed live purchase costs", abs(r["vicTotal"] - r["estSum"]) < 0.05, f'{r["vicTotal"]} vs {r["estSum"]}')

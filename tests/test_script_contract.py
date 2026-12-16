@@ -63,22 +63,48 @@ class T(unittest.TestCase):
         with self.assertRaises(fp.FeedError): fp.select_ref([FileRef(chain="x", name="pricefull-039", file_type=FileType.PRICE_FULL, url="u", store_id="039", published_at=None)], "039")
 
     def test_pack_derivation_never_guesses(self):
-        self.assertIsNone(fp.derive_pack(item("1", "מוצר ללא גודל", "5", None, "0", "1 יח'")) or None) if False else None
+        self.assertIsNone(fp.derive_pack(item("1", "מוצר ללא גודל", "5", None, "0", "1 יח'")))
         self.assertEqual(fp.derive_pack(item("1", "ביצים 18יח גדול", "21", "יח'", "1", "1 יח'"))["qty"], 18.0)
         self.assertIsNone(fp.derive_pack(item("1", "שמן 500 מל", "9", 'מ"ל', "750", '100 מ"ל')))  # feed 750 vs name 500: reject
+        self.assertIsNone(fp.derive_pack(item("1", "רוטב 500 מל", "9", "גרם", "500", "100 גרם")))  # g vs ml unit-family disagreement: reject
+
+    def test_same_product_name_normalizes_whitespace_differences(self):
+        self.assertTrue(fp.same_product_name('אורז בסמטי 1קג רמילוי', 'אורז בסמטי 1 ק"ג רמי לוי'))
+        self.assertFalse(fp.same_product_name('חלב טרי 3%', 'יוגורט תות 3%'))
+
+    def test_atomic_write_bare_filename_and_cleanup(self):
+        orig = os.getcwd()
+        with tempfile.TemporaryDirectory() as d:
+            try:
+                os.chdir(d)
+                fp.atomic_write("bare.json", {"ok": True})
+                with open("bare.json", encoding="utf-8") as f:
+                    self.assertEqual(json.load(f), {"ok": True})
+                self.assertFalse(os.path.exists("bare.json.tmp"))
+                with self.assertRaises(TypeError):
+                    fp.atomic_write("bad.json", {"bad": object()})
+                self.assertFalse(os.path.exists("bad.json.tmp"))
+            finally:
+                os.chdir(orig)
 
     def test_failure_exit_preserves_old_prices(self):
         with tempfile.TemporaryDirectory() as d:
-            pp = os.path.join(d, "prices.json"); open(pp, "w").write('{"keep":"me"}')
-            mp = os.path.join(d, "m.json"); open(mp, "w").write(json.dumps({"schema": "grocery-blueprint-mappings/1", "pins": {}}))
+            pp = os.path.join(d, "prices.json")
+            with open(pp, "w", encoding="utf-8") as f: f.write('{"keep":"me"}')
+            mp = os.path.join(d, "m.json")
+            with open(mp, "w", encoding="utf-8") as f: f.write(json.dumps({"schema": "grocery-blueprint-mappings/1", "pins": {}}))
             def boom(chain, store): raise fp.FeedError("simulated outage")
             rc = fp.run(["rami-levy"], prices_path=pp, cand_path=os.path.join(d, "c.json"), mappings_path=mp, fetch=boom)
-            self.assertEqual(rc, 1); self.assertEqual(open(pp).read(), '{"keep":"me"}')
+            self.assertEqual(rc, 1)
+            with open(pp, encoding="utf-8") as f: self.assertEqual(f.read(), '{"keep":"me"}')
 
     def test_bad_mapping_chain_key_rejected(self):
         with tempfile.TemporaryDirectory() as d:
-            mp = os.path.join(d, "m.json"); open(mp, "w").write(json.dumps({"schema": "grocery-blueprint-mappings/1", "pins": {"X": {"rami_levy": {}}}}))
+            mp = os.path.join(d, "m.json")
+            with open(mp, "w", encoding="utf-8") as f: f.write(json.dumps({"schema": "grocery-blueprint-mappings/1", "pins": {"X": {"rami_levy": {}}}}))
             with self.assertRaises(ValueError): fp.load_mappings(mp)
+            with open(mp, "w", encoding="utf-8") as f: f.write(json.dumps({"schema": "grocery-blueprint-mappings/1", "pins": {"X": {"tiv-taam": {"item_code": "1", "pinned_name": "a"}}}}))
+            self.assertIn("tiv-taam", fp.load_mappings(mp)["X"])
 
     def test_unrequested_and_failed_chains_keep_entries_and_original_dates(self):
         """v9 regression: refreshing a subset of chains erased the others. They must be kept with their OWN published_at."""
