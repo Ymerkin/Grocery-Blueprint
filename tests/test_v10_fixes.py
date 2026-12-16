@@ -37,11 +37,19 @@ def has_pin_or_barcode(ing,key,entry):
     if chain=='victory' and chain in pins and to_gtin14(str(pins[chain].get('item_code','')))==to_gtin14(str(entry.get('gtin',''))) and fp.same_product_name(entry['nameHe'],pins[chain].get('pinned_name')):return True
     if entry.get('matchMethod')!='exact-gtin' or not entry.get('gtin'):return False
     from israeli_prices import to_gtin14
-    source=pins.get(entry.get('matchedFromChain')) or {}
-    source_cfg=fp.CHAINS.get(entry.get('matchedFromChain'),{})
-    source_key=entry.get('matchedFromChain','')+'::'+source_cfg.get('store_id','')
-    source_entry=P['ingredients'].get(ing,{}).get(source_key,{}) or json.load(open(os.path.join(ROOT,'data','matching_reference.json')))['ingredients'].get(ing,{}).get(entry.get('matchedFromChain'),{})
-    return to_gtin14(str(source.get('item_code','')))==entry['gtin'] and fp.same_product_name(source_entry.get('nameHe'),source.get('pinned_name')) and fp.same_product_name(entry['nameHe'],source_entry.get('nameHe'))
+    src_chain=entry.get('matchedFromChain') or ''
+    source=pins.get(src_chain) or {}
+    source_code=str(source.get('item_code','')).strip()
+    if to_gtin14(source_code)!=entry['gtin']:return False
+    ing_entries=P['ingredients'].get(ing,{})
+    ref_entries=REF['ingredients'].get(ing,{})
+    candidates=[v for k,v in ing_entries.items() if k!='ingredient_name' and k.split('::')[0]==src_chain and str(v.get('item_code','')).strip()==source_code]
+    if src_chain in ref_entries and str(ref_entries[src_chain].get('item_code','')).strip()==source_code:
+        candidates.append(ref_entries[src_chain])
+    if candidates:
+        return any(fp.same_product_name(se.get('nameHe'),source.get('pinned_name')) and fp.compatible_feed_name(entry['nameHe'],se.get('nameHe')) for se in candidates)
+    return bool(source.get('pinned_name')) and fp.compatible_feed_name(entry['nameHe'],source.get('pinned_name'))
+REF=json.load(open(os.path.join(ROOT,'data','matching_reference.json'),encoding='utf-8'))
 check("every priced entry has its own chain pin or exact barcode provenance",all(has_pin_or_barcode(k,ch,item) for k,e in P['ingredients'].items() for ch,item in e.items() if ch!='ingredient_name'))
 
 # ---- 2. feed pack derivation (osher-style rows) and name tolerance

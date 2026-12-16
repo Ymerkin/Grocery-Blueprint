@@ -115,8 +115,72 @@ class FailureSafety(unittest.TestCase):
                 (root/name).write_text(json.dumps(d))
             with patch.object(ss,'ROOT',root),patch.object(ss.subprocess,'run',side_effect=subprocess.TimeoutExpired('synthetic',1)):
                 rc=ss.run()
-            new=json.loads((root/'prices.json').read_text());self.assertEqual(rc,1);self.assertEqual(new['metadata']['chains']['rami-levy::039']['priced_count'],1);self.assertEqual(new['metadata']['chains']['rami-levy::039']['published_at'],'2020-01-01T00:00:00Z');self.assertIn('rami-levy::039',new['ingredients']['rice']);self.assertNotIn('rami-levy::039',new['ingredients']['bad']);self.assertEqual(new['sync_status']['rami-levy::039']['status'],'failed')
+            new=json.loads((root/'prices.json').read_text());self.assertEqual(rc,1);self.assertEqual(new['metadata']['chains']['rami-levy::039']['priced_count'],1);self.assertEqual(new['metadata']['chains']['rami-levy::039']['published_at'],'2020-01-01T00:00:00Z');self.assertIn('rami-levy::039',new['ingredients']['rice']);self.assertNotIn('bad',new['ingredients']);self.assertEqual(new['sync_status']['rami-levy::039']['status'],'failed')
     def test_nonfinite_feed_numbers_are_never_prices(self):
         for v in ['NaN','Infinity','-Infinity']:self.assertIsNone(fp.dnum(v))
+    def test_store_key_and_shard_filename_reject_traversal_and_metacharacters(self):
+        self.assertEqual(ss.store_key('rami-levy','039'),'rami-levy::039')
+        self.assertEqual(ss.shard_filename('rami-levy::039'),'rami-levy--039.json')
+        for bad_chain,bad_sid in [('../evil','001'),('rami-levy','../etc'),('rami-levy',"1';id"),('RAMI','001'),('rami-levy','')]:
+            with self.assertRaises(ValueError):ss.store_key(bad_chain,bad_sid)
+        for bad_key in ['../evil::001','rami-levy::../etc',"rami-levy::1';id",'not-a-key']:
+            with self.assertRaises(ValueError):ss.shard_filename(bad_key)
+    def test_physical_branch_falls_back_to_gtin_when_chain_pin_missing_in_branch(self):
+        # Chain has a local pin code '1111' absent from branch 712, but branch 712 carries the canonical GTIN from another chain.
+        pin_rami={'item_code':'1111','pinned_name':NAME,'selected_by':'assistant'}
+        pin_shuf={'item_code':CODE,'pinned_name':NAME,'selected_by':'assistant'}
+        maps={'pins':{'Rice':{'rami-levy':pin_rami,'shufersal':pin_shuf}}}
+        old={'ingredients':{'rice':{'ingredient_name':'Rice','shufersal::413':{'item_code':CODE,'nameHe':NAME,'gtin':ss.safe_gtin(CODE),'packQty':1000,'packUnit':'g','isWeighted':False}}}}
+        branch={'store_id':'712','name':'GIVAT SHMUEL','kind':'physical','address':'TEST'}
+        can=ss.canonical_products(old,maps,set())
+        d,probs=ss.prices_for_store('rami-levy',branch,feed([make_item(code=CODE)]),maps,can,set())
+        self.assertEqual(d['ingredients']['rice']['rami-levy::712']['matchMethod'],'exact-gtin')
+        self.assertFalse(probs)
+        # When neither the chain-local pin nor a canonical GTIN matches, missing-code problem is still reported.
+        d2,probs2=ss.prices_for_store('rami-levy',branch,feed([make_item(code=barcode('729999999999'))]),maps,can,set())
+        self.assertFalse(d2['ingredients'])
+        self.assertTrue(any('1111' in p for p in probs2))
+    def test_catalog_city_word_boundary_and_pharmacy(self):
+        import types
+        with tempfile.TemporaryDirectory() as td:
+            root=Path(td);(root/'data'/'directories').mkdir(parents=True)
+            loc={'240':{'n':'יקנעם עילית','e':'Yokneam Illit','lat':32.66,'lon':35.11},
+                 '1200':{'n':'מודיעין-מכבים-רעות','e':'Modiin','lat':31.90,'lon':35.01},
+                 '303':{'n':'דן','e':'Dan','lat':33.24,'lon':35.65},
+                 '846':{'n':'שפר','e':'Shefer','lat':32.94,'lon':35.43}}
+            (root/'data'/'localities.json').write_text(json.dumps(loc,ensure_ascii=False))
+            (root/'data'/'directories'/'super-sapir.json').write_text(json.dumps({'stores':[
+                {'store_id':'1','name':'סניף יקנעם','city':'','address':'רחוב הירדן 12 יקנעם'},
+                {'store_id':'2','name':'מודיעין ישפרו','city':'','address':'ישפרו סנטר מודיעין'},
+                {'store_id':'3','name':'וולט פארם ברושים','city':'תל אביב','address':'ברושים 5'},
+            ]},ensure_ascii=False))
+            fake_chain=types.SimpleNamespace(slug='super-sapir',name='Super Sapir',name_he='סופר ספיר',sector='supermarket',portal_url='https://invalid.test')
+            with patch.object(ss,'ROOT',root),patch.object(ss,'list_chains',return_value=[fake_chain]):
+                cat=ss.catalog(use_cached=True)
+            self.assertEqual(cat['stores']['super-sapir::001']['city'],'יקנעם עילית')
+            self.assertEqual(cat['stores']['super-sapir::002']['city'],'מודיעין-מכבים-רעות')
+            self.assertEqual(cat['stores']['super-sapir::003']['kind'],'pharmacy')
+    def test_shard_publish_quarantines_preserved_shards_and_prunes_excluded(self):
+        with tempfile.TemporaryDirectory() as td:
+            root=Path(td);sdir=root/'shards';sdir.mkdir()
+            kept_shard={'metadata':{'version':'3','chains':{'rami-levy::712':{'chain':'rami-levy','store_id':'712','priced_count':2}}},
+                        'ingredients':{'rice':{'ingredient_name':'Rice','rami-levy::712':{'item_code':CODE,'packPrice':10}},
+                                       'bad':{'ingredient_name':'Bad','rami-levy::712':{'item_code':'999','packPrice':5}}}}
+            (sdir/'rami-levy--712.json').write_text(json.dumps(kept_shard))
+            (sdir/'super-sapir--6002.json').write_text(json.dumps({'metadata':{'version':'3','chains':{'super-sapir::6002':{'chain':'super-sapir','store_id':'6002','priced_count':1}}},'ingredients':{}}))
+            (sdir/'index.json').write_text(json.dumps({'version':'3','stores':{'rami-levy::712':{'file':'rami-levy--712.json','priced_count':2},'super-sapir::6002':{'file':'super-sapir--6002.json','priced_count':1}}}))
+            (root/'quarantine.json').write_text(json.dumps({'items':[{'ingredient':'Bad','chain':'rami-levy','item_code':'999'}]}))
+            (root/'stores.json').write_text(json.dumps({'stores':{'rami-levy::712':{'chain':'rami-levy','store_id':'712','kind':'physical'},'super-sapir::6002':{'chain':'super-sapir','store_id':'6002','kind':'pharmacy'}}}))
+            (root/'store_config.json').write_text(json.dumps({'national_chains':['rami-levy','super-sapir'],'excluded_chains':[],'refresh_stores':[]}))
+            with patch.object(ss,'ROOT',root):
+                ss.shard_publish([root/'empty_in'])
+            idx=json.loads((sdir/'index.json').read_text())
+            self.assertIn('rami-levy::712',idx['stores'])
+            self.assertNotIn('super-sapir::6002',idx['stores'])
+            self.assertFalse((sdir/'super-sapir--6002.json').exists())
+            reloaded=json.loads((sdir/'rami-levy--712.json').read_text())
+            self.assertNotIn('bad',reloaded['ingredients'])
+            self.assertEqual(reloaded['metadata']['chains']['rami-levy::712']['priced_count'],1)
+            self.assertEqual(idx['stores']['rami-levy::712']['priced_count'],1)
 
 if __name__=='__main__':unittest.main()

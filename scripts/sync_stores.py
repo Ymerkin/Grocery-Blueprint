@@ -3,7 +3,7 @@
 Only configured stores are polled; catalog-only stores are explicitly unpriced.
 All network workers have a wall-clock deadline. Existing timestamps survive failures.
 """
-import argparse, copy, hashlib, json, subprocess, sys, tempfile
+import argparse, copy, hashlib, json, re, subprocess, sys, tempfile
 from pathlib import Path
 from datetime import datetime, timezone
 from concurrent.futures import ThreadPoolExecutor
@@ -11,12 +11,19 @@ from zoneinfo import ZoneInfo
 import fetch_prices as fp
 from israeli_prices import list_chains, get_stores, FileType, get_adapter, list_files, parse, to_gtin14
 ROOT=Path(__file__).resolve().parents[1]
+VALID_CHAIN_RE=re.compile(r'^[a-z0-9-]+$')
+VALID_SID_RE=re.compile(r'^[0-9]+$')
+VALID_KEY_RE=re.compile(r'^[a-z0-9-]+::[0-9]+$')
 
 def read(path, default=None):
     try:return json.loads(Path(path).read_text())
     except FileNotFoundError:return default
 
-def store_key(chain, sid):return chain+'::'+str(sid).zfill(3)
+def store_key(chain, sid):
+    ch=str(chain or '').strip(); s=str(sid if sid is not None else '').strip()
+    if not VALID_CHAIN_RE.fullmatch(ch) or not VALID_SID_RE.fullmatch(s):
+        raise ValueError(f'invalid store identity: chain={chain!r}, store_id={sid!r}')
+    return ch+'::'+s.zfill(3)
 
 def safe_gtin(code, weighted=False):
     if weighted:return None
@@ -59,16 +66,18 @@ def canonical_products(old, mappings, quarantine):
 
 def prices_for_store(chain, store, feed, mappings, canonical, quarantine):
     key=store_key(chain,store['store_id']); local={}; origins={}
-    by_gt={}
+    by_gt={}; feed_codes=set()
     for it in feed['items']:
+        feed_codes.add(str(it.item_code).strip())
         gt=safe_gtin(it.item_code,it.is_weighted)
         if gt:by_gt.setdefault(gt,[]).append(it)
     for ing,per in mappings['pins'].items():
         explicit=per.get(chain)
-        # Chain-local codes are permitted only within their own chain. Names and packs still validate.
-        if explicit and (explicit.get('approved_by_user') or str(explicit.get('selected_by') or '').startswith('assistant')):
-            if (ing.lower().strip(),chain,str(explicit.get('item_code'))) not in quarantine:
-                local.setdefault(ing,{})[key]=copy.deepcopy(explicit)
+        explicit_valid=bool(explicit and (explicit.get('approved_by_user') is True or str(explicit.get('selected_by') or '').startswith('assistant')) and (ing.lower().strip(),chain,str(explicit.get('item_code','')).strip()) not in quarantine)
+        # Chain-local codes take precedence when present in this branch's feed. If a physical branch does
+        # not stock the chain's primary pin code, allow validated cross-store exact-GTIN seeds as fallback.
+        if explicit_valid and str(explicit.get('item_code','')).strip() in feed_codes:
+            local.setdefault(ing,{})[key]=copy.deepcopy(explicit)
         if key in local.get(ing,{}):continue
         for seed in canonical.get(ing,[]):
             matches=by_gt.get(seed['gtin'],[])
@@ -88,11 +97,20 @@ def prices_for_store(chain, store, feed, mappings, canonical, quarantine):
             if not pk:
                 pin['gtin_identical_pack']={'qty':src_qty,'unit':src['packUnit'],'from_chain':seed['source_chain'],'from_code':str(seed['entry']['item_code'])}
             local.setdefault(ing,{})[key]=pin;origins[ing]=(seed['source_chain'],seed['gtin']);break
+        if key not in local.get(ing,{}) and explicit_valid:
+            # Keep the missing chain-local pin so build_prices still reports the missing-code warning.
+            local.setdefault(ing,{})[key]=copy.deepcopy(explicit)
+    prev_chain_entry=fp.CHAINS.get(key); prev_quarantined=fp.QUARANTINED
     fp.CHAINS[key]={'store_id':store['store_id'],'store_name':store['name']}
     fp.QUARANTINED={(i,key,c) for i,ch,c in quarantine if ch==chain}
-    data,warnings=fp.build_prices({key:feed},local)
-    cap=(mappings.get('capacity_basis') or {}).get('ingredients') or []
-    warnings+=fp.apply_capacity_basis(data,local,cap)
+    try:
+        data,warnings=fp.build_prices({key:feed},local)
+        cap=(mappings.get('capacity_basis') or {}).get('ingredients') or []
+        warnings+=fp.apply_capacity_basis(data,local,cap)
+    finally:
+        if prev_chain_entry is None:fp.CHAINS.pop(key,None)
+        else:fp.CHAINS[key]=prev_chain_entry
+        fp.QUARANTINED=prev_quarantined
     for ing,e in data['ingredients'].items():
         item=e.get(key)
         if item and e['ingredient_name'] in origins:
@@ -145,23 +163,34 @@ def worker(chain,sid,path,promos=True):
 def catalog(use_cached=False):
     prev=read(ROOT/'stores.json',{});stores={};statuses={}
     loc=read(ROOT/'data/localities.json',{})
-    # Longest-first locality names plus common feed spellings (CBS uses קריית/נהרייה/כפ\u05e8 forms that
-    # chains shorten). A store's city is resolved from its CBS city_code first, then from a locality
+    # Longest-first locality names plus common feed spellings (CBS uses קריית/נהרייה/יקנעם עילית forms that
+    # chains shorten). A store's city is resolved from its CBS city_code first, then from a whole-word locality
     # name appearing in the branch name/address. Unresolvable stores keep an empty city (honest).
-    names=sorted((v['n'] for v in loc.values()),key=len,reverse=True)
+    by_name={v['n']:v for v in loc.values()}
+    names=sorted(by_name,key=len,reverse=True)
     variants={}
     for n in names:
         if 'קריית' in n:variants[n.replace('קריית','קרית')]=n
         if 'נהרייה' in n:variants['נהריה']=n
+    for alias,canon in [
+        ('מודיעין','מודיעין-מכבים-רעות'),
+        ('יוקנעם','יקנעם עילית'),
+        ('יקנעם','יקנעם עילית'),
+        ('טירת הכרמל','טירת כרמל'),
+        ('גבעת עדה','בנימינה-גבעת עדה'),
+        ('בנימינה','בנימינה-גבעת עדה'),
+    ]:
+        if canon in by_name:variants[alias]=canon
     allnames=sorted(set(names)|set(variants),key=len,reverse=True)
+    name_pats=[(n,re.compile(r'(?<![\u0590-\u05ff])'+re.escape(n)+r'(?![\u0590-\u05ff])')) for n in allnames]
     def resolve_city(name,address,city_code):
         cc=str(city_code or '').strip().lstrip('0') or '0'
         if cc in loc:
             L=loc[cc];return L['n'],L['e'],L['lat'],L['lon']
         hay=(name or '')+' '+(address or '')
-        for n in allnames:
-            if n in hay:
-                canon=variants.get(n,n);L=loc.get(next((k for k,v in loc.items() if v['n']==canon),''),None)
+        for n,pat in name_pats:
+            if pat.search(hay):
+                canon=variants.get(n,n);L=by_name.get(canon)
                 if L:return L['n'],L['e'],L['lat'],L['lon']
         return '','',None,None
     for c in list_chains(implemented_only=True):
@@ -180,13 +209,16 @@ def catalog(use_cached=False):
             counts={}
             for s in rows:counts[s['store_id']]=counts.get(s['store_id'],0)+1
             for s in rows:
-                if counts[s['store_id']]>1:continue # ambiguous identity needs sub-chain support first
+                sid=str(s.get('store_id','') or '').strip()
+                if counts[s['store_id']]>1 or not VALID_SID_RE.fullmatch(sid):continue # ambiguous or malformed identity
                 name=s.get('name') or c.name_he;online=s.get('store_type')==2 or any(w in name.lower() for w in ['online','אונליין','אינטרנט'])
-                key=store_key(c.slug,s['store_id'])
+                key=store_key(c.slug,sid)
                 city=s.get('city') or '';city_code=city if city.isdigit() else None;city='גבעת שמואל' if city=='681' else ('' if city.isdigit() else city) # verified city 681 from explicit local branch records
                 rcity,rcity_en,rlat,rlon=resolve_city(name,s.get('address'),city_code)
                 if not city:city=rcity # feed-stated city wins; resolved locality fills the gaps
-                stores[key]={'key':key,'chain':c.slug,'chain_name':c.name,'chain_name_he':c.name_he,'store_id':s['store_id'],'name':name,'address':s.get('address') or '', 'city':city,'city_en':rcity_en,'lat':rlat,'lon':rlon,'kind':'online' if online else 'physical','directory_source':c.portal_url,'city_code':city_code}
+                is_pharm=(c.slug=='shufersal' and s.get('sub_chain_name')=='Be') or ('פארם' in name)
+                kind='pharmacy' if is_pharm else ('online' if online else 'physical')
+                stores[key]={'key':key,'chain':c.slug,'chain_name':c.name,'chain_name_he':c.name_he,'store_id':sid,'name':name,'address':s.get('address') or '', 'city':city,'city_en':rcity_en,'lat':rlat,'lon':rlon,'kind':kind,'directory_source':c.portal_url,'city_code':city_code}
                 if c.slug=='shufersal' and s.get('sub_chain_name')=='Be':stores[key].update(chain_name='Be pharmacy (Shufersal feed)',chain_name_he='Be פארם',kind='pharmacy')
         except Exception as e:
             statuses[c.slug]={'name':c.name,'nameHe':c.name_he,'status':'unavailable','reason':str(e),'source':c.portal_url}
@@ -214,7 +246,7 @@ def run(only=None):
     selected=only or config['refresh_stores']
     def one(key):
         if key not in cat['stores']:return key,None,'Not in verified directory'
-        c=cat['stores'][key];dest=ROOT/'data/stores'/f'{key.replace("::","--")}.json'
+        c=cat['stores'][key];dest=ROOT/'data/stores'/shard_filename(key)
         dest.parent.mkdir(parents=True,exist_ok=True)
         try:
             p=subprocess.run([sys.executable,__file__,'--worker',c['chain'],c['store_id'],str(dest)],capture_output=True,text=True,timeout=config.get('store_timeout_seconds',110))
@@ -232,22 +264,26 @@ def run(only=None):
             print(key,'OK',data['metadata']['chains'][key]['priced_count'],'priced',data['promotions'][key]['status'],'promos',flush=True)
     # quarantine also applies to preserved data
     quarantine=fp.load_quarantine(str(ROOT/'quarantine.json'))
-    for ing,e in out['ingredients'].items():
+    for ing,e in list(out['ingredients'].items()):
         for key in list(e):
             if key=='ingredient_name':continue
             chain=key.split('::')[0]
             if (ing,chain,str(e[key]['item_code'])) in quarantine:del e[key]
+        if not any(k!='ingredient_name' for k in e):del out['ingredients'][ing]
     for key,meta in out['metadata']['chains'].items():meta['priced_count']=sum(key in e for e in out['ingredients'].values())
     fp.atomic_write(str(ROOT/'prices.json'),out)
     return 1 if selected and all(s['status']=='failed' for s in out['sync_status'].values()) else 0
 
-def shard_filename(key):return key.replace('::','--')+'.json'
+def shard_filename(key):
+    if not VALID_KEY_RE.fullmatch(str(key or '')):
+        raise ValueError(f'invalid store key: {key!r}')
+    return key.replace('::','--')+'.json'
 
 def national_stores(cat,config):
     """Every non-pharmacy directory store of a national chain that is not a core connected store.
     Excluded chains (victory, city-market) are never returned: directory-only, no claims."""
     chains=set(config.get('national_chains') or [])-set(config.get('excluded_chains') or [])
-    core=set(config['refresh_stores'])
+    core=set(config.get('refresh_stores') or [])
     return sorted(k for k,s in cat['stores'].items() if s['chain'] in chains and s.get('kind')!='pharmacy' and k not in core)
 
 def shard_plan(out_path=None):
@@ -296,10 +332,28 @@ def run_shards(only,workers,outdir):
     # A job-level failure must kill the whole run and skip publishing, which is exactly wrong for an all-fail group.
     return 0
 
+def _apply_quarantine_to_shard(data, key, quarantine):
+    changed=False; chain=key.split('::')[0]
+    ings=data.get('ingredients') or {}
+    for ing in list(ings):
+        e=ings.get(ing)
+        if not isinstance(e,dict) or key not in e:continue
+        if (str(ing).lower().strip(),chain,str(e[key].get('item_code','')).strip()) in quarantine:
+            del e[key]; changed=True
+            if not any(k!='ingredient_name' for k in e):del ings[ing]
+    if changed:
+        m=(data.get('metadata',{}).get('chains') or {}).get(key)
+        if isinstance(m,dict):m['priced_count']=sum(1 for e in ings.values() if isinstance(e,dict) and key in e)
+    return changed
+
 def shard_publish(indirs):
     """Merge fetched shard output dirs into the repo's shards/ and rebuild shards/index.json. A failed store keeps
-    its previous dated shard, marked failed in the index; a store with no shard at all is recorded as failed only."""
+    its previous dated shard, marked failed in the index; a store with no shard at all is recorded as failed only.
+    Quarantine is enforced across both fresh and preserved shards, and removed/excluded stores are pruned."""
     results={}
+    quarantine=fp.load_quarantine(str(ROOT/'quarantine.json'))
+    cat=read(ROOT/'stores.json'); config=read(ROOT/'store_config.json')
+    allowed=set(national_stores(cat,config)) if (cat and config and cat.get('stores')) else None
     for d in indirs:
         d=Path(d)
         rj=d/'results.json'
@@ -310,10 +364,14 @@ def shard_publish(indirs):
             if not data or str(data.get('metadata',{}).get('version'))!='3':continue
             keys=[k for k in data.get('metadata',{}).get('chains',{})]
             if len(keys)!=1:continue
-            dest=ROOT/'shards'/f.name;dest.parent.mkdir(parents=True,exist_ok=True)
+            key=keys[0]
+            if allowed is not None and key not in allowed:continue
+            if quarantine:_apply_quarantine_to_shard(data,key,quarantine)
+            dest=ROOT/'shards'/shard_filename(key);dest.parent.mkdir(parents=True,exist_ok=True)
             fp.atomic_write(str(dest),data)
     index={'version':'1','checked_at':datetime.now(timezone.utc).isoformat(),'stores':{}}
     sdir=ROOT/'shards'
+    sdir.mkdir(parents=True,exist_ok=True)
     if sdir.exists():
         for f in sorted(sdir.glob('*.json')):
             if f.name=='index.json':continue
@@ -322,9 +380,16 @@ def shard_publish(indirs):
             chains=data.get('metadata',{}).get('chains',{})
             if len(chains)!=1:continue
             key,m=next(iter(chains.items()))
+            if allowed is not None and key not in allowed:
+                f.unlink(missing_ok=True)
+                continue
+            if quarantine and _apply_quarantine_to_shard(data,key,quarantine):
+                fp.atomic_write(str(f),data)
+                m=data['metadata']['chains'][key]
             index['stores'][key]={'status':'ok','published_at':m.get('published_at'),'retrieved_at':m.get('retrieved_at'),'priced_count':m.get('priced_count'),'path':'shards/'+f.name,'bytes':f.stat().st_size}
     for key,r in results.items():
         if r['status']=='ok':continue
+        if allowed is not None and key not in allowed:continue
         if key in index['stores']:
             index['stores'][key].update(status='failed',reason=r.get('reason'),note='last refresh failed; keeping the dated snapshot')
         else:

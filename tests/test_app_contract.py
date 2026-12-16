@@ -36,12 +36,14 @@ def variant(name):
 def serve(prices):
     tmp = tempfile.mkdtemp()
     shutil.copy(os.path.join(ROOT, "index.html"), tmp)
-    if prices is not None: json.dump(prices, open(os.path.join(tmp, "prices.json"), "w", encoding="utf-8"))
+    if prices is not None:
+        with open(os.path.join(tmp, "prices.json"), "w", encoding="utf-8") as f:
+            json.dump(prices, f)
     class H(http.server.SimpleHTTPRequestHandler):
         def __init__(s, *a, **k): super().__init__(*a, directory=tmp, **k)
         def log_message(s, *a): pass
     srv = socketserver.TCPServer(("127.0.0.1", 0), H); threading.Thread(target=srv.serve_forever, daemon=True).start()
-    return srv
+    return srv, tmp
 
 
 fails = []
@@ -53,7 +55,7 @@ def check(label, cond, info=""):
 with sync_playwright() as p:
     b = p.chromium.launch(executable_path=CHROME, args=["--no-sandbox"])
     for name in ["fresh", "stale", "v1", "underscore", "empty", "partial", "missing"]:
-        srv = serve(None if name == "missing" else variant(name))
+        srv, tmp = serve(None if name == "missing" else variant(name))
         pg = b.new_page(viewport={"width": 1280, "height": 900}); errs = []
         pg.on("pageerror", lambda e: errs.append(str(e)))
         pg.goto("http://127.0.0.1:%d/index.html" % srv.server_address[1]); pg.wait_for_timeout(1500)
@@ -79,10 +81,12 @@ with sync_playwright() as p:
                 return (int(m.group(1)), int(m.group(2)), int(m.group(3))) if m else None
             rami_cov, shuf_cov = cov_of("Rami Levy Online (039)"), cov_of("Shufersal Online (413)")
             check("fresh: coverage Rami and Shufersal show actual + estimates with the plan denominator", rami_cov and shuf_cov and rami_cov[2] == nlines and shuf_cov[2] == nlines and rami_cov[0] >= 3 and shuf_cov[0] >= 3, st["cov"])
-            ex = pg.evaluate("(()=>{const l=getAggregatedGroceryList();const z=Object.values(l).find(i=>i.name==='Fresh Zucchini');const r=getIngredientPricing(z.name,z.qty,z.unit,1.0,'rami-levy');const c=getIngredientPricing('Fresh Chicken Breast',2500,'g',1.0,'rami-levy');return {z:r,c:c.purchaseCost,cm:c.matchedData&&c.matchedData.metadataSource}})()")
-            # Mapping growth (Nov 15): the user-approved zucchini pin (קישוא ירוק) prices per kg now.
-            check("fresh: zucchini priced per kg via approved pin", ex["z"]["isLiveMatch"] is True and ex["z"]["matchedData"]["packBasis"].startswith("sold loose by weight"), ex["z"])
-            check("fresh: chicken 2500g weighted @ NIS34.5/kg (today's feed price for the approved pin) = 86.25", abs(ex["c"] - 86.25) < 0.01, ex["c"])
+            ex = pg.evaluate("(()=>{const l=getAggregatedGroceryList();const z=Object.values(l).find(i=>i.name==='Fresh Zucchini');const r=getIngredientPricing(z.name,z.qty,z.unit,1.0,'rami-levy');const c=getIngredientPricing('Fresh Chicken Breast',2500,'g',1.0,'rami-levy');return {z:r,c:c.purchaseCost,cPack:c.matchedData&&c.matchedData.packPrice,cm:c.matchedData&&c.matchedData.metadataSource}})()")
+            if (fixture.get("conversions") or {}).get("fresh zucchini"):
+                check("fresh: zucchini priced per kg via approved pin", ex["z"]["isLiveMatch"] is True and ex["z"]["matchedData"]["packBasis"].startswith("sold loose by weight"), ex["z"])
+            else:
+                check("fresh: synthetic incompatible-unit zucchini pin stays unpriced", ex["z"]["isLiveMatch"] is False and "Incompatible units" in (ex["z"].get("unpricedReason") or ""), ex["z"])
+            check("fresh: chicken 2500g weighted charged at 2.5x per-kg feed price", ex["cPack"] and abs(ex["c"] - 2.5 * ex["cPack"]) < 0.01, ex)
             check("fresh: citation shows source file", "ItemCode=" in (ex["cm"] or "") and "published" in (ex["cm"] or ""), ex["cm"])
             txt = pg.evaluate("(document.getElementById('cartFootnotes')||{innerText:''}).innerText + ' ' + document.getElementById('supermarketPriceGrid').innerText")
             check("fresh: comparison/footnotes explain the same-basket line", "Same-basket" in txt, txt[:300])
@@ -94,7 +98,7 @@ with sync_playwright() as p:
             check("empty: not labelled published, reason explains review", not st["fresh"] and "reviewed" in (st["reason"] or ""), st)
         if name == "partial":
             check("partial: rami published, shufersal estimates only", st["rami"] and not st["shuf"] and "all estimates" in st["cov"], st)
-        pg.screenshot(path="/tmp/shot_%s.png" % name); pg.close(); srv.shutdown()
+        pg.screenshot(path="/tmp/shot_%s.png" % name); pg.close(); srv.shutdown(); shutil.rmtree(tmp, ignore_errors=True)
     b.close()
 print("FAILED: %s" % fails if fails else "ALL APP CONTRACT CHECKS PASSED")
 sys.exit(1 if fails else 0)

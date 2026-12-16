@@ -1,8 +1,8 @@
 """Local Chrome end-to-end checks. Uses shipped real snapshots; never modifies a retailer cart."""
-import http.server,json,shutil,socketserver,threading,sys
+import http.server,json,os,shutil,socketserver,tempfile,threading,sys
 from pathlib import Path
 from playwright.sync_api import sync_playwright
-ROOT=Path(__file__).resolve().parents[1];OUT=Path('/downloads/gb-store-review');OUT.mkdir(exist_ok=True)
+ROOT=Path(__file__).resolve().parents[1];OUT=Path(os.environ.get('GB_REVIEW_OUT') or Path(tempfile.gettempdir())/'gb-store-review');OUT.mkdir(parents=True,exist_ok=True)
 class H(http.server.SimpleHTTPRequestHandler):
     def __init__(self,*a,**k):super().__init__(*a,directory=str(ROOT),**k)
     def log_message(self,*a):pass
@@ -68,10 +68,11 @@ with sync_playwright() as p:
         pg.wait_for_function("document.getElementById('btnCompareNearMe').textContent!=='Locating...'", timeout=15000)
         r=pg.evaluate("""(()=>{const near=getCompareSelection().slice().sort();
           document.getElementById('btnCompareOnline').click();const online=getCompareSelection().slice().sort();
+          const expectedOnline=connectableStores().filter(k=>STORE_DIRECTORY.stores[k]?.kind==='online').sort();
           document.getElementById('btnCompareAll').click();const all=getCompareSelection().length;
-          return {near,online,all};})()""")
-        # Online quick select: every directory store of kind 'online' (grew with the national directory).
-        check(tag+' near me / online / all quick select',r['near']==['fresh-market::047','rami-levy::712','super-bareket::009','super-bareket::065'] and r['online']==sorted(['keshet-teamim::116','keshet-teamim::120','rami-levy::039','shufersal::413','shuk-hayir::304','shuk-hayir::305','shuk-hayir::309','shuk-hayir::311','shuk-hayir::312','shuk-hayir::319','super-sapir::034','tiv-taam::502','tiv-taam::503','tiv-taam::512','tiv-taam::514','tiv-taam::515','tiv-taam::519']) and r['all']==12,r)
+          return {near,online,expectedOnline,all};})()""")
+        # Online quick select: every connectable directory store of kind 'online' (grows as national shards succeed).
+        check(tag+' near me / online / all quick select',r['near']==['fresh-market::047','rami-levy::712','super-bareket::009','super-bareket::065'] and r['online']==r['expectedOnline'] and 'rami-levy::039' in r['online'] and 'shufersal::413' in r['online'] and len(r['online'])>=10 and r['all']==12,r)
         check(tag+' selection restored to all connected',pg.evaluate("comparedStoreConfigs().length===12"))
         pg.evaluate("switchTab('Pantry')")
         check(tag+' pantry staples are compact multi-column on phone',pg.evaluate("document.getElementById('pantryGridContainer').className.includes('grid-cols-2') && document.querySelector('#pantryGridContainer > div').className.includes('flex items-center')"))

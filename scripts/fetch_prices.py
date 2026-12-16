@@ -153,7 +153,7 @@ HEBREW_SEARCH_KEYWORDS = {
     "fresh mushrooms": ["פטריות"],
     "fresh parsley": ["פטרוזיליה"],
     "fresh ricotta cheese": ["ריקוטה"],
-    "fresh strawberries": ["תות", "תותים"],
+    "fresh strawberries": ["תות שדה", "תות", "תותים"],
     "fresh white cabbage": ["כרוב לבן", "כרוב"],
     "goat cheese log": ["גבינת עזים", "עזים"],
     "grated parmesan cheese": ["פרמזן"],
@@ -183,7 +183,6 @@ HEBREW_SEARCH_KEYWORDS = {
     "whole grain granola": ["גרנולה"],
     "za'atar herb blend": ["זעתר"],
     "matzo meal": ["קמח מצה"],
-    "fresh strawberries": ["תות שדה", "תותים"],
     "fresh or frozen blueberries": ["אוכמניות"],
     "fresh or ground ginger": ["ג'ינג'ר", "שורש גינגר", "גינגר"],
     "fresh sweet challah": ["חלה מתוקה"],
@@ -343,7 +342,10 @@ def derive_pack(item):
             flags.append("count not stated, assumed %g unit(s)" % structured[0])
             return {"qty": structured[0], "unit": "units", "basis": "feed quantity", "flags": flags}
         return None
-    if structured and nm and structured[1] == nm[1]:
+    if structured and nm:
+        if structured[1] != nm[1]:
+            flags.append("feed unit %s disagrees with name unit %s" % (structured[1], nm[1]))
+            return None
         if abs(structured[0] - nm[0]) <= 0.01 * nm[0]:
             return {"qty": structured[0], "unit": structured[1], "basis": "feed quantity and product name agree" if not osher_style else "feed quantity (osher-style uom)", "flags": flags}
         flags.append("feed quantity %g%s disagrees with name size %g%s" % (structured[0], structured[1], nm[0], nm[1]))
@@ -425,15 +427,31 @@ def build_candidates(feeds, ingredients):
 
 # ---------------------------------------------------------------- pricing
 
+def _allowed_mapping_chains():
+    allowed = set(CHAINS) | set(PRESERVE_CHAINS)
+    cfg_path = os.path.join(ROOT_DIR, "store_config.json")
+    try:
+        with open(cfg_path, encoding="utf-8") as fh:
+            cfg = json.load(fh)
+        allowed |= set(cfg.get("national_chains") or []) | set(cfg.get("excluded_chains") or [])
+        for k in (cfg.get("refresh_stores") or []):
+            if "::" in str(k):
+                allowed.add(str(k).split("::")[0])
+    except Exception:
+        pass
+    return allowed
+
+
 def load_mappings(path=MAPPINGS_FILE):
     with open(path, encoding="utf-8") as fh:
         data = json.load(fh)
     if data.get("schema") != "grocery-blueprint-mappings/1" or not isinstance(data.get("pins"), dict):
         raise ValueError("mappings.json must have schema 'grocery-blueprint-mappings/1' and a 'pins' object")
+    allowed = _allowed_mapping_chains()
     for ing, per in data["pins"].items():
         for chain in per:
-            if chain not in CHAINS and chain not in PRESERVE_CHAINS:
-                raise ValueError("unknown chain key %r in pin for %r (allowed: %s)" % (chain, ing, ", ".join(list(CHAINS) + list(PRESERVE_CHAINS))))
+            if chain not in allowed:
+                raise ValueError("unknown chain key %r in pin for %r (allowed: %s)" % (chain, ing, ", ".join(sorted(allowed))))
     return data["pins"]
 
 
@@ -448,11 +466,15 @@ def load_quarantine(path=QUARANTINE_FILE):
 
 
 def same_product_name(feed_name, pinned_name):
-    """Same product despite cosmetic feed changes: a leading '*מבצע*' (promotion) marker is ignored and a longer or
+    """Same product despite cosmetic feed changes: a leading '*מבצע*' (promotion) marker is ignored,
+    whitespace-only differences (e.g. '1קג רמילוי' vs '1 ק\"ג רמי לוי') are normalized, and a longer or
     shorter truncation of the same name is accepted. Any other change (a different product on the same code) is a mismatch."""
     strip = lambda t: norm_text(re.sub(r"^\s*\*[^*]*\*\s*", "", str(t or "")))
     a, b = strip(feed_name), strip(pinned_name)
     if a == b:
+        return True
+    ac, bc = a.replace(" ", ""), b.replace(" ", "")
+    if ac and ac == bc:
         return True
     short, long_ = (a, b) if len(a) <= len(b) else (b, a)
     return len(short) >= 8 and long_.startswith(short)
@@ -533,14 +555,15 @@ def build_prices(feeds, pins):
                 problems.append("%s | %s: name changed for code %s (pinned %r, feed %r) - re-review" % (chain, ing, code, pin.get("pinned_name"), it.name)); continue
             pk = derive_pack(it)
             gip = pin.get("gtin_identical_pack")
-            if not pk and gip and gip.get("qty") and gip.get("unit") in ("g", "ml", "units"):
+            gip_qty = dnum(gip.get("qty")) if isinstance(gip, dict) else None
+            if not pk and gip and gip_qty and gip_qty > 0 and gip.get("unit") in ("g", "ml", "units"):
                 # Set only by the cross-store exact-GTIN path after full identity validation: the barcode IS the
                 # pack, so when this feed row's pack cannot be parsed locally the validated source pack is adopted.
-                pk = {"qty": float(gip["qty"]), "unit": gip["unit"],
+                pk = {"qty": gip_qty, "unit": gip["unit"],
                       "basis": "pack adopted from GTIN-identical %s item %s (local feed pack underivable)" % (gip.get("from_chain"), gip.get("from_code")),
                       "flags": ["pack adopted via checksum-valid GTIN identity"]}
             price = dnum(it.price)
-            if not pk or not price or price <= 0:
+            if not pk or not price or price <= 0 or not pk.get("qty") or pk["qty"] <= 0:
                 problems.append("%s | %s: code %s has no derivable pack size or valid price" % (chain, ing, code)); continue
             override_note = None
             ov = pin.get("pack_override")
@@ -549,15 +572,16 @@ def build_prices(feeds, pins):
                 # derived pack quantity, and the pin must carry a status and evidence. Anything else is rejected, never guessed.
                 # allow_qty_change is only for a feed that reports '1 unit' where the same barcode (another chain) or the
                 # product name itself states the weight; it requires status source-verified and evidence naming that source.
-                qty_ok = abs(float(ov.get("qty", -1)) - pk["qty"]) < 1e-6 or (
-                    ov.get("allow_qty_change") is True and ov.get("status") == "source-verified" and float(ov.get("qty", 0)) > 0
+                ov_qty = dnum(ov.get("qty")) if isinstance(ov, dict) else None
+                qty_ok = ov_qty is not None and ov_qty > 0 and (abs(ov_qty - pk["qty"]) < 1e-6 or (
+                    ov.get("allow_qty_change") is True and ov.get("status") == "source-verified"
                     and (pk["unit"] == "units" or (pk["unit"] == ov.get("unit") and ("img.rami-levy.co.il/product/%s" % code in str(ov.get("evidence"))
-                    or str((pins.get(ing, {}).get(ov.get("same_barcode_chain"), {}) or {}).get("item_code")) == code))))
-                if (ov.get("unit") in ("g", "ml") and ov.get("status") in ("source-verified", "inferred") and ov.get("evidence")
+                    or str((pins.get(ing, {}).get(ov.get("same_barcode_chain"), {}) or {}).get("item_code")) == code)))))
+                if (isinstance(ov, dict) and ov.get("unit") in ("g", "ml") and ov.get("status") in ("source-verified", "inferred") and ov.get("evidence")
                         and qty_ok):
-                    override_note = {"from": "%g %s" % (pk["qty"], pk["unit"]), "to": "%g %s" % (float(ov["qty"]), ov["unit"]),
+                    override_note = {"from": "%g %s" % (pk["qty"], pk["unit"]), "to": "%g %s" % (ov_qty, ov["unit"]),
                                      "status": ov["status"], "evidence": ov["evidence"]}
-                    pk = dict(pk, qty=float(ov["qty"]), unit=ov["unit"], basis="unit relabelled by pin override (%s)" % ov["status"])
+                    pk = dict(pk, qty=ov_qty, unit=ov["unit"], basis="unit relabelled by pin override (%s)" % ov["status"])
                 else:
                     problems.append("%s | %s: pack_override on code %s rejected (needs unit g/ml, status, evidence and the same quantity as the feed)" % (chain, ing, code)); continue
             ref = feeds[chain]["ref"]
@@ -582,19 +606,21 @@ def apply_capacity_basis(prices, pins, ingredients):
     drained weight x tins in the pack, taken only from a pin's source-verified 'drained' record for that exact item code.
     A pin without one is dropped (unpriced), never inferred from another brand or chain. Gross weight stays as metadata."""
     unpriced = []
+    pins_lower = {str(k).lower().strip(): v for k, v in (pins or {}).items()}
     for ing in ingredients:
-        entry = prices["ingredients"].get(ing.lower().strip())
+        ing_k = str(ing).lower().strip()
+        entry = prices["ingredients"].get(ing_k)
         if not isinstance(entry, dict):
             continue
         for chain in [c for c in list(entry) if c in CHAINS or c in PRESERVE_CHAINS]:
             e = entry[chain]
-            pin = (pins.get(ing) or {}).get(chain) or {}
+            pin = (pins_lower.get(ing_k) or {}).get(chain) or {}
             d = pin.get("drained") or {}
             try:
                 per, n = float(d.get("per_unit_g")), int(d.get("units", 1))
             except (TypeError, ValueError):
                 per, n = 0.0, 0
-            ok = (per > 0 and n >= 1 and d.get("status") == "source-verified" and d.get("evidence")
+            ok = (math.isfinite(per) and per > 0 and n >= 1 and d.get("status") == "source-verified" and d.get("evidence")
                   and str(pin.get("item_code")) == str(e.get("item_code")))
             if not ok:
                 del entry[chain]
@@ -639,11 +665,19 @@ def write_review_md(path, cands):
 
 
 def atomic_write(path, obj):
-    d = os.path.dirname(path)
+    abs_path = os.path.abspath(str(path))
+    d = os.path.dirname(abs_path)
     fd, tmp = tempfile.mkstemp(dir=d, suffix=".tmp")
-    with os.fdopen(fd, "w", encoding="utf-8") as fh:
-        json.dump(obj, fh, ensure_ascii=False, indent=2)
-    os.replace(tmp, path)
+    try:
+        with os.fdopen(fd, "w", encoding="utf-8") as fh:
+            json.dump(obj, fh, ensure_ascii=False, indent=2)
+        os.replace(tmp, abs_path)
+    except Exception:
+        try:
+            os.unlink(tmp)
+        except OSError:
+            pass
+        raise
 
 
 def run(chains, prices_path=PRICES_FILE, cand_path=CANDIDATES_FILE, mappings_path=MAPPINGS_FILE, fetch=fetch_chain):
@@ -715,13 +749,16 @@ def run(chains, prices_path=PRICES_FILE, cand_path=CANDIDATES_FILE, mappings_pat
                     e = entry.get(ck) if isinstance(entry, dict) else None
                     pin = (pins.get(entry.get("ingredient_name", ikey)) or {}).get(ck) if e else None
                     ov = (pin or {}).get("pack_override")
-                    if (e and ov and not e.get("packOverride") and str(pin.get("item_code")) == str(e.get("item_code")) and e.get("packUnit") == "units"
+                    ov_qty = dnum(ov.get("qty")) if isinstance(ov, dict) else None
+                    if (e and isinstance(ov, dict) and ov_qty and ov_qty > 0 and not e.get("packOverride") and str(pin.get("item_code")) == str(e.get("item_code")) and e.get("packUnit") == "units"
                             and ov.get("unit") in ("g", "ml") and ov.get("status") == "source-verified" and ov.get("evidence")
-                            and (ov.get("allow_qty_change") is True or abs(float(ov["qty"]) - float(e["packQty"])) < 1e-6)):
-                        e["packOverride"] = {"from": "%g %s" % (e["packQty"], e["packUnit"]), "to": "%g %s" % (float(ov["qty"]), ov["unit"]),
+                            and (ov.get("allow_qty_change") is True or abs(ov_qty - float(e["packQty"])) < 1e-6)):
+                        e["packOverride"] = {"from": "%g %s" % (e["packQty"], e["packUnit"]), "to": "%g %s" % (ov_qty, ov["unit"]),
                                              "status": ov["status"], "evidence": ov["evidence"]}
-                        e["packQty"], e["packUnit"] = float(ov["qty"]), ov["unit"]
+                        e["packQty"], e["packUnit"] = ov_qty, ov["unit"]
                         e["packBasis"] = "unit relabelled by pin override (%s)" % ov["status"]
+                        if e.get("packPrice") is not None:
+                            e["unitPriceNorm"] = round(float(e["packPrice"]) / ov_qty, 5)
                 prices["metadata"]["chains"][ck]["priced_count"] = sum(1 for en in prices["ingredients"].values() if isinstance(en, dict) and ck in en)
                 print("[~] preserved %s: %d ingredient entries from previous prices.json (last published %s)" % (ck, kept, old_meta[ck].get("published_at")))
         except Exception as e:

@@ -5,7 +5,7 @@ For every cart-universe ingredient line with no pin, search the anchor chains' f
 catalogs and propose pins. A line is auto-pinned ONLY when the evidence is solid:
   - candidate carries a checksum-valid GTIN,
   - every required Hebrew term appears in the candidate name (token-overlap sanity),
-  - the same GTIN wins in at least two anchor chains (cross-chain identity check),
+  - at least three anchor chains yield a solid pick (valid GTIN, token-set agreement, or GTIN corroboration),
   - price inside the line's sane range.
 Bundles (lines that name two products, e.g. "soy sauce & ginger") are never auto-pinned: no single
 product is that line. They stay honest estimates.
@@ -13,17 +13,17 @@ Pins are written with selected_by='assistant-expand', approved_by_user=false, sa
 existing assistant pins (user delegation 2026-11-03), and everything is reported for review.
 
 Usage:
-  python3 scripts/expand_mappings.py --download     # refresh /tmp/catalogs from the anchor chains
-  python3 scripts/expand_mappings.py                # propose + auto-pin into mappings.json (dry-run with --dry)
+  python3 scripts/expand_mappings.py --download     # refresh local catalog cache from the anchor chains
+  python3 scripts/expand_mappings.py                # dry-run report (pass --write to update mappings.json)
 """
-import json, re, sys, unicodedata
+import json, os, re, sys, tempfile, unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import fetch_prices as fp  # noqa: E402
 
-CATDIR = Path("/tmp/catalogs")
+CATDIR = Path(tempfile.gettempdir()) / f"gb_catalogs_{os.getuid()}"
 # Anchor stores: the online/big-catalog branch per chain (same stores the core sync trusts).
 ANCHORS = {
     "shufersal": "413", "rami-levy": "039", "osher-ad": "032",
@@ -137,7 +137,7 @@ def gtin_valid(code):
     return gt
 
 def download_catalogs():
-    CATDIR.mkdir(exist_ok=True)
+    CATDIR.mkdir(mode=0o700, exist_ok=True)
     for chain, sid in ANCHORS.items():
         out = CATDIR / ("%s.json" % chain)
         feed = fp.fetch_chain(chain, sid, retries=3)
@@ -151,9 +151,9 @@ def download_catalogs():
                 "weighted": bool(getattr(it, "is_weighted", False)),
             })
         pa = getattr(feed["ref"], "published_at", None)
-        out.write_text(json.dumps({"chain": chain, "store": sid, "ref": feed["ref"].name,
+        fp.atomic_write(str(out), {"chain": chain, "store": sid, "ref": feed["ref"].name,
                                    "published_at": pa.isoformat() if pa else None,
-                                   "items": items}, ensure_ascii=False))
+                                   "items": items})
         print("[+] %s: %d items (%s)" % (chain, len(items), feed["ref"].name))
 
 def load_catalogs():
@@ -212,7 +212,6 @@ def match_line(spec, items):
         if not blocked:
             out.append(it)
     return out
-    return out
 
 def score(spec, it):
     """Prefer valid GTIN, shorter names (closer to the commodity), mid-range price."""
@@ -229,8 +228,12 @@ def app_universe():
     """All cart-line ingredient names the app can produce: recipes + pantry staples + Israeli catalog."""
     html = (ROOT / "index.html").read_text()
     def get_arr(var):
-        i = html.find(var); j = html.find("\n", i)
-        return json.loads(html[i:j].rstrip().rstrip(";")[len(var):])
+        i = html.find(var)
+        if i == -1:
+            raise ValueError("Could not locate %r in index.html" % var)
+        j = html.find("\n", i)
+        line = html[i:] if j == -1 else html[i:j]
+        return json.loads(line.rstrip().rstrip(";")[len(var):])
     universe = set()
     for r in get_arr("let RECIPES = "):
         for ing in r.get("ingredients", []):
@@ -291,7 +294,7 @@ def propose(write=False):
             best = max(by_name.values(), key=len) if by_name else {}
             if len(best) >= 3:
                 prices = [v["price"] for v in best.values()]
-                if max(prices) <= 2.5 * min(prices):
+                if min(prices) > 0 and max(prices) <= 2.5 * min(prices):
                     solid_chains = best
         if len(solid_chains) < 3:
             # GTIN corroboration across chains: feeds truncate Hebrew names, so a chain can stock
@@ -335,16 +338,16 @@ def propose(write=False):
             pins[line] = entry
             report["pinned"][line] = {c: v["name"] for c, v in per_chain.items()}
         else:
-            (report["weak"] if per_chain else report["no_match"])
             if per_chain:
                 report["weak"][line] = {c: v["name"] for c, v in per_chain.items()}
             else:
                 report["no_match"].append(line)
-    (Path("/tmp/expand_report.json")).write_text(json.dumps(report, ensure_ascii=False, indent=1))
+    CATDIR.mkdir(mode=0o700, exist_ok=True)
+    fp.atomic_write(str(CATDIR / "expand_report.json"), report)
     print("[*] auto-pinned: %d | weak (need review): %d | no match: %d | bundles kept as estimates: %d"
           % (len(report["pinned"]), len(report["weak"]), len(report["no_match"]), len(report["bundles_skipped"])))
     if write and report["pinned"]:
-        (ROOT / "mappings.json").write_text(json.dumps(mappings, ensure_ascii=False, indent=2) + "\n")
+        fp.atomic_write(str(ROOT / "mappings.json"), mappings)
         print("[+] mappings.json updated with %d new lines" % len(report["pinned"]))
     elif report["pinned"]:
         print("[*] dry run - mappings.json untouched (pass --write to apply)")

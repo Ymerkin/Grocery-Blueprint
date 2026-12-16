@@ -48,13 +48,14 @@ with sync_playwright() as p:
     r = pg.evaluate("""(() => { const base = getAggregatedGroceryList('rami-levy'); const bad = []; ['shufersal','osher-ad','yochananof','victory','carrefour'].forEach(ck => { const l = getAggregatedGroceryList(ck);
         if (Object.keys(l).join('|') !== Object.keys(base).join('|')) bad.push(ck + ' keys'); Object.keys(base).forEach(k => { if (!l[k] || l[k].qty !== base[k].qty || l[k].unit !== base[k].unit || l[k].isPantry !== base[k].isPantry) bad.push(ck + ' ' + k); }); }); return bad; })()""")
     check("same needed-basket lines, quantities, units and pantry flags at every chain", not r, r[:5])
-    # 5 pack rounding: an actual line costs whole packs; an estimate is the average of the other chains' whole-pack costs
-    r = pg.evaluate("""(() => { const out = {actual: 0, est: 0, bad: []}; PRICE_CHAINS.forEach(ck => { const l = getAggregatedGroceryList(ck);
+    # 5 pack rounding: an actual line costs whole packs; an estimate uses same-chain branches first, else cross-chain average
+    r = pg.evaluate("""(() => { const out = {actual: 0, est: 0, bad: []}; const allSrc = Object.keys(state.livePrices?.metadata?.chains || {}); PRICE_CHAINS.forEach(ck => { const l = getAggregatedGroceryList(ck); const ckN = normChainKey(ck), myCh = ckN.split('::')[0];
         Object.values(l).forEach(i => { if (i.isPantry || i.isCustom) return;
           if (i.priceSource === 'actual' && !i.matchedData.isWeighted) { out.actual++; const need = getIngredientPricing(i.name, i.qty, i.unit, 1.0, ck, 0).neededInPackUnit; const packs = Math.max(1, Math.ceil(need / i.matchedData.packQty - 1e-6)); if (Math.abs(i.storePrice - packs * i.matchedData.packPrice) > 0.011) out.bad.push(ck + ' actual ' + i.name); }
-          if (i.priceSource === 'estimate-chains') { out.est++; const o = PRICE_CHAINS.filter(c => c !== ck && isChainPublished(c)).map(c => getIngredientPricing(i.name, i.qty, i.unit, 1.0, c, 0)).filter(p => p.isLiveMatch);
-            const avg = Math.round(o.reduce((a, p) => a + p.purchaseCost, 0) / o.length * 100) / 100; if (Math.abs(avg - i.storePrice) > 0.011) out.bad.push(ck + ' est ' + i.name); } }); }); return out; })()""")
-    check("pack rounding: actual lines = whole packs x pack price (%d lines), estimates = average of other chains' whole-pack costs (%d lines)" % (r["actual"], r["est"]), not r["bad"] and r["actual"] > 20 and r["est"] > 0, r)
+          if (i.priceSource === 'estimate-chains') { out.est++; const same = [], other = []; allSrc.forEach(c => { if (c === ckN || !isChainPublished(c)) return; const p = getIngredientPricing(i.name, i.qty, i.unit, 1.0, c, 0); if (!p.isLiveMatch) return; (c.split('::')[0] === myCh ? same : other).push(p); });
+            const o = same.length ? same : other;
+            const avg = Math.round(o.reduce((a, p) => a + p.purchaseCost, 0) / o.length * 100) / 100; if (!o.length || Math.abs(avg - i.storePrice) > 0.011) out.bad.push(ck + ' est ' + i.name); } }); }); return out; })()""")
+    check("pack rounding: actual lines = whole packs x pack price (%d lines), estimates = same-chain-first or cross-chain average (%d lines)" % (r["actual"], r["est"]), not r["bad"] and r["actual"] > 20 and r["est"] > 0, r)
     # 6 pantry toggles never change the quantity set across chains and never enter totals
     r = pg.evaluate("""(() => { const bad = []; const before = calculateCartTotals('rami-levy').totalCart; PANTRY_STAPLES.forEach(p => { state.pantryState[p.id] = true; });
         ['rami-levy','shufersal','carrefour'].forEach(ck => { const l = getAggregatedGroceryList(ck); const t = calculateCartTotals(ck); let s = 0; Object.values(l).forEach(i => { if (!i.isPantry) s += Math.round(i.storePrice * 100); }); if (s !== Math.round(t.totalCart * 100)) bad.push(ck); });
@@ -183,4 +184,6 @@ with sync_playwright() as p:
     pg.screenshot(path="/tmp/shot_complete_cart.png", full_page=False)
     check("no page errors", not errs, errs)
     b.close()
+srv.shutdown()
+shutil.rmtree(tmp, ignore_errors=True)
 print("\nCOMPLETE CART FAILURES: %d" % len(fails)); sys.exit(1 if fails else 0)
