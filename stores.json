@@ -14,7 +14,7 @@
     "shefa-birkat-hashem::023",
     "super-yuda::241"
   ],
-  "checked_at": "2026-12-20T05:22:16.726802+00:00",
+  "checked_at": "2026-12-20T10:03:46.348455+00:00",
   "stores": {
     "shufersal::756": {
       "key": "shufersal::756",
@@ -15176,10 +15176,10 @@
       "store_id": "023",
       "name": "רמלה נאות שמיר",
       "address": "unknown",
-      "city": "שמיר",
-      "city_en": "Shamir",
-      "lat": 33.16671,
-      "lon": 35.65996,
+      "city": "רמלה",
+      "city_en": "Ramla",
+      "lat": 31.92776,
+      "lon": 34.8668,
       "kind": "physical",
       "directory_source": "https://shuk-hayir.binaprojects.com/Main.aspx",
       "city_code": "0"
@@ -18373,64 +18373,71 @@
     "rami-levy": {
       "name": "Rami Levy",
       "nameHe": "רמי לוי",
-      "status": "ok",
+      "status": "unavailable",
+      "reason": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/Grocery-Blueprint/Grocery-Blueprint/scripts/sync_stores.py', '--directory-worker', 'rami-levy', '/home/runner/work/Grocery-Blueprint/Grocery-Blueprint/data/directories/rami-levy.json']' timed out after 75 seconds",
       "source": "https://url.publishedprices.co.il/login"
     },
     "tiv-taam": {
       "name": "Tiv Taam",
       "nameHe": "טיב טעם",
-      "status": "ok",
+      "status": "unavailable",
+      "reason": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/Grocery-Blueprint/Grocery-Blueprint/scripts/sync_stores.py', '--directory-worker', 'tiv-taam', '/home/runner/work/Grocery-Blueprint/Grocery-Blueprint/data/directories/tiv-taam.json']' timed out after 75 seconds",
       "source": "https://url.publishedprices.co.il/login"
     },
     "yochananof": {
       "name": "Yochananof",
       "nameHe": "יוחננוף",
       "status": "unavailable",
-      "reason": "      ^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/israeli_prices/__init__.py\", line 104, in get_stores\n    return parse(adapter.download(ref))\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/israeli_prices/core/parse.py\", line 166, in parse\n    raise ParseError(f\"not valid XML: {exc}\") from exc\nisraeli_prices.exceptions.ParseError: not valid XML: syntax error: line 1, column 0\n",
+      "reason": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/Grocery-Blueprint/Grocery-Blueprint/scripts/sync_stores.py', '--directory-worker', 'yochananof', '/home/runner/work/Grocery-Blueprint/Grocery-Blueprint/data/directories/yochananof.json']' timed out after 75 seconds",
       "source": "https://url.publishedprices.co.il/login"
     },
     "osher-ad": {
       "name": "Osher Ad",
       "nameHe": "אושר עד",
       "status": "unavailable",
-      "reason": "^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/israeli_prices/__init__.py\", line 104, in get_stores\n    return parse(adapter.download(ref))\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/israeli_prices/core/parse.py\", line 166, in parse\n    raise ParseError(f\"not valid XML: {exc}\") from exc\nisraeli_prices.exceptions.ParseError: not valid XML: not well-formed (invalid token): line 1, column 8\n",
+      "reason": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/Grocery-Blueprint/Grocery-Blueprint/scripts/sync_stores.py', '--directory-worker', 'osher-ad', '/home/runner/work/Grocery-Blueprint/Grocery-Blueprint/data/directories/osher-ad.json']' timed out after 75 seconds",
       "source": "https://url.publishedprices.co.il/login"
     },
     "keshet-teamim": {
       "name": "Keshet Teamim",
       "nameHe": "קשת טעמים",
-      "status": "ok",
+      "status": "unavailable",
+      "reason": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/Grocery-Blueprint/Grocery-Blueprint/scripts/sync_stores.py', '--directory-worker', 'keshet-teamim', '/home/runner/work/Grocery-Blueprint/Grocery-Blueprint/data/directories/keshet-teamim.json']' timed out after 75 seconds",
       "source": "https://url.publishedprices.co.il/login"
     },
     "politzer": {
       "name": "Politzer",
       "nameHe": "פוליצר",
-      "status": "ok",
+      "status": "unavailable",
+      "reason": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/Grocery-Blueprint/Grocery-Blueprint/scripts/sync_stores.py', '--directory-worker', 'politzer', '/home/runner/work/Grocery-Blueprint/Grocery-Blueprint/data/directories/politzer.json']' timed out after 75 seconds",
       "source": "https://url.publishedprices.co.il/login"
     },
     "stop-market": {
       "name": "Stop Market",
       "nameHe": "סטופ מרקט",
-      "status": "ok",
+      "status": "unavailable",
+      "reason": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/Grocery-Blueprint/Grocery-Blueprint/scripts/sync_stores.py', '--directory-worker', 'stop-market', '/home/runner/work/Grocery-Blueprint/Grocery-Blueprint/data/directories/stop-market.json']' timed out after 75 seconds",
       "source": "https://url.publishedprices.co.il/login"
     },
     "fresh-market": {
       "name": "Fresh Market",
       "nameHe": "פרש מרקט",
-      "status": "ok",
+      "status": "unavailable",
+      "reason": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/Grocery-Blueprint/Grocery-Blueprint/scripts/sync_stores.py', '--directory-worker', 'fresh-market', '/home/runner/work/Grocery-Blueprint/Grocery-Blueprint/data/directories/fresh-market.json']' timed out after 75 seconds",
       "source": "https://url.publishedprices.co.il/login"
     },
     "salach-dabach": {
       "name": "Salach Dabach",
       "nameHe": "סאלח דבאח",
       "status": "unavailable",
-      "reason": "^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/israeli_prices/__init__.py\", line 104, in get_stores\n    return parse(adapter.download(ref))\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/israeli_prices/core/parse.py\", line 166, in parse\n    raise ParseError(f\"not valid XML: {exc}\") from exc\nisraeli_prices.exceptions.ParseError: not valid XML: not well-formed (invalid token): line 1, column 8\n",
+      "reason": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/Grocery-Blueprint/Grocery-Blueprint/scripts/sync_stores.py', '--directory-worker', 'salach-dabach', '/home/runner/work/Grocery-Blueprint/Grocery-Blueprint/data/directories/salach-dabach.json']' timed out after 75 seconds",
       "source": "https://url.publishedprices.co.il/login"
     },
     "super-yuda": {
       "name": "Super Yuda",
       "nameHe": "סופר יודה",
-      "status": "ok",
+      "status": "unavailable",
+      "reason": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/Grocery-Blueprint/Grocery-Blueprint/scripts/sync_stores.py', '--directory-worker', 'super-yuda', '/home/runner/work/Grocery-Blueprint/Grocery-Blueprint/data/directories/super-yuda.json']' timed out after 75 seconds",
       "source": "https://url.publishedprices.co.il/login"
     },
     "super-bareket": {
