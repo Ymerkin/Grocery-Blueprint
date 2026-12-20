@@ -84,18 +84,29 @@ def prices_for_store(chain, store, feed, mappings, canonical, quarantine):
             if len(matches)!=1:continue # ambiguous feed duplicates do not choose silently
             it=matches[0]
             if (ing.lower().strip(),chain,str(it.item_code)) in quarantine:continue
-            pk=fp.derive_pack(it); src=seed['entry']
+            pk,pk_flags=fp.derive_pack_with_status(it); src=seed['entry']
+            # Contradictory structured/title sizes or units reject the match even when derive_pack returns None.
+            if pk is None and fp.is_pack_conflict_flags(pk_flags):continue
             src_qty=src.get('grossPackQty',src['packQty'])
-            # The checksum-valid GTIN is the pack identity: a locally underivable pack adopts the validated source
-            # pack, but a pack that parses to CONFLICTING values means unreliable feed data and rejects the match.
-            if pk and (pk['unit']!=src['packUnit'] or abs(pk['qty']-src_qty)>1e-6):continue
+            src_unit=src.get('grossPackUnit',src['packUnit'])
+            assumed_one=fp.is_assumed_one_unit_placeholder(pk)
+            if assumed_one:
+                # Only the uncounted generic 1-unit placeholder is treated as unknown for cross-store pack comparison.
+                nm=fp.name_size(it.name)
+                if nm and (nm[1]!=src_unit or abs(nm[0]-src_qty)>1e-6):continue
+            elif pk and (pk['unit']!=src_unit or abs(pk['qty']-src_qty)>1e-6):
+                # The checksum-valid GTIN is the pack identity: a locally underivable (non-conflicting) pack adopts
+                # the validated source pack, while a pack that parses to CONFLICTING values rejects the match.
+                continue
             # Same barcode, different portal spelling: a shared significant word is enough (see fp.compatible_feed_name).
             if not fp.compatible_feed_name(it.name,src['nameHe']):continue
             pin=copy.deepcopy(seed['pin']);pin['item_code']=str(it.item_code);pin['pinned_name']=it.name
             # Overrides from another chain are not generalized to a new feed.
             pin.pop('pack_override',None)
-            if not pk:
-                pin['gtin_identical_pack']={'qty':src_qty,'unit':src['packUnit'],'from_chain':seed['source_chain'],'from_code':str(seed['entry']['item_code'])}
+            if not pk or assumed_one:
+                gip={'qty':src_qty,'unit':src_unit,'from_chain':seed['source_chain'],'from_code':str(seed['entry']['item_code'])}
+                if assumed_one:gip['adopted_over']='assumed-1-unit'
+                pin['gtin_identical_pack']=gip
             local.setdefault(ing,{})[key]=pin;origins[ing]=(seed['source_chain'],seed['gtin']);break
         if key not in local.get(ing,{}) and explicit_valid:
             # Keep the missing chain-local pin so build_prices still reports the missing-code warning.
@@ -138,7 +149,7 @@ def fetch_promos(chain, sid, codes):
         offer=p.model_dump(mode='json');offer['items']=[i.model_dump(mode='json') for i in relevant];offer['start_time']=start.isoformat();offer['end_time']=end.isoformat();offer['offer_group_item_count']=len(p.items);out.append(offer)
     return {'status':'ok','source_file':ref.name,'source_url':ref.url,'published_at':fp.iso_with_tz(ref.published_at),'retrieved_at':now.isoformat(),'sha256':hashlib.sha256(raw).hexdigest(),'offers':out}
 
-def worker(chain,sid,path,promos=True):
+def worker(chain,sid,path,promos=True,ois_fixtures_dir=None):
     store=read(ROOT/'stores.json')['stores'][store_key(chain,sid)]
     old=read(ROOT/'prices.json',{});reference=read(ROOT/'data/matching_reference.json',{});
     for ing,e in reference.get('ingredients',{}).items():
@@ -146,18 +157,42 @@ def worker(chain,sid,path,promos=True):
         for key,item in e.items():target.setdefault(key,item)
     maps=read(ROOT/'mappings.json');q=fp.load_quarantine(str(ROOT/'quarantine.json'))
     canonical=canonical_products(old,maps,q)
-    feed=fp.fetch_chain(chain,sid,retries=1)
+    key=store_key(chain,sid)
+    direct_err=None; direct_feed=None
+    try:
+        direct_feed=fp.fetch_chain(chain,sid,retries=1)
+    except Exception as e:
+        direct_err=e
+    feed=direct_feed; used_ois=False; ois_promo=None
+    import ois_fallback as ois
+    if ois.is_enabled() and chain in ois.PILOT_CHAINS and (direct_feed is None or ois_fixtures_dir is not None):
+        direct_meta=None
+        if direct_feed is not None:
+            direct_meta={'published_at':fp.iso_with_tz(direct_feed['ref'].published_at),'item_count':len(direct_feed['items'])}
+        try:
+            payload=ois.load_fixture_payload(ois_fixtures_dir,chain,sid) if ois_fixtures_dir else None
+            if payload is not None:
+                fb_feed=ois.normalize_ois_payload(payload,chain,sid)
+                use_fb,_=ois.should_use_fallback(direct_meta,fb_feed['ref'].published_at.isoformat())
+                if use_fb:
+                    feed=fb_feed; used_ois=True; ois_promo=fb_feed['promotions']
+        except ois.OISError:
+            pass
+    if feed is None:
+        raise direct_err or RuntimeError(f'No feed available for {key}')
     data,warnings=prices_for_store(chain,store,feed,maps,canonical,q)
     data['metadata']['version']='3'  # per-store snapshots and shards use store-keyed schema 3, like prices.json
-    key=store_key(chain,sid)
-    if promos:
+    if used_ois:
+        ois.annotate_fallback_data(data,key,ois_promo)
+        promo=ois_promo
+    elif promos:
         codes={e[key]['item_code'] for e in data['ingredients'].values() if key in e}
         try:promo=fetch_promos(chain,sid,codes)
         except Exception as e:promo={'status':'unavailable','reason':str(e),'offers':[]}
     else:
         promo={'status':'not-collected','reason':'national branch: price files only, refreshed once daily','offers':[]}
     data['promotions']={key:promo};data['warnings']=warnings
-    data['sync_status']={key:{'status':'ok','warnings':warnings}}
+    data['sync_status']={key:{'status':'ok','warnings':warnings,'priceOrigin':ois.SOURCE_ORIGIN if used_ois else 'direct'}}
     fp.atomic_write(path,data)
 
 def catalog(use_cached=False):

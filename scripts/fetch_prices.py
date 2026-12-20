@@ -302,22 +302,32 @@ def name_size(name):
     return best
 
 
-def derive_pack(item):
-    """Pack size from feed data. Returns dict(qty, unit, basis, flags) or None when not derivable.
-    Primary source: the feed's own quantity + unit_qty fields (e.g. 700 / גרם). These are cross-checked
-    against a size written in the product name. Disagreement means not derivable (never guessed).
-    NOTE: unit_price is not used: in the Rami 039 sample inspected it equalled price/100 whatever the pack size."""
+def is_assumed_one_unit_placeholder(pk):
+    """True only for the exact uncounted generic 1-unit placeholder emitted by derive_pack."""
+    return (isinstance(pk, dict) and pk.get("unit") == "units"
+            and abs(float(pk.get("qty") or 0) - 1.0) < 1e-6
+            and pk.get("basis") == "feed quantity"
+            and "count not stated, assumed 1 unit(s)" in (pk.get("flags") or []))
+
+
+def is_pack_conflict_flags(flags):
+    """True when derive_pack_with_status returned None due to contradictory feed/title sizes or units."""
+    return any("disagrees with" in str(f) for f in (flags or []))
+
+
+def derive_pack_with_status(item):
+    """Like derive_pack, but also returns flags even when the pack is None (distinguishing underivable vs conflicting)."""
     flags = []
     if getattr(item, "is_weighted", False):
         uom = parse_uom(item.unit_of_measure)
         if uom and uom == (1000.0, "g"):
-            return {"qty": 1000.0, "unit": "g", "basis": "sold loose by weight, price per kg", "flags": flags}
+            return {"qty": 1000.0, "unit": "g", "basis": "sold loose by weight, price per kg", "flags": flags}, flags
         if str(item.unit_of_measure or "").strip() == "יחידה":
             # Osher (032) labels loose by-weight goods with the unit label 'יחידה'; the price is per kg
             # (v10: restored - v9's prices.json relied on this but the script could not regenerate it).
             flags.append("weighted item labelled 'unit' in feed; per-kg price assumed (Israeli loose-goods convention)")
-            return {"qty": 1000.0, "unit": "g", "basis": "sold loose by weight, price per kg", "flags": flags}
-        return None
+            return {"qty": 1000.0, "unit": "g", "basis": "sold loose by weight, price per kg", "flags": flags}, flags
+        return None, flags
     uq = UOM.get(str(item.unit_qty or "").strip())
     q = dnum(item.quantity)
     structured = (q * uq[1], uq[0]) if uq and q and q > 0 else None
@@ -337,26 +347,39 @@ def derive_pack(item):
     cnt = NAME_COUNT.search(item.name or "")
     if structured and structured[1] == "units" or (not structured and cnt):
         if cnt:
-            return {"qty": float(cnt.group(1)), "unit": "units", "basis": "count in product name", "flags": flags}
-        if structured:
+            return {"qty": float(cnt.group(1)), "unit": "units", "basis": "count in product name", "flags": flags}, flags
+        if structured and abs(structured[0] - 1.0) < 1e-6 and nm:
+            # Generic Quantity=1 / unit label without an explicit count in the title: prefer the explicit title size.
+            flags.append("feed reported generic 1 unit; size taken from product name")
+            structured = None
+        elif structured:
             flags.append("count not stated, assumed %g unit(s)" % structured[0])
-            return {"qty": structured[0], "unit": "units", "basis": "feed quantity", "flags": flags}
-        return None
+            return {"qty": structured[0], "unit": "units", "basis": "feed quantity", "flags": flags}, flags
+        else:
+            return None, flags
     if structured and nm:
         if structured[1] != nm[1]:
             flags.append("feed unit %s disagrees with name unit %s" % (structured[1], nm[1]))
-            return None
+            return None, flags
         if abs(structured[0] - nm[0]) <= 0.01 * nm[0]:
-            return {"qty": structured[0], "unit": structured[1], "basis": "feed quantity and product name agree" if not osher_style else "feed quantity (osher-style uom)", "flags": flags}
+            return {"qty": structured[0], "unit": structured[1], "basis": "feed quantity and product name agree" if not osher_style else "feed quantity (osher-style uom)", "flags": flags}, flags
         flags.append("feed quantity %g%s disagrees with name size %g%s" % (structured[0], structured[1], nm[0], nm[1]))
-        return None
+        return None, flags
     if structured and structured[1] in ("g", "ml"):
         flags.append("size from feed quantity only (not in name)")
-        return {"qty": structured[0], "unit": structured[1], "basis": "feed quantity" if not osher_style else "feed quantity (osher-style uom)", "flags": flags}
+        return {"qty": structured[0], "unit": structured[1], "basis": "feed quantity" if not osher_style else "feed quantity (osher-style uom)", "flags": flags}, flags
     if nm:
         flags.append("size from product name only")
-        return {"qty": nm[0], "unit": nm[1], "basis": "product name", "flags": flags}
-    return None
+        return {"qty": nm[0], "unit": nm[1], "basis": "product name", "flags": flags}, flags
+    return None, flags
+
+
+def derive_pack(item):
+    """Pack size from feed data. Returns dict(qty, unit, basis, flags) or None when not derivable.
+    Primary source: the feed's own quantity + unit_qty fields (e.g. 700 / גרם). These are cross-checked
+    against a size written in the product name. Disagreement means not derivable (never guessed).
+    NOTE: unit_price is not used: in the Rami 039 sample inspected it equalled price/100 whatever the pack size."""
+    return derive_pack_with_status(item)[0]
 
 
 def convert_recipe_qty(qty, r_unit, p_unit):
@@ -553,14 +576,17 @@ def build_prices(feeds, pins):
                 problems.append("%s | %s: pinned code %s not in %s" % (chain, ing, code, feeds[chain]["ref"].name)); continue
             if not same_product_name(it.name, pin.get("pinned_name")):
                 problems.append("%s | %s: name changed for code %s (pinned %r, feed %r) - re-review" % (chain, ing, code, pin.get("pinned_name"), it.name)); continue
-            pk = derive_pack(it)
+            pk, pk_flags = derive_pack_with_status(it)
             gip = pin.get("gtin_identical_pack")
             gip_qty = dnum(gip.get("qty")) if isinstance(gip, dict) else None
-            if not pk and gip and gip_qty and gip_qty > 0 and gip.get("unit") in ("g", "ml", "units"):
+            adopt_over_placeholder = bool(gip and gip.get("adopted_over") == "assumed-1-unit" and is_assumed_one_unit_placeholder(pk))
+            if (not pk and not is_pack_conflict_flags(pk_flags) or adopt_over_placeholder) and gip and gip_qty and gip_qty > 0 and gip.get("unit") in ("g", "ml", "units"):
                 # Set only by the cross-store exact-GTIN path after full identity validation: the barcode IS the
-                # pack, so when this feed row's pack cannot be parsed locally the validated source pack is adopted.
+                # pack, so when this feed row's pack is underivable (without conflict) or is only the uncounted
+                # generic 1-unit placeholder, the validated source pack is adopted.
+                reason = "local feed reported uncounted 1 unit" if adopt_over_placeholder else "local feed pack underivable"
                 pk = {"qty": gip_qty, "unit": gip["unit"],
-                      "basis": "pack adopted from GTIN-identical %s item %s (local feed pack underivable)" % (gip.get("from_chain"), gip.get("from_code")),
+                      "basis": "pack adopted from GTIN-identical %s item %s (%s)" % (gip.get("from_chain"), gip.get("from_code"), reason),
                       "flags": ["pack adopted via checksum-valid GTIN identity"]}
             price = dnum(it.price)
             if not pk or not price or price <= 0 or not pk.get("qty") or pk["qty"] <= 0:

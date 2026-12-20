@@ -2288,7 +2288,7 @@ let state = {
       // deductions) that EVERY real-price chain prices. Shown on every card so totals are
       // compared like-for-like; the per-card big number stays the chain's own cart total.
       const activeList = getAggregatedGroceryList();
-      const REAL_CHAINS = [...new Set(comparedStoreConfigs().map(s=>normChainKey(s.id)))].filter(k=>PRICE_CHAINS.includes(k));
+      const REAL_CHAINS = [...new Set(comparedStoreConfigs().map(s=>normChainKey(s.id)))].filter(k=>k!=='carrefour' && isChainPublished(k));
       const commonTotals = {};
       REAL_CHAINS.concat(['carrefour']).forEach(ck => { commonTotals[ck] = 0; });
       let commonCount = 0;
@@ -2332,7 +2332,11 @@ let state = {
         } else if (normKey === 'carrefour') storeDisplayTitle = 'קרפור ישראל';
         else if (normKey === 'victory') storeDisplayTitle = 'ויקטורי אונליין';
         else storeDisplayTitle = store.nameHe;
-        const tag = String((state.livePrices || {}).metadata?.version) === '3' ? [isChainPublished(normKey) ? (store.inStoreOnly ? 'Published branch prices' : 'Published online prices') : 'No current branch prices - estimates', isChainPublished(normKey) ? 'bg-emerald-100 text-emerald-800' : 'bg-amber-100 text-amber-800'] : (TAGS[normKey] || ['Estimate', 'bg-slate-200 text-slate-700']);
+        const isOis = cm?.priceOrigin === 'openisraelisupermarkets';
+        const isCurrent = isChainPublished(normKey);
+        const tag = String((state.livePrices || {}).metadata?.version) === '3'
+          ? [isCurrent ? (isOis ? 'Same branch via OpenIsraeliSupermarkets' : (store.inStoreOnly ? 'Published branch prices' : 'Published online prices')) : (isOis && cm?.published_at ? 'Stale OpenIsraeliSupermarkets snapshot - estimates' : (isOis ? 'Unknown-age OpenIsraeliSupermarkets - estimates' : 'No current branch prices - estimates')), isCurrent ? (isOis ? 'bg-sky-100 text-sky-800' : 'bg-emerald-100 text-emerald-800') : 'bg-amber-100 text-amber-800']
+          : (TAGS[normKey] || ['Estimate', 'bg-slate-200 text-slate-700']);
         const pricingModelTag = tag[0];
         const tagColorClass = tag[1];
         let comparisonHtml = '';
@@ -2361,7 +2365,7 @@ let state = {
             </div>
             <div class="text-[10px] text-slate-500 mt-1 break-words">${state.livePrices?.sync_status?.[normKey]?.status==='failed' ? 'Last refresh failed; keeping the dated snapshot. ' : ''}${escapeHtml(cm?.published_at ? 'Source: ' + new Date(cm.published_at).toLocaleString('en-GB') : 'No branch snapshot available')}</div>
             <div class="text-sm font-extrabold text-slate-900 mt-2">₪${stats.totalCart.toFixed(2)}</div>
-            <div data-testid="card-breakdown" class="text-[11px] text-slate-600 font-medium leading-snug break-words">Complete cart, ${stats.totalItemsToBuy} items: <span class="text-emerald-700 font-semibold">actual ₪${stats.actualTotal.toFixed(2)} (${stats.actualCount})</span> + <span class="text-amber-700 font-semibold">estimated ₪${stats.estimatedTotal.toFixed(2)} (${stats.estimatedCount}: ${stats.estimatedChainsCount} from other stores, ${stats.estimatedBaselineCount} recipe baseline)</span>${stats.userEnteredCount ? ` + your own prices ₪${stats.userEnteredTotal.toFixed(2)} (${stats.userEnteredCount})` : ''}</div>
+            <div data-testid="card-breakdown" class="text-[11px] text-slate-600 font-medium leading-snug break-words">Complete cart, ${stats.totalItemsToBuy} items: <span class="text-emerald-700 font-semibold">actual ₪${stats.actualTotal.toFixed(2)} (${stats.actualCount})</span> + <span class="text-amber-700 font-semibold">estimated ₪${stats.estimatedTotal.toFixed(2)} (${stats.estimatedCount}: ${stats.estimatedChainsCount} from other stores, ${stats.estimatedBaselineCount} recipe baseline)</span>${stats.userEnteredCount ? ` + your own prices ₪${stats.userEnteredTotal.toFixed(2)} (${stats.userEnteredCount})` : ''}${stats.noPriceCount ? ` + ${stats.noPriceCount} without a price (not counted)` : ''}</div>
           </div>
           ${comparisonHtml}
         `;
@@ -2629,7 +2633,12 @@ let state = {
       const rank = s => liveLoaded(s.key) ? 2 : (shardRec(s.key) && shardRec(s.key).path ? 1 : 0);
       rows.sort((a,b)=>(rank(b)-rank(a))||a.name.localeCompare(b.name));
       box.replaceChildren();
-      const nationalOk = Object.values(SHARD_INDEX.stores || {}).filter(r => r.status === 'ok').length;
+      const nowMs = Date.now();
+      const nationalOk = Object.values(SHARD_INDEX.stores || {}).filter(r => {
+        if (!r || r.status !== 'ok' || !r.published_at) return false;
+        const t = Date.parse(r.published_at);
+        return Number.isFinite(t) && (nowMs - t) <= 48 * 3600000 && (t - nowMs) <= 3600000;
+      }).length;
       const status=document.getElementById('branchDirectoryStatus');
       if(status){
         status.textContent=`${rows.length} branches found${rows.length>60?' - showing 60; narrow your search':''}. Connected stores refresh 4x/day${nationalOk?`; national branches (${nationalOk} live) refresh daily`:''}. Directory-only branches show estimates until their chain becomes reachable.`;
@@ -3147,7 +3156,8 @@ let state = {
       });
       ISRAELI_INGREDIENTS_CATALOG.forEach(c => {
         const key = c.name.toLowerCase();
-        if (!out.has(key)) out.set(key, { name: c.name, searchHe: c.searchHe || c.name, qty: c.defaultQty, unit: c.unit, aisle: c.aisle || 'pantry', storePrice: c.defaultPrice, isPantry: false, hasMacros: !!NUTRITION_DB[key] });
+        const baseKey = key.replace(/\s*\([^)]*\)\s*/g, ' ').replace(/\s+/g, ' ').trim();
+        if (!out.has(key)) out.set(key, { name: c.name, searchHe: c.searchHe || c.name, qty: c.defaultQty, unit: c.unit, aisle: c.aisle || 'pantry', storePrice: c.defaultPrice, isPantry: false, hasMacros: !!(NUTRITION_DB[key] || NUTRITION_DB[baseKey]) });
       });
       return out;
     }
@@ -3586,7 +3596,7 @@ let state = {
 
               <div class="flex items-center gap-2 mt-3 text-xs text-slate-500">
                 <span class="flex items-center gap-1"><i class="fa-regular fa-clock text-slate-400"></i>${escapeHtml(recipe.prepTime)}</span>
-                ${recipe.tags.includes('Meal Prep') ? '<span class="text-[10px] font-medium px-2 py-0.5 rounded bg-slate-100 text-slate-600 border border-slate-200">Meal Prep</span>' : ''}
+                ${(recipe.tags || []).includes('Meal Prep') ? '<span class="text-[10px] font-medium px-2 py-0.5 rounded bg-slate-100 text-slate-600 border border-slate-200">Meal Prep</span>' : ''}
               </div>
             </div>
 
@@ -3749,7 +3759,7 @@ let state = {
                 <span class="text-[10px] font-medium px-2 py-0.5 rounded bg-slate-100 text-slate-600 capitalize">
                   ${escapeHtml(recipe.mealType)}
                 </span>
-                ${recipe.tags.includes('Meal Prep') ? '<span class="text-[10px] font-medium px-2 py-0.5 rounded bg-slate-100 text-slate-600 border border-slate-200">Meal Prep</span>' : ''}
+                ${(recipe.tags || []).includes('Meal Prep') ? '<span class="text-[10px] font-medium px-2 py-0.5 rounded bg-slate-100 text-slate-600 border border-slate-200">Meal Prep</span>' : ''}
               </div>
               <h4 class="text-sm font-bold text-slate-900 mt-1.5 leading-snug">${escapeHtml(recipe.title)}</h4>
               <p class="text-xs text-slate-500 mt-0.5 font-medium">${escapeHtml(recipe.titleHe || '')}</p>
@@ -3878,7 +3888,7 @@ let state = {
                       <span>•</span>
                       <span class="text-emerald-700 font-medium">
                         <i class="fa-solid fa-tag text-[9px]"></i> ${escapeHtml(item.matchedData.name || item.matchedData.nameHe || '')}
-                        <span class="text-slate-400 font-normal">(${escapeHtml(item.matchedData.feedDate ? item.matchedData.feedDate.split('T')[0] : (state.livePricesDate || 'Published Feed'))})</span>
+                        <span class="text-slate-400 font-normal">(${escapeHtml(item.matchedData.feedDate ? item.matchedData.feedDate.split('T')[0] : (state.livePrices?.metadata?.chains?.[normChainKey(state.currentStore)]?.published_at ? state.livePrices.metadata.chains[normChainKey(state.currentStore)].published_at.split('T')[0] : (state.livePricesDate || 'Published Feed')))})</span>
                         ${item.matchedData.selectionSource === 'assistant' ? '<span class="text-amber-700 bg-amber-50 border border-amber-200 rounded px-1 py-0.5 text-[8px] font-semibold">assistant pick - unconfirmed</span>' : ''}
                       </span>
                     ` : ''}
@@ -3898,7 +3908,7 @@ let state = {
                     <div data-testid="estimated-price" class="text-xs font-bold text-amber-800 whitespace-nowrap">≈ ₪${item.storePrice.toFixed(2)}</div>
                     <div class="text-[9px] font-semibold text-amber-700 mt-0.5 leading-tight">ESTIMATE: ${item.priceSource === 'estimate-chains' ? (item.estimateSameChain ? 'average of ' + item.estimateChains + ' other branch' + (item.estimateChains === 1 ? '' : 'es') + ' of this chain' : 'no branch of this chain prices it - average of ' + item.estimateChains + ' other store' + (item.estimateChains === 1 ? '' : 's')) : 'recipe baseline, no store prices it'}</div>
                   ` : `<div data-testid="actual-price" class="text-xs font-bold text-slate-900 whitespace-nowrap">₪${item.storePrice.toFixed(2)}</div>
-                    <div class="text-[9px] font-semibold ${item.priceSource === 'user-entered' ? 'text-slate-500' : 'text-emerald-700'} mt-0.5 leading-tight">${item.priceSource === 'user-entered' ? 'your price' : 'actual store price'}</div>`}
+                    <div class="text-[9px] font-semibold ${item.priceSource === 'user-entered' ? 'text-slate-500' : (item.matchedData?.priceOrigin === 'openisraelisupermarkets' ? 'text-sky-700' : 'text-emerald-700')} mt-0.5 leading-tight">${item.priceSource === 'user-entered' ? 'your price' : (item.matchedData?.priceOrigin === 'openisraelisupermarkets' ? 'via OpenIsraeliSupermarkets' : 'actual store price')}</div>`}
                   ${item.isLiveMatch ? `<button type="button" data-details-key="${escapeHtml(item.key)}" class="btn-toggle-details text-[9px] font-semibold text-emerald-700 bg-emerald-50 hover:bg-emerald-100 px-1.5 py-0.5 rounded border border-emerald-200 transition-colors inline-flex items-center gap-1 mt-0.5">
                     <i class="fa-solid fa-barcode text-[8px]"></i> ${state.expandedItems[item.key] ? 'Hide' : 'Details'} <i class="fa-solid fa-chevron-${state.expandedItems[item.key] ? 'up' : 'down'} text-[7px]"></i>
                   </button>` : ''}
@@ -4328,7 +4338,7 @@ let state = {
                 <input type="checkbox" data-key="${escapeHtml(k)}" class="wa-item-checkbox rounded text-emerald-600 focus:ring-emerald-500" ${isExcluded ? '' : 'checked'}>
                 <span class="${isExcluded ? 'line-through text-slate-400' : 'text-slate-800 font-medium'}">${escapeHtml(item.name)} (${Math.round(item.qty * 10) / 10} ${escapeHtml(item.unit)})</span>
               </div>
-              <span class="text-[11px] ${isExcluded ? 'text-slate-400' : 'text-emerald-700 font-semibold'}">₪${item.storePrice.toFixed(2)}${(item.priceSource === 'estimate-chains' || item.priceSource === 'estimate-baseline') ? ' est.' : ''}</span>
+              <span class="text-[11px] ${isExcluded ? 'text-slate-400' : (item.priceSource === 'no-price' ? 'text-slate-500' : 'text-emerald-700 font-semibold')}">${item.priceSource === 'no-price' ? 'no price' : '₪' + item.storePrice.toFixed(2) + ((item.priceSource === 'estimate-chains' || item.priceSource === 'estimate-baseline') ? ' est.' : '')}</span>
             `;
 
             row.querySelector('.wa-item-checkbox').addEventListener('change', (e) => {
@@ -4381,7 +4391,9 @@ let state = {
         activeKeys.forEach(k => {
           const item = groceryList[k];
           if (!includePantry && item.isPantry) return;
-          text += `• *${item.name}* (${Math.round(item.qty * 10) / 10} ${item.unit}) - ₪${item.storePrice.toFixed(2)}${(item.priceSource === 'estimate-chains' || item.priceSource === 'estimate-baseline') ? ' (est.)' : ''}\n`;
+          text += item.priceSource === 'no-price'
+            ? `• *${item.name}* (${Math.round(item.qty * 10) / 10} ${item.unit}) - no price (not in total)\n`
+            : `• *${item.name}* (${Math.round(item.qty * 10) / 10} ${item.unit}) - ₪${item.storePrice.toFixed(2)}${(item.priceSource === 'estimate-chains' || item.priceSource === 'estimate-baseline') ? ' (est.)' : ''}\n`;
         });
       } else {
         const aisles = {
@@ -5116,7 +5128,8 @@ let state = {
       const store = SUPERMARKETS[state.currentStore] || SUPERMARKETS.rami_levy;
       const stats = calculateCartTotals();
       let text = `Grocery Blueprint Shopping List (${store.name})\n`;
-      text += `Total: ₪${stats.totalCart.toFixed(2)} (actual ₪${stats.actualTotal.toFixed(2)} + estimated ₪${stats.estimatedTotal.toFixed(2)}; ${stats.totalPortions} portions)\n\n`;
+      const copyUserNote = stats.userEnteredCount > 0 ? ` + your own prices ₪${stats.userEnteredTotal.toFixed(2)}` : '';
+      text += `Total: ₪${stats.totalCart.toFixed(2)} (actual ₪${stats.actualTotal.toFixed(2)} + estimated ₪${stats.estimatedTotal.toFixed(2)}${copyUserNote}; ${stats.totalPortions} portions)\n\n`;
 
       keys.forEach(k => {
         const item = groceryList[k];

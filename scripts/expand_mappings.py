@@ -35,7 +35,7 @@ ANCHORS = {
 LINES = {
     "canned tuna in oil":      {"terms": [["טונה"]], "exclude": ["מים"], "price": (3, 12)},
     "canned tuna in oil/water": {"terms": [["טונה"]], "exclude": [], "price": (3, 12)},
-    "sweet corn kernel can":   {"terms": [["תירס"]], "exclude": ["קלוי", "קלאוי", "פופקורן", "אבקת", "עמילן", "כדורי", "טורטייה"], "price": (3, 10)},
+    "sweet corn kernel can":   {"terms": [["תירס"], ["גרעיני", "גרגירי", "גרגרי"]], "exclude": ["קלוי", "קלאוי", "פופקורן", "אבקת", "עמילן", "כדורי", "טורטייה", "קמח", "נמס בכוס", "גמדי"], "price": (3, 10)},
     "canned beans":            {"terms": [["שעועית"]], "exclude": ["ירוקה"], "price": (3, 12)},
     "dry green / brown lentils": {"terms": [["עדשים"]], "exclude": ["מבושל", "מוכן", "נבטי"], "price": (4, 15)},
     "pearl barley":            {"terms": [["גריסי פנינה"]], "exclude": [], "price": (3, 15)},
@@ -77,7 +77,7 @@ LINES = {
     "pickled mango sauce (amba)": {"terms": [["עמבה"]], "exclude": [], "price": (5, 18)},
     "herb pepper sauce (skhug / harissa)": {"terms": [["סחוג", "חריסה"]], "exclude": [], "price": (5, 18)},
     "za'atar with sesame":     {"terms": [["זעתר"]], "exclude": ["לחם", "גבינה", "שמן זית"], "price": (4, 15)},
-    "white / brown sugar":     {"terms": [["סוכר"]], "exclude": ["ללא", "אבקת", "סוכריות", "צלחת", "משקה", "שוופס", "מאסט"], "price": (3, 12)},
+    "white / brown sugar":     {"terms": [["סוכר"]], "exclude": ["ללא", "אבקת", "סוכריות", "צלחת", "משקה", "שוופס", "מאסט", "מופחת", "שלווה"], "price": (3, 12)},
     "butter (100g)":           {"terms": [["חמאה"]], "exclude": ["בוטנים", "שקדים"], "price": (5, 20)},
     "baking powder & yeast":   {"terms": [["אבקת אפייה", "אבקת אפיה"]], "exclude": ["סודה"], "price": (3, 12)},
     "baharat spice blend":     {"terms": [["בהארת", "בהאראת"]], "exclude": [], "price": (4, 18)},
