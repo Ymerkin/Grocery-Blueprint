@@ -14,7 +14,7 @@
     "shefa-birkat-hashem::023",
     "super-yuda::241"
   ],
-  "checked_at": "2026-12-19T21:34:28.054996+00:00",
+  "checked_at": "2026-12-20T05:22:16.726802+00:00",
   "stores": {
     "shufersal::756": {
       "key": "shufersal::756",
@@ -18386,13 +18386,14 @@
       "name": "Yochananof",
       "nameHe": "יוחננוף",
       "status": "unavailable",
-      "reason": "^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/israeli_prices/__init__.py\", line 104, in get_stores\n    return parse(adapter.download(ref))\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/israeli_prices/core/parse.py\", line 166, in parse\n    raise ParseError(f\"not valid XML: {exc}\") from exc\nisraeli_prices.exceptions.ParseError: not valid XML: not well-formed (invalid token): line 1, column 8\n",
+      "reason": "      ^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/israeli_prices/__init__.py\", line 104, in get_stores\n    return parse(adapter.download(ref))\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/israeli_prices/core/parse.py\", line 166, in parse\n    raise ParseError(f\"not valid XML: {exc}\") from exc\nisraeli_prices.exceptions.ParseError: not valid XML: syntax error: line 1, column 0\n",
       "source": "https://url.publishedprices.co.il/login"
     },
     "osher-ad": {
       "name": "Osher Ad",
       "nameHe": "אושר עד",
-      "status": "ok",
+      "status": "unavailable",
+      "reason": "^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/israeli_prices/__init__.py\", line 104, in get_stores\n    return parse(adapter.download(ref))\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/israeli_prices/core/parse.py\", line 166, in parse\n    raise ParseError(f\"not valid XML: {exc}\") from exc\nisraeli_prices.exceptions.ParseError: not valid XML: not well-formed (invalid token): line 1, column 8\n",
       "source": "https://url.publishedprices.co.il/login"
     },
     "keshet-teamim": {
@@ -18422,7 +18423,8 @@
     "salach-dabach": {
       "name": "Salach Dabach",
       "nameHe": "סאלח דבאח",
-      "status": "ok",
+      "status": "unavailable",
+      "reason": "^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/israeli_prices/__init__.py\", line 104, in get_stores\n    return parse(adapter.download(ref))\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/israeli_prices/core/parse.py\", line 166, in parse\n    raise ParseError(f\"not valid XML: {exc}\") from exc\nisraeli_prices.exceptions.ParseError: not valid XML: not well-formed (invalid token): line 1, column 8\n",
       "source": "https://url.publishedprices.co.il/login"
     },
     "super-yuda": {
