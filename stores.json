@@ -14,7 +14,7 @@
     "shefa-birkat-hashem::023",
     "super-yuda::241"
   ],
-  "checked_at": "2026-12-21T11:21:33.083379+00:00",
+  "checked_at": "2026-12-21T15:51:36.241676+00:00",
   "stores": {
     "shufersal::756": {
       "key": "shufersal::756",
@@ -4680,10 +4680,10 @@
       "store_id": "766",
       "name": "יש חסד שדרות",
       "address": "19 אריאל שרון",
-      "city": "שדרות",
-      "city_en": "Sederot",
-      "lat": 31.5284,
-      "lon": 34.59429,
+      "city": "אריאל",
+      "city_en": "Ari'el",
+      "lat": 32.10451,
+      "lon": 35.1876,
       "kind": "physical",
       "directory_source": "https://prices.shufersal.co.il",
       "city_code": null
@@ -9144,10 +9144,10 @@
       "store_id": "001",
       "name": "יוחננוף מפוח",
       "address": "רחוב המפוח 11, אזור התעשיה",
-      "city": "אזור",
-      "city_en": "Azor",
-      "lat": 32.02354,
-      "lon": 34.80739,
+      "city": "רחוב",
+      "city_en": "Rehov",
+      "lat": 32.45083,
+      "lon": 35.48914,
       "kind": "physical",
       "directory_source": "https://url.publishedprices.co.il/login",
       "city_code": "0"
@@ -18425,8 +18425,7 @@
     "salach-dabach": {
       "name": "Salach Dabach",
       "nameHe": "סאלח דבאח",
-      "status": "unavailable",
-      "reason": "ores]})\n                                     ^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/israeli_prices/__init__.py\", line 103, in get_stores\n    ref = adapter.latest(FileType.STORES)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/israeli_prices/chains/base.py\", line 104, in latest\n    raise FileNotFound(\nisraeli_prices.exceptions.FileNotFound: salach-dabach: no Stores file\n",
+      "status": "ok",
       "source": "https://url.publishedprices.co.il/login"
     },
     "super-yuda": {
