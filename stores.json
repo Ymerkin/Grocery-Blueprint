@@ -14,7 +14,7 @@
     "shefa-birkat-hashem::023",
     "super-yuda::241"
   ],
-  "checked_at": "2026-12-20T21:51:15.981949+00:00",
+  "checked_at": "2026-12-21T05:58:33.141599+00:00",
   "stores": {
     "shufersal::756": {
       "key": "shufersal::756",
@@ -9144,10 +9144,10 @@
       "store_id": "001",
       "name": "יוחננוף מפוח",
       "address": "רחוב המפוח 11, אזור התעשיה",
-      "city": "אזור",
-      "city_en": "Azor",
-      "lat": 32.02354,
-      "lon": 34.80739,
+      "city": "רחוב",
+      "city_en": "Rehov",
+      "lat": 32.45083,
+      "lon": 35.48914,
       "kind": "physical",
       "directory_source": "https://url.publishedprices.co.il/login",
       "city_code": "0"
@@ -18387,8 +18387,7 @@
     "yochananof": {
       "name": "Yochananof",
       "nameHe": "יוחננוף",
-      "status": "unavailable",
-      "reason": ".stores]})\n                                     ^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/israeli_prices/__init__.py\", line 103, in get_stores\n    ref = adapter.latest(FileType.STORES)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/israeli_prices/chains/base.py\", line 104, in latest\n    raise FileNotFound(\nisraeli_prices.exceptions.FileNotFound: yochananof: no Stores file\n",
+      "status": "ok",
       "source": "https://url.publishedprices.co.il/login"
     },
     "osher-ad": {
@@ -18401,8 +18400,7 @@
     "keshet-teamim": {
       "name": "Keshet Teamim",
       "nameHe": "קשת טעמים",
-      "status": "unavailable",
-      "reason": "ores]})\n                                     ^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/israeli_prices/__init__.py\", line 103, in get_stores\n    ref = adapter.latest(FileType.STORES)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/israeli_prices/chains/base.py\", line 104, in latest\n    raise FileNotFound(\nisraeli_prices.exceptions.FileNotFound: keshet-teamim: no Stores file\n",
+      "status": "ok",
       "source": "https://url.publishedprices.co.il/login"
     },
     "politzer": {
@@ -18437,7 +18435,7 @@
       "name": "Super Yuda",
       "nameHe": "סופר יודה",
       "status": "unavailable",
-      "reason": ".stores]})\n                                     ^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/israeli_prices/__init__.py\", line 103, in get_stores\n    ref = adapter.latest(FileType.STORES)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/israeli_prices/chains/base.py\", line 104, in latest\n    raise FileNotFound(\nisraeli_prices.exceptions.FileNotFound: super-yuda: no Stores file\n",
+      "reason": "   rows = self._list_dir(self._folder, search=search)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/israeli_prices/chains/cerberus.py\", line 86, in _list_dir\n    self._login()\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/israeli_prices/chains/cerberus.py\", line 76, in _login\n    raise PortalError(\nisraeli_prices.exceptions.PortalError: cerberus: login rejected for user 'yuda_ho'\n",
       "source": "https://url.publishedprices.co.il/login"
     },
     "super-bareket": {
