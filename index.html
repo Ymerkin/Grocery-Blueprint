@@ -209,7 +209,7 @@
     #btnShabbatFriday, #btnShabbatLunch, #btnSaveShabbatMeal, #btnRemoveShabbatMeal,
     .shabbat-chip, #btnRefreshPrices, #btnOpenOnlineCartModal, #btnExportWhatsAppCart,
     #btnCopyCartText, #btnPrintCart, #btnSelectAllPantry, #btnClearAllPantry,
-    #btnExportJSON, #btnResetAllData, #quickStoreSelect, #citySelect,
+    #btnExportJSON, #btnResetAllData, #quickStoreSelect, #servingsSelect, #citySelect,
     #btnCompareNearMe, #btnCompareOnline, #btnCompareAll {
       min-height: 44px;
     }
@@ -619,17 +619,14 @@
             <button id="btnRegeneratePlan" type="button" class="px-3.5 text-xs font-semibold rounded-full bg-white hover:bg-emerald-50 text-emerald-700 shadow-sm transition-colors flex items-center gap-1.5 whitespace-nowrap">
               <i class="fa-solid fa-rotate text-[11px]" aria-hidden="true"></i> <span>Shuffle week</span>
             </button>
-            <button id="btnDismissHero" type="button" aria-label="Hide intro header" class="px-2.5 text-xs font-medium rounded-full text-slate-500 hover:text-slate-800 hover:bg-slate-200/60 transition-colors whitespace-nowrap">
-              Hide
+            <button id="btnDismissHero" type="button" aria-expanded="false" aria-controls="heroIntroBody" class="px-2.5 text-xs font-medium rounded-full text-slate-500 hover:text-slate-800 hover:bg-slate-200/60 transition-colors whitespace-nowrap">
+              About
             </button>
           </div>
         </div>
-        <details class="gb-learn">
-          <summary>Learn more about this planner</summary>
-          <p class="text-xs text-slate-600 mt-1 max-w-2xl leading-relaxed bg-white rounded-xl p-3 shadow-sm">
-            Batch-cookable weeknight dinners, boxed lunches, breakfasts, and Shabbat meals priced from published <span class="font-semibold text-slate-800">Rami Levy, Shufersal, Osher Ad, Yochananof</span>, and national branch feeds. Quantities aggregate before rounding packs.
-          </p>
-        </details>
+        <p id="heroIntroBody" class="hidden text-xs text-slate-600 max-w-2xl leading-relaxed bg-white rounded-xl p-3 shadow-sm">
+          Batch-cookable weeknight dinners, boxed lunches, breakfasts, and Shabbat meals priced from published <span class="font-semibold text-slate-800">Rami Levy, Shufersal, Osher Ad, Yochananof</span>, and national branch feeds. Quantities aggregate before rounding packs.
+        </p>
       </div>
 
       <!-- Unified Compact Control Bar (meals start immediately below = ABOVE THE FOLD!) -->
@@ -653,11 +650,16 @@
 
           <!-- Compact inline Servings + Store -->
           <div class="flex flex-wrap items-center gap-2 w-full lg:w-auto" id="planQuickControls">
-            <div class="inline-flex p-0.5 bg-slate-100 rounded-full" id="servingsSelector" role="group" aria-label="Household servings">
-              <button data-servings="1" type="button" class="servings-btn px-2.5 text-xs font-semibold rounded-full transition-colors text-slate-600 hover:text-slate-900">1</button>
-              <button data-servings="2" type="button" class="servings-btn px-2.5 text-xs font-semibold rounded-full transition-colors text-slate-600 hover:text-slate-900">2</button>
-              <button data-servings="4" type="button" class="servings-btn active-servings px-3 text-xs font-semibold rounded-full transition-colors bg-emerald-600 text-white">4 ppl</button>
-              <button data-servings="6" type="button" class="servings-btn px-2.5 text-xs font-semibold rounded-full transition-colors text-slate-600 hover:text-slate-900">6</button>
+            <div id="servingsSelector" class="inline-flex items-center gap-1.5">
+              <label for="servingsSelect" class="text-xs font-semibold text-slate-500 whitespace-nowrap">People:</label>
+              <select id="servingsSelect" aria-label="Number of people" class="bg-slate-100 border-0 text-slate-900 text-xs rounded-full px-3 py-2 font-semibold min-h-[44px] cursor-pointer">
+                <option value="1">1 person</option>
+                <option value="2">2 people</option>
+                <option value="3">3 people</option>
+                <option value="4" selected>4 people</option>
+                <option value="5">5 people</option>
+                <option value="6">6 people</option>
+              </select>
             </div>
             <label for="quickStoreSelect" class="sr-only">Pricing store</label>
             <select id="quickStoreSelect" class="flex-1 lg:flex-initial bg-slate-100 border-0 text-slate-900 text-xs rounded-full px-3 py-2 font-semibold min-w-[160px] max-w-full">
@@ -725,11 +727,10 @@
             <button data-type="lunch" type="button" class="exp-filter-btn px-3 rounded-full text-xs font-medium bg-slate-100 text-slate-700 hover:bg-slate-200 whitespace-nowrap shrink-0">Boxed Lunches (35)</button>
             <button data-type="breakfast" type="button" class="exp-filter-btn px-3 rounded-full text-xs font-medium bg-slate-100 text-slate-700 hover:bg-slate-200 whitespace-nowrap shrink-0">Breakfasts (28)</button>
             <span class="text-slate-300 mx-1 shrink-0" aria-hidden="true">|</span>
-            <button data-tag="Meal Prep" type="button" class="exp-tag-btn px-3 rounded-full text-xs font-medium bg-amber-50 text-amber-800 hover:bg-amber-100 whitespace-nowrap shrink-0">Meal Prep</button>
-            <button data-kosher="meat" type="button" class="exp-kosher-btn px-3 rounded-full text-xs font-medium bg-rose-50 text-rose-700 hover:bg-rose-100 whitespace-nowrap shrink-0">Meat</button>
-            <button data-kosher="dairy" type="button" class="exp-kosher-btn px-3 rounded-full text-xs font-medium bg-sky-50 text-sky-700 hover:bg-sky-100 whitespace-nowrap shrink-0">Dairy</button>
-            <button data-kosher="pareve" type="button" class="exp-kosher-btn px-3 rounded-full text-xs font-medium bg-emerald-50 text-emerald-700 hover:bg-emerald-100 whitespace-nowrap shrink-0">Pareve</button>
-            <button data-tag="Budget Hero" type="button" class="exp-tag-btn px-3 rounded-full text-xs font-medium bg-slate-100 text-slate-700 hover:bg-slate-200 whitespace-nowrap shrink-0">Budget Hero</button>
+            <button data-tag="Meal Prep" type="button" aria-pressed="false" class="exp-tag-btn px-3 rounded-full text-xs font-medium bg-amber-50 text-amber-800 hover:bg-amber-100 whitespace-nowrap shrink-0 transition-colors">Meal Prep</button>
+            <button data-kosher="meat" type="button" aria-pressed="false" class="exp-kosher-btn px-3 rounded-full text-xs font-medium bg-rose-50 text-rose-700 hover:bg-rose-100 whitespace-nowrap shrink-0 transition-colors">Meat</button>
+            <button data-kosher="dairy" type="button" aria-pressed="false" class="exp-kosher-btn px-3 rounded-full text-xs font-medium bg-sky-50 text-sky-700 hover:bg-sky-100 whitespace-nowrap shrink-0 transition-colors">Dairy</button>
+            <button data-kosher="pareve" type="button" aria-pressed="false" class="exp-kosher-btn px-3 rounded-full text-xs font-medium bg-emerald-50 text-emerald-700 hover:bg-emerald-100 whitespace-nowrap shrink-0 transition-colors">Pareve</button>
           </div>
         </div>
 
@@ -1069,7 +1070,7 @@
                 <input type="radio" name="kosherCert" value="rabbanut" checked class="text-emerald-600 focus:ring-emerald-500">
                 <div>
                   <span class="font-bold text-slate-800">Standard Rabbanut (כשרות רגילה)</span>
-                  <p class="text-slate-500 text-[11px]">Default across all Israeli supermarkets (Rami Levy, Shufersal, Victory, etc.).</p>
+                  <p class="text-slate-500 text-[11px]">Default across Israeli supermarkets (Rami Levy, Shufersal, Osher Ad, etc.).</p>
                 </div>
               </label>
               <label class="flex items-center gap-2 p-2.5 rounded-lg border border-slate-200 hover:bg-slate-50 cursor-pointer text-xs">
@@ -2994,25 +2995,131 @@ let state = {
       const parseDate=v=>v && /(Z|[+-]\d\d:\d\d)$/.test(v) ? Date.parse(v) : NaN; // explicit offsets required; never guess summer/winter time
       return (promos.offers || []).filter(p=>parseDate(p.start_time)<=now && parseDate(p.end_time)>=now);
     }
+    function formatDealEnglish(p, key) {
+      const desc = String(p.description || '').trim();
+      const matchedItems = (p.items || []).map(i => {
+        const ingEntry = Object.entries(state.livePrices?.ingredients || {}).find(([, e]) => e && e[key] && String(e[key].item_code) === String(i.item_code));
+        return { raw: i, enName: ingEntry ? ingEntry[0] : null, heName: ingEntry ? ingEntry[1][key]?.nameHe : null };
+      }).filter(x => x.heName || x.enName);
+      const primaryItem = matchedItems[0]?.enName || '';
+      const cleanNameRaw = primaryItem ? primaryItem.replace(/\s*\([^)]*\)/g, '').trim() : '';
+      const cleanName = cleanNameRaw ? cleanNameRaw.charAt(0).toUpperCase() + cleanNameRaw.slice(1) : '';
+
+      let headline = '';
+      let badge = '';
+      const multiMatch = desc.match(/(\d+)\s*ב\s*[-]?\s*(\d+(?:\.\d+)?)/);
+      const minSpendGift = desc.match(/(\d+(?:\.\d+)?)\s*ש["']?ח?\s*ומעלה[\s\-–]*.*מתנה/);
+      const couponShekel = desc.match(/(\d+(?:\.\d+)?)\s*ש(?:["']?ח)?\s*[-–]?\s*קופון/);
+      const pctMatch = desc.match(/(\d+(?:\.\d+)?)\s*%/);
+      const hasCoupon = !!(p.is_coupon || /קופון/.test(desc));
+      const isClub = !!(p.club_id && !String(p.club_id).trim().startsWith('0'));
+      const isGift = /מתנה/.test(desc) || (p.items || []).some(i => i.is_gift_item);
+
+      if (minSpendGift) {
+        badge = 'Free gift';
+        headline = `Free gift with ₪${minSpendGift[1]}+ spend`;
+      } else if (couponShekel) {
+        badge = 'Coupon';
+        headline = `₪${couponShekel[1]} off coupon${cleanName ? ' · ' + cleanName : ''}`;
+      } else if (hasCoupon) {
+        badge = 'Coupon';
+        headline = `Coupon discount${cleanName ? ' on ' + cleanName : ''}`;
+      } else if (multiMatch) {
+        badge = `${multiMatch[1]} for ₪${multiMatch[2]}`;
+        headline = cleanName ? `${multiMatch[1]} for ₪${multiMatch[2]} — ${cleanName}` : `${multiMatch[1]} for ₪${multiMatch[2]} multi-buy`;
+      } else if (p.min_qty && p.discounted_price) {
+        const qtyN = Math.round(Number(p.min_qty) * 10) / 10;
+        const unit = qtyN === 1 ? '' : `${qtyN} for `;
+        badge = qtyN > 1 ? `${qtyN} for ₪${p.discounted_price}` : `₪${p.discounted_price}`;
+        headline = cleanName ? `${unit}₪${p.discounted_price} — ${cleanName}` : `${unit}₪${p.discounted_price} deal`;
+      } else if (p.discounted_price) {
+        badge = `₪${p.discounted_price}`;
+        headline = cleanName ? `₪${p.discounted_price} — ${cleanName}` : `Special price: ₪${p.discounted_price}`;
+      } else if (pctMatch || p.discount_rate) {
+        const pct = pctMatch ? pctMatch[1] : p.discount_rate;
+        badge = `${pct}% off`;
+        headline = cleanName ? `${pct}% off ${cleanName}` : `${pct}% discount`;
+      } else if (isGift) {
+        badge = 'Gift offer';
+        headline = cleanName ? `Gift offer with ${cleanName}` : 'Promotional gift offer';
+      } else {
+        badge = 'Offer';
+        headline = cleanName ? `Store offer on ${cleanName}` : 'Store promotion';
+      }
+
+      const tags = [];
+      if (isClub) tags.push('Club card');
+      if (p.min_purchase_amount) tags.push(`Min spend ₪${p.min_purchase_amount}`);
+      if (p.min_qty && Number(p.min_qty) > 1 && !multiMatch) tags.push(`Buy ${p.min_qty}+`);
+      let expiry = '';
+      if (p.end_time) {
+        const d = new Date(p.end_time);
+        if (!Number.isNaN(d.getTime())) expiry = `Until ${d.toLocaleDateString('en-GB', { day: '2-digit', month: 'short' })}`;
+      }
+      return { headline, badge, tags, expiry, hasCoupon, isClub };
+    }
+
     function renderStoreDeals() {
       const box=document.getElementById('storeDeals');if(!box)return;
       const key=normChainKey(state.currentStore),store=SUPERMARKETS[state.currentStore];
-      const title=document.createElement('h3');title.className='text-base font-bold text-slate-900';title.textContent=`Deals at ${store?.nameHe || 'selected store'}`;
-      const note=document.createElement('p');note.className='text-xs text-amber-900';note.textContent='Published offers, not automatically deducted from your basket. Club, coupon, quantity and minimum-spend conditions may apply. Confirm the final price with the store.';
-      box.replaceChildren(title,note);
+      const hdr=document.createElement('div');hdr.className='flex flex-wrap items-center justify-between gap-2';
+      const title=document.createElement('h3');title.className='text-sm sm:text-base font-bold text-slate-900';title.innerHTML=`Deals at <bdi dir="auto">${escapeHtml(store?.nameHe || 'selected store')}</bdi>`;
+      const learn=document.createElement('details');learn.className='gb-learn';
+      const lsum=document.createElement('summary');lsum.textContent='About deals';
+      const lbody=document.createElement('p');lbody.className='text-xs text-slate-600 mt-1 max-w-xl leading-relaxed';lbody.textContent='Published offers are informational only and never auto-deducted from your total. Club, coupon, minimum-quantity, or minimum-spend rules may apply — confirm the final price at checkout.';
+      learn.append(lsum,lbody);
+      hdr.append(title,learn);
+      box.replaceChildren(hdr);
+
       const codes=new Set(Object.values(getAggregatedGroceryList()).filter(i=>!i.isPantry).map(i=>i.matchedData?.item_code).filter(Boolean).map(String));
       const offers=activeStoreOffers(key).filter(p=>(p.items || []).some(i=>codes.has(String(i.item_code))));
-      if(!offers.length) {const p=document.createElement('p');p.className='text-xs text-slate-600';p.textContent=activeStoreOffers(key).length?'No published offers match the products in this basket.':(state.livePrices?.promotions?.[key]?.status==='ok' && isChainPublished(key)?'No current verified offers for your matched products.':'Deals unavailable for this branch. No discounts have been assumed.');box.appendChild(p);return;}
-      const info=document.createElement('p');info.className='text-xs text-slate-600';info.textContent=`${offers.length} matching offers. Source: ${state.livePrices.promotions[key].source_file}`;box.appendChild(info);
-      const list=document.createElement('div');list.className='grid grid-cols-1 sm:grid-cols-2 gap-2';box.appendChild(list);
+      if(!offers.length) {
+        const p=document.createElement('p');p.className='text-xs text-slate-600';
+        p.textContent=activeStoreOffers(key).length?'No published offers match the products in this basket.':(state.livePrices?.promotions?.[key]?.status==='ok' && isChainPublished(key)?'No current verified offers for your matched products.':'Deals unavailable for this branch. No discounts have been assumed.');
+        box.appendChild(p);return;
+      }
+      const info=document.createElement('p');info.className='text-xs text-amber-900 font-medium tabular-nums';
+      info.textContent=`${offers.length} matching ${offers.length===1?'offer':'offers'} · Tap any deal for small print & original Hebrew`;
+      box.appendChild(info);
+
+      const list=document.createElement('div');list.className='grid grid-cols-1 sm:grid-cols-2 gap-2.5 items-start';box.appendChild(list);
       for(const p of offers) {
-        const el=document.createElement('details');el.className='rounded-xl border border-amber-200 p-3 bg-white min-w-0';
-        const summary=document.createElement('summary');summary.className='text-xs font-semibold text-slate-900 cursor-pointer break-words';summary.textContent=p.description || `Offer ${p.promotion_id}`;el.appendChild(summary);
-        const body=document.createElement('div');body.className='text-xs text-slate-600 mt-2 space-y-1 break-words';
-        const lines=[`Valid: ${p.start_time} to ${p.end_time}`,p.club_id?`Club / eligibility: ${p.club_id}`:null,p.is_coupon?'Coupon required':null,p.min_qty?`Minimum quantity: ${p.min_qty}`:null,p.min_items_offered?`Minimum offered items: ${p.min_items_offered}`:null,p.offer_group_item_count?`Products in the full offer group: ${p.offer_group_item_count}`:null,p.allow_multiple_discounts===false?'Cannot combine discounts':null,p.min_purchase_amount?`Minimum spend: ₪${p.min_purchase_amount}`:null,p.discounted_price?`Published offer price: ₪${p.discounted_price} (check offer unit and conditions)`:null,p.discount_rate?`Published discount rate: ${p.discount_rate}`:null,p.remarks,p.additional_restrictions,'Offer may include a larger product group. No savings are assumed.'];
-        for(const line of lines.filter(Boolean)){if(line.length>240){const more=document.createElement('details');const summary=document.createElement('summary');summary.textContent=line.startsWith('Club / eligibility:')?'Club / eligibility: expand full retailer conditions':'Expand full retailer conditions';summary.className='cursor-pointer text-amber-900 font-semibold';const full=document.createElement('p');full.className='max-h-48 overflow-y-auto mt-2';full.textContent=line;more.append(summary,full);body.appendChild(more);}else{const row=document.createElement('p');row.textContent=line;body.appendChild(row);}}
+        const fmt = formatDealEnglish(p, key);
+        const el=document.createElement('details');el.className='rounded-2xl bg-white p-3.5 shadow-sm min-w-0';
+        const summary=document.createElement('summary');summary.className='cursor-pointer list-none space-y-1.5';
+        const topRow=document.createElement('div');topRow.className='flex items-start justify-between gap-2';
+        const hl=document.createElement('span');hl.className='text-sm font-bold text-slate-900 leading-snug';hl.textContent=fmt.headline;
+        const bdg=document.createElement('span');bdg.className='shrink-0 text-[11px] font-bold px-2 py-0.5 rounded-full bg-amber-100 text-amber-900 tabular-nums whitespace-nowrap';bdg.textContent=fmt.badge;
+        topRow.append(hl,bdg);
+        const metaRow=document.createElement('div');metaRow.className='flex flex-wrap items-center gap-x-2 gap-y-0.5 text-[11px] text-slate-500';
+        const parts=[fmt.expiry,...fmt.tags,'Tap for small print ▾'].filter(Boolean);
+        metaRow.textContent=parts.join(' · ');
+        summary.append(topRow,metaRow);
+        el.appendChild(summary);
+
+        const body=document.createElement('div');body.className='text-xs text-slate-600 mt-3 pt-2.5 border-t border-slate-100 space-y-1.5 break-words';
+        if(p.description){const orig=document.createElement('p');orig.className='text-slate-800 font-medium';orig.innerHTML=`<span class="text-slate-500 font-normal">Original Hebrew: </span><bdi dir="rtl">${escapeHtml(p.description)}</bdi>`;body.appendChild(orig);}
+        const lines=[
+          p.start_time && p.end_time ? `Valid: ${p.start_time} to ${p.end_time}` : null,
+          p.club_id ? `Club / eligibility: ${p.club_id}` : null,
+          p.is_coupon ? 'Coupon required' : null,
+          p.min_qty ? `Minimum quantity: ${p.min_qty}` : null,
+          p.min_items_offered ? `Minimum offered items: ${p.min_items_offered}` : null,
+          p.offer_group_item_count ? `Products in full offer group: ${p.offer_group_item_count}` : null,
+          p.allow_multiple_discounts===false ? 'Cannot combine discounts' : null,
+          p.min_purchase_amount ? `Minimum spend: ₪${p.min_purchase_amount}` : null,
+          p.discounted_price ? `Published offer price: ₪${p.discounted_price}` : null,
+          p.discount_rate ? `Published discount rate: ${p.discount_rate}` : null,
+          p.remarks,
+          p.additional_restrictions,
+          state.livePrices?.promotions?.[key]?.source_file ? `Source: ${state.livePrices.promotions[key].source_file}` : null
+        ].filter(Boolean);
+        for(const line of lines){const row=document.createElement('p');row.textContent=line;body.appendChild(row);}
         for(const i of p.items || []) if(codes.has(String(i.item_code))) {
-          const row=document.createElement('p');const product=Object.values(state.livePrices.ingredients).map(e=>e[key]).find(e=>e && String(e.item_code)===String(i.item_code));row.textContent=`${product?.nameHe || 'Product'} / ${i.item_code}${i.discounted_price?' - offer price ₪'+i.discounted_price:''}${i.min_qty?' - minimum quantity '+i.min_qty:''}${i.max_qty?' - maximum quantity '+i.max_qty:''}${i.min_purchase_amount?' - minimum spend ₪'+i.min_purchase_amount:''}${i.is_gift_item?' - gift item':''}`;body.appendChild(row);
+          const row=document.createElement('p');const product=Object.values(state.livePrices.ingredients).map(e=>e[key]).find(e=>e && String(e.item_code)===String(i.item_code));
+          row.className='text-[11px] bg-slate-50 rounded-lg px-2 py-1';
+          row.textContent=`${product?.nameHe || 'Product'} (${i.item_code})${i.discounted_price?' · ₪'+i.discounted_price:''}${i.min_qty?' · min '+i.min_qty:''}${i.max_qty?' · max '+i.max_qty:''}${i.is_gift_item?' · gift':''}`;
+          body.appendChild(row);
         }
         el.appendChild(body);list.appendChild(el);
       }
@@ -3171,6 +3278,10 @@ let state = {
       const stats = calculateCartTotals();
       const pantry = calculatePantrySavings();
 
+      const servSel = document.getElementById('servingsSelect');
+      if (servSel && String(state.servings) !== servSel.value) {
+        servSel.value = String(Math.min(6, Math.max(1, parseInt(state.servings, 10) || 4)));
+      }
       document.getElementById('navCartTotal').textContent = `₪${stats.totalCart.toFixed(2)}`;
       document.getElementById('navAvgCost').textContent = `₪${stats.avgPerServing.toFixed(2)}`;
       document.getElementById('navPantrySaved').textContent = `-₪${pantry.total.toFixed(2)}`;
@@ -4032,9 +4143,13 @@ let state = {
       const query = (document.getElementById('recipeExplorerSearch').value || '').toLowerCase().trim();
       const activeTypeBtn = document.querySelector('.exp-filter-btn.bg-slate-900');
       const activeType = activeTypeBtn ? activeTypeBtn.getAttribute('data-type') : 'all';
+      const activeTags = [...document.querySelectorAll('.exp-tag-btn[aria-pressed="true"]')].map(b => b.getAttribute('data-tag'));
+      const activeKosher = [...document.querySelectorAll('.exp-kosher-btn[aria-pressed="true"]')].map(b => b.getAttribute('data-kosher'));
 
       const filtered = RECIPES.filter(recipe => {
         if (activeType !== 'all' && recipe.mealType !== activeType) return false;
+        if (activeKosher.length && !activeKosher.includes(recipe.kosherType)) return false;
+        if (activeTags.length && !activeTags.every(tag => (recipe.tags || []).includes(tag))) return false;
         if (recipeHasExcludedIngredient(recipe)) return false;
         if (!recipeMatchesAppliances(recipe)) return false;
 
@@ -4042,8 +4157,8 @@ let state = {
           const matchTitle = recipe.title.toLowerCase().includes(query);
           const matchHe = (recipe.titleHe || '').toLowerCase().includes(query);
           const matchDesc = (recipe.description || '').toLowerCase().includes(query);
-          const matchIng = recipe.ingredients.some(i => i.name.toLowerCase().includes(query) || (i.searchHe && i.searchHe.includes(query)));
-          const matchTag = recipe.tags.some(t => t.toLowerCase().includes(query));
+          const matchIng = (recipe.ingredients || []).some(i => i.name.toLowerCase().includes(query) || (i.searchHe && i.searchHe.includes(query)));
+          const matchTag = (recipe.tags || []).some(t => t.toLowerCase().includes(query));
           return matchTitle || matchHe || matchDesc || matchIng || matchTag;
         }
         return true;
@@ -4051,10 +4166,10 @@ let state = {
 
       if (filtered.length === 0) {
         container.innerHTML = `
-          <div class="col-span-3 text-center py-12 bg-white rounded-2xl border border-slate-200 p-8">
-            <i class="fa-solid fa-utensils text-4xl text-slate-300 mb-3"></i>
-            <h4 class="text-sm font-bold text-slate-700">No dishes match your search "${escapeHtml(query)}"</h4>
-            <p class="text-xs text-slate-500 mt-1">Try clearing excluded preferences or searching for chicken, tofu, or pasta.</p>
+          <div class="col-span-full text-center py-12 gb-surface p-8">
+            <i class="fa-solid fa-utensils text-3xl text-slate-300 mb-3"></i>
+            <h4 class="text-sm font-bold text-slate-800">No dishes match your current filters${query ? ` for "${escapeHtml(query)}"` : ''}</h4>
+            <p class="text-xs text-slate-500 mt-1">Try turning off a filter pill, clearing excluded ingredients, or searching another term.</p>
           </div>
         `;
         return;
@@ -4381,7 +4496,7 @@ let state = {
 
       if (filteredStaples.length === 0) {
         container.innerHTML = `
-          <div class="col-span-4 text-center py-8 text-slate-500 text-xs bg-white rounded-xl border border-slate-200">
+          <div class="col-span-full text-center py-8 text-slate-500 text-xs gb-surface">
             No pantry staples match your search "${escapeHtml(searchQuery)}".
           </div>
         `;
@@ -4440,9 +4555,9 @@ let state = {
             </div>
             <div class="flex items-center justify-between mt-1">
               <span class="text-[11px] text-slate-600 font-medium">${escapeHtml(store.nameHe)}</span>
-              ${store.isLive ? 
-                '<span class="text-[9px] font-bold px-1.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 inline-flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>Live Price Feed</span>' : 
-                '<span class="text-[9px] font-semibold px-1.5 py-0.5 rounded-full bg-amber-100 text-amber-800 inline-flex items-center gap-1"><i class="fa-solid fa-chart-line text-[9px]"></i> Estimated Benchmark</span>'}
+              ${isChainPublished(normChainKey(store.id)) ?
+                '<span class="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700">Current prices</span>' :
+                '<span class="text-[10px] font-medium px-2 py-0.5 rounded-full bg-slate-100 text-slate-500">Estimates only</span>'}
             </div>
             <p class="text-[10px] text-slate-500 mt-2 leading-relaxed">${escapeHtml(store.description)}</p>
           </div>
@@ -4496,8 +4611,8 @@ let state = {
           isChecked ? 'bg-emerald-50 text-emerald-800 border-emerald-300' : 'bg-slate-50 text-slate-700 border-slate-200'
         }`;
         label.innerHTML = `
-          <input type="checkbox" value="${app}" ${isChecked ? 'checked' : ''} class="text-emerald-600 rounded">
-          <span>${app}</span>
+          <input type="checkbox" value="${escapeHtml(app)}" ${isChecked ? 'checked' : ''} class="text-emerald-600 rounded">
+          <span>${escapeHtml(app)}</span>
         `;
         label.querySelector('input').addEventListener('change', (e) => {
           if (e.target.checked) {
@@ -4847,11 +4962,11 @@ let state = {
       const filtered = RECIPES.filter(recipe => {
         if (recipe.mealType !== targetType && !query) return false;
 
-        if (filter === 'mealprep' && !recipe.tags.includes('Meal Prep')) return false;
+        if (filter === 'mealprep' && !(recipe.tags || []).includes('Meal Prep')) return false;
         if (filter === 'meat' && recipe.kosherType !== 'meat') return false;
         if (filter === 'dairy' && recipe.kosherType !== 'dairy') return false;
         if (filter === 'pareve' && recipe.kosherType !== 'pareve') return false;
-        if (filter === 'quick' && !recipe.tags.includes('Under 30 Min')) return false;
+        if (filter === 'quick') { const mins = parseInt((recipe.prepTime || '').match(/\d+/)?.[0] || '999', 10); if (!(recipe.tags || []).includes('Under 30 Min') && !(recipe.tags || []).includes('Quick') && mins > 30) return false; }
 
         if (query) {
           const matchTitle = recipe.title.toLowerCase().includes(query);
@@ -4892,7 +5007,7 @@ let state = {
               <div class="flex items-center gap-2">
                 <h5 class="text-xs font-bold text-slate-900">${escapeHtml(recipe.title)}</h5>
                 <span class="text-[10px] font-semibold px-2 py-0.5 rounded ${badgeColor}">${badgeLabel}</span>
-                ${recipe.tags.includes('Meal Prep') ? '<span class="text-[10px] font-medium px-1.5 py-0.5 rounded bg-slate-100 text-slate-600 border border-slate-200">Meal Prep</span>' : ''}
+                ${(recipe.tags || []).includes('Meal Prep') ? '<span class="text-[10px] font-medium px-1.5 py-0.5 rounded bg-slate-100 text-slate-600 border border-slate-200">Meal Prep</span>' : ''}
               </div>
               <p class="text-[11px] text-slate-500 mt-0.5">${escapeHtml(recipe.titleHe)}</p>
               <div class="text-[11px] text-slate-500 mt-1 flex items-center gap-2">
@@ -4955,7 +5070,7 @@ let state = {
 
       document.getElementById('recipeModalBadges').innerHTML = `
         <span class="text-xs font-semibold px-2 py-0.5 rounded ${badgeColor}">${badgeLabel}</span>
-        ${recipe.tags.includes('Meal Prep') ? '<span class="text-xs font-medium px-2 py-0.5 rounded bg-slate-100 text-slate-600 border border-slate-200">Meal Prep</span>' : ''}
+        ${(recipe.tags || []).includes('Meal Prep') ? '<span class="text-xs font-medium px-2 py-0.5 rounded bg-slate-100 text-slate-600 border border-slate-200">Meal Prep</span>' : ''}
         <span class="text-xs font-medium px-2 py-0.5 rounded bg-slate-100 text-slate-600 capitalize">${escapeHtml(recipe.mealType)}</span>
         <span class="text-xs text-slate-500">${escapeHtml(recipe.titleHe)}</span>
       `;
@@ -6108,6 +6223,37 @@ const NUTRITION_MISSING_NOTE = "No reference data - excluded from totals below."
         });
       });
 
+      document.querySelectorAll('.exp-tag-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const on = btn.getAttribute('aria-pressed') === 'true';
+          btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+          btn.className = on
+            ? 'exp-tag-btn px-3 rounded-full text-xs font-medium bg-amber-50 text-amber-800 hover:bg-amber-100 whitespace-nowrap shrink-0 transition-colors'
+            : 'exp-tag-btn px-3 rounded-full text-xs font-semibold bg-amber-600 text-white whitespace-nowrap shrink-0 transition-colors';
+          renderRecipeExplorer();
+        });
+      });
+
+      document.querySelectorAll('.exp-kosher-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const on = btn.getAttribute('aria-pressed') === 'true';
+          const k = btn.getAttribute('data-kosher');
+          const offMap = {
+            meat: 'bg-rose-50 text-rose-700 hover:bg-rose-100',
+            dairy: 'bg-sky-50 text-sky-700 hover:bg-sky-100',
+            pareve: 'bg-emerald-50 text-emerald-700 hover:bg-emerald-100'
+          };
+          const onMap = {
+            meat: 'bg-rose-600 text-white',
+            dairy: 'bg-sky-600 text-white',
+            pareve: 'bg-emerald-600 text-white'
+          };
+          btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+          btn.className = `exp-kosher-btn px-3 rounded-full text-xs ${on ? 'font-medium ' + offMap[k] : 'font-semibold ' + onMap[k]} whitespace-nowrap shrink-0 transition-colors`;
+          renderRecipeExplorer();
+        });
+      });
+
       document.getElementById('pantrySearchInput').addEventListener('input', renderPantryGrid);
       document.querySelectorAll('.pantry-cat-btn').forEach(btn => {
         btn.addEventListener('click', () => {
@@ -6119,29 +6265,28 @@ const NUTRITION_MISSING_NOTE = "No reference data - excluded from totals below."
         });
       });
 
-      document.getElementById('btnDismissHero').addEventListener('click', () => {
-        document.getElementById('heroSection').classList.add('hidden');
+      document.getElementById('btnDismissHero').addEventListener('click', (e) => {
+        const body = document.getElementById('heroIntroBody');
+        const btn = e.currentTarget;
+        const willShow = body.classList.contains('hidden');
+        body.classList.toggle('hidden', !willShow);
+        btn.setAttribute('aria-expanded', willShow ? 'true' : 'false');
+        btn.textContent = willShow ? 'Hide info' : 'About';
       });
       document.getElementById('btnRegeneratePlan').addEventListener('click', regenerateWeek);
 
-      document.querySelectorAll('.servings-btn').forEach(btn => {
-        const btnServings = parseInt(btn.getAttribute('data-servings'), 10);
-        if (btnServings === state.servings) {
-          btn.className = 'servings-btn active-servings px-3 text-xs font-semibold rounded-full transition-colors bg-emerald-600 text-white';
-        } else {
-          btn.className = 'servings-btn px-2.5 text-xs font-semibold rounded-full transition-colors text-slate-600 hover:text-slate-900';
-        }
-        btn.addEventListener('click', () => {
-          document.querySelectorAll('.servings-btn').forEach(b => {
-            b.className = 'servings-btn px-2.5 text-xs font-semibold rounded-full transition-colors text-slate-600 hover:text-slate-900';
-          });
-          btn.className = 'servings-btn active-servings px-3 text-xs font-semibold rounded-full transition-colors bg-emerald-600 text-white';
-          state.servings = parseInt(btn.getAttribute('data-servings'), 10);
+      const servingsSelect = document.getElementById('servingsSelect');
+      if (servingsSelect) {
+        const safeServ = Math.min(6, Math.max(1, parseInt(state.servings, 10) || 4));
+        state.servings = safeServ;
+        servingsSelect.value = String(safeServ);
+        servingsSelect.addEventListener('change', (e) => {
+          state.servings = Math.min(6, Math.max(1, parseInt(e.target.value, 10) || 4));
           saveState();
           renderAll();
-          showToast(`Portions updated to ${state.servings} people`);
+          showToast(`Portions updated to ${state.servings} ${state.servings === 1 ? 'person' : 'people'}`);
         });
-      });
+      }
 
       const quickStoreSelect = document.getElementById('quickStoreSelect');
       quickStoreSelect.value = state.currentStore;

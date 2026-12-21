@@ -101,7 +101,7 @@ try:
             cityDom: document.getElementById('citySelect').value,
             kosherDom: document.querySelector('input[name="kosherCert"]:checked')?.value,
             meatRatioDom: document.querySelector('input[name="meatRatio"]:checked')?.value,
-            activeServBtn: [...document.querySelectorAll('.servings-btn')].find(b => b.classList.contains('bg-emerald-600'))?.getAttribute('data-servings'),
+            activeServBtn: document.getElementById('servingsSelect')?.value,
             evilIgnored: !('__evilKey' in state),
             livePricesReal: !!(state.livePrices && !state.livePrices.poisoned)
         })""")
