@@ -14,7 +14,7 @@
     "shefa-birkat-hashem::023",
     "super-yuda::241"
   ],
-  "checked_at": "2026-12-26T13:31:28.466194+00:00",
+  "checked_at": "2026-12-26T22:07:34.272150+00:00",
   "stores": {
     "shufersal::756": {
       "key": "shufersal::756",
@@ -4680,10 +4680,10 @@
       "store_id": "766",
       "name": "יש חסד שדרות",
       "address": "19 אריאל שרון",
-      "city": "אריאל",
-      "city_en": "Ari'el",
-      "lat": 32.10451,
-      "lon": 35.1876,
+      "city": "שדרות",
+      "city_en": "Sederot",
+      "lat": 31.5284,
+      "lon": 34.59429,
       "kind": "physical",
       "directory_source": "https://prices.shufersal.co.il",
       "city_code": null
@@ -18497,7 +18497,8 @@
     "maayan-2000": {
       "name": "Maayan 2000",
       "nameHe": "מעיין 2000",
-      "status": "ok",
+      "status": "unavailable",
+      "reason": "olcache/Python/3.12.16/x64/lib/python3.12/site-packages/israeli_prices/core/http.py\", line 38, in get\n    return self._request(\"GET\", url, params=params)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/israeli_prices/core/http.py\", line 55, in _request\n    raise PortalError(\nisraeli_prices.exceptions.PortalError: GET https://maayan2000.binaprojects.com/Download/Stores7290058159628-000-20261226-030549.GZ -> HTTP 404\n",
       "source": "https://maayan2000.binaprojects.com/Main.aspx"
     },
     "meshnat-yosef": {
@@ -18521,7 +18522,8 @@
     "super-sapir": {
       "name": "Super Sapir",
       "nameHe": "סופר ספיר",
-      "status": "ok",
+      "status": "unavailable",
+      "reason": "olcache/Python/3.12.16/x64/lib/python3.12/site-packages/israeli_prices/core/http.py\", line 38, in get\n    return self._request(\"GET\", url, params=params)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/israeli_prices/core/http.py\", line 55, in _request\n    raise PortalError(\nisraeli_prices.exceptions.PortalError: GET https://supersapir.binaprojects.com/Download/Stores7290058156016-000-20261226-063820.GZ -> HTTP 404\n",
       "source": "https://supersapir.binaprojects.com/Main.aspx"
     },
     "zol-vebegadol": {
