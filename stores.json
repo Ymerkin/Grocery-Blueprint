@@ -14,7 +14,7 @@
     "shefa-birkat-hashem::023",
     "super-yuda::241"
   ],
-  "checked_at": "2026-12-27T10:51:02.345247+00:00",
+  "checked_at": "2026-12-27T13:42:01.244251+00:00",
   "stores": {
     "shufersal::756": {
       "key": "shufersal::756",
@@ -4680,10 +4680,10 @@
       "store_id": "766",
       "name": "יש חסד שדרות",
       "address": "19 אריאל שרון",
-      "city": "אריאל",
-      "city_en": "Ari'el",
-      "lat": 32.10451,
-      "lon": 35.1876,
+      "city": "שדרות",
+      "city_en": "Sederot",
+      "lat": 31.5284,
+      "lon": 34.59429,
       "kind": "physical",
       "directory_source": "https://prices.shufersal.co.il",
       "city_code": null
@@ -9192,10 +9192,10 @@
       "store_id": "001",
       "name": "יוחננוף מפוח",
       "address": "רחוב המפוח 11, אזור התעשיה",
-      "city": "אזור",
-      "city_en": "Azor",
-      "lat": 32.02354,
-      "lon": 34.80739,
+      "city": "רחוב",
+      "city_en": "Rehov",
+      "lat": 32.45083,
+      "lon": 35.48914,
       "kind": "physical",
       "directory_source": "https://url.publishedprices.co.il/login",
       "city_code": "0"
@@ -18441,7 +18441,7 @@
       "name": "Osher Ad",
       "nameHe": "אושר עד",
       "status": "unavailable",
-      "reason": "sf.stores]})\n                                     ^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/israeli_prices/__init__.py\", line 103, in get_stores\n    ref = adapter.latest(FileType.STORES)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/israeli_prices/chains/base.py\", line 104, in latest\n    raise FileNotFound(\nisraeli_prices.exceptions.FileNotFound: osher-ad: no Stores file\n",
+      "reason": "  ^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/israeli_prices/__init__.py\", line 104, in get_stores\n    return parse(adapter.download(ref))\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/israeli_prices/core/parse.py\", line 166, in parse\n    raise ParseError(f\"not valid XML: {exc}\") from exc\nisraeli_prices.exceptions.ParseError: not valid XML: no element found: line 1, column 0\n",
       "source": "https://url.publishedprices.co.il/login"
     },
     "keshet-teamim": {
