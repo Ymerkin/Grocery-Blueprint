@@ -104,7 +104,15 @@ class AuditBugFixes(unittest.TestCase):
                     pg.goto(f"http://127.0.0.1:{srv.server_address[1]}/index.html", wait_until="domcontentloaded")
                     pg.wait_for_function("state.livePricesLoaded && Object.keys(STORE_DIRECTORY.stores).length > 500", timeout=15000)
 
-                    res = pg.evaluate("""() => {
+                    tz_il = timezone(timedelta(hours=2))
+                    shuf_dt = (now - timedelta(hours=2)).astimezone(tz_il)
+                    rami_dt = (now - timedelta(hours=26)).astimezone(tz_il)
+                    shuf_iso = shuf_dt.isoformat(timespec="seconds")
+                    rami_iso = rami_dt.isoformat(timespec="seconds")
+                    shuf_date = shuf_dt.strftime("%Y-%m-%d")
+                    rami_date = rami_dt.strftime("%Y-%m-%d")
+
+                    res = pg.evaluate("""([shufIso, ramiIso]) => {
                       state.currentStore = 'shufersal';
                       state.customItems = [
                         {id: 'bf_u', name: 'Birthday cake', price: 45.5, aisle: 'bakery', qty: 1},
@@ -145,8 +153,8 @@ class AuditBugFixes(unittest.TestCase):
                       const catHasMacros = recognizedIngredientsIndex().get('fresh chicken breast (חזה עוף טרי)')?.hasMacros;
 
                       // UI polish 1: per-store feed date on aisle rows (different dates per branch)
-                      state.livePrices.metadata.chains['shufersal::413'].published_at = '2026-12-19T03:00:00+02:00';
-                      state.livePrices.metadata.chains['rami-levy::039'].published_at = '2026-12-18T03:00:00+02:00';
+                      state.livePrices.metadata.chains['shufersal::413'].published_at = shufIso;
+                      state.livePrices.metadata.chains['rami-levy::039'].published_at = ramiIso;
                       state.currentStore = 'shufersal';
                       renderGroceryAisles();
                       const aisleHtmlShuf = document.getElementById('groceryAislesContainer').innerText;
@@ -161,7 +169,7 @@ class AuditBugFixes(unittest.TestCase):
                         t, waTxt, waChkRows, copyHeader, card, dirStatus, catHasMacros, aisleHtmlShuf,
                         liveNames: [...liveSet].sort(),
                       };
-                    }""")
+                    }""", [shuf_iso, rami_iso])
                     self.assertEqual(errors, [])
                     # Bug 3: no-price shows "no price", free 0 shows ₪0.00
                     np_wa_line = next(l for l in res["waTxt"].splitlines() if "Paper towels" in l)
@@ -181,8 +189,8 @@ class AuditBugFixes(unittest.TestCase):
                     # Bug 8: Catalog item detects macro coverage after stripping Hebrew parens
                     self.assertTrue(res["catHasMacros"])
                     # UI polish 1: Aisle row uses that store's own published_at date (not joined across chains)
-                    self.assertIn("2026-12-19", res["aisleHtmlShuf"])
-                    self.assertNotIn("2026-12-18", res["aisleHtmlShuf"])
+                    self.assertIn(shuf_date, res["aisleHtmlShuf"])
+                    self.assertNotIn(rami_date, res["aisleHtmlShuf"])
                     checked = {s.lower().strip() for s in json.loads((ROOT / "all_unique_ingredients.json").read_text(encoding="utf-8"))}
                     missing = [n for n in res["liveNames"] if n not in checked]
                     self.assertEqual(missing, [], f"missing from all_unique_ingredients.json: {missing}")
