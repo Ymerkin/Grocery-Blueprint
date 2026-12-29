@@ -14,7 +14,7 @@
     "shefa-birkat-hashem::023",
     "super-yuda::241"
   ],
-  "checked_at": "2026-12-29T11:50:04.942261+00:00",
+  "checked_at": "2026-12-29T20:14:13.395905+00:00",
   "stores": {
     "shufersal::756": {
       "key": "shufersal::756",
@@ -15224,10 +15224,10 @@
       "store_id": "023",
       "name": "רמלה נאות שמיר",
       "address": "unknown",
-      "city": "רמלה",
-      "city_en": "Ramla",
-      "lat": 31.92776,
-      "lon": 34.8668,
+      "city": "שמיר",
+      "city_en": "Shamir",
+      "lat": 33.16671,
+      "lon": 35.65996,
       "kind": "physical",
       "directory_source": "https://shuk-hayir.binaprojects.com/Main.aspx",
       "city_code": "0"
@@ -18421,8 +18421,7 @@
     "rami-levy": {
       "name": "Rami Levy",
       "nameHe": "רמי לוי",
-      "status": "unavailable",
-      "reason": "f.stores]})\n                                     ^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/israeli_prices/__init__.py\", line 103, in get_stores\n    ref = adapter.latest(FileType.STORES)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/israeli_prices/chains/base.py\", line 104, in latest\n    raise FileNotFound(\nisraeli_prices.exceptions.FileNotFound: rami-levy: no Stores file\n",
+      "status": "ok",
       "source": "https://url.publishedprices.co.il/login"
     },
     "tiv-taam": {
